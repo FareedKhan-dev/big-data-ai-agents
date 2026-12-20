@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# vm/setup.sh: the three environments on the A6000 machine for pdf-refinery, and the model downloads, started together.
+# vm/setup.sh: the three environments on the A6000 machine, and the model downloads, started together.
 #
 #   venv-serve: vLLM 0.32.0 (CUDA 12.9 build) with its own PyTorch, for the
 #               two readers (Qwen3.5-0.8B text, Qwen3.5-4B pages), plus what their clients need.

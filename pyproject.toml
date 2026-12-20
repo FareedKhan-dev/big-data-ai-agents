@@ -3,14 +3,14 @@ requires = ["setuptools>=69"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pdf-refinery"
+name = "big-data-ai-agents"
 version = "1.0.0"
 description = "An agentic data pipeline for 200M+ messy web PDFs: agents write the programs, labels and rules, plain code reads the rest"
 readme = "README.md"
 requires-python = ">=3.12"
 license = {text = "MIT"}
 authors = [{name = "Fareed Khan"}]
-keywords = ["agents", "llm", "data-engineering", "information-extraction", "pdf", "parquet", "evaluation"]
+keywords = ["ai-agents", "llm", "big-data", "data-engineering", "information-extraction", "pdf", "parquet", "evaluation"]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Intended Audience :: Developers",
@@ -48,8 +48,8 @@ test = [
 ]
 
 [project.urls]
-Repository = "https://github.com/FareedKhan-dev/pdf-refinery"
-Issues = "https://github.com/FareedKhan-dev/pdf-refinery/issues"
+Repository = "https://github.com/FareedKhan-dev/big-data-ai-agents"
+Issues = "https://github.com/FareedKhan-dev/big-data-ai-agents/issues"
 Dataset = "https://huggingface.co/datasets/HuggingFaceFW/finepdfs"
 
 [tool.setuptools.packages.find]

@@ -45,4 +45,4 @@ jobs:
       - name: Install as the README says
         run: pip install -e ".[notebook]"
       - name: Run every cell of the notebook from a fresh clone
-        run: jupyter execute notebook/pdf_refinery.ipynb
+        run: jupyter execute notebook/big_data_ai_agents.ipynb

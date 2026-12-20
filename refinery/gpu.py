@@ -28,7 +28,7 @@ from . import config
 
 SSH, SCP, KEYGEN = (shutil.which(name) or name for name in ("ssh", "scp", "ssh-keygen"))
 KEY = config.ROOT / ".ssh" / "pr_key"
-KEY_NAME = "pdf-refinery-key"
+KEY_NAME = "refinery-key"
 NAME_PREFIX = "pr-"
 # The GPU cloud's REST API. Until PR_GPU_CLOUD_API is set, the address is a placeholder that never resolves
 CLOUD_API = os.environ.get("PR_GPU_CLOUD_API") or "https://gpu-cloud.invalid/v1"
@@ -143,7 +143,7 @@ class Cloud:
     def ensure_key(self) -> None:
         if not KEY.exists():
             KEY.parent.mkdir(parents=True, exist_ok=True)
-            subprocess.run([KEYGEN, "-q", "-t", "ed25519", "-N", "", "-C", "pdf-refinery", "-f", str(KEY)], check=True)
+            subprocess.run([KEYGEN, "-q", "-t", "ed25519", "-N", "", "-C", "refinery", "-f", str(KEY)], check=True)
         _, d = self.call("GET", "/core/keypairs")
         if any(k.get("name") == KEY_NAME and k.get("environment", {}).get("name", ENV) == ENV
                for k in d.get("keypairs") or []):

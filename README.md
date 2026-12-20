@@ -1,4 +1,4 @@
-<h1 align="center">PDF Refinery</h1>
+<h1 align="center">Big Data AI Agents</h1>
 
 <p align="center">
   <b>An agentic data pipeline for 200M+ messy web PDFs.</b><br>
@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/FareedKhan-dev/pdf-refinery/actions/workflows/tests.yml"><img alt="tests" src="https://github.com/FareedKhan-dev/pdf-refinery/actions/workflows/tests.yml/badge.svg"></a>
+  <a href="https://github.com/FareedKhan-dev/big-data-ai-agents/actions/workflows/tests.yml"><img alt="tests" src="https://github.com/FareedKhan-dev/big-data-ai-agents/actions/workflows/tests.yml/badge.svg"></a>
   <img alt="Python 3.12+" src="https://img.shields.io/badge/python-3.12%2B-3776ab">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-2f9e44"></a>
   <a href="https://huggingface.co/datasets/HuggingFaceFW/finepdfs"><img alt="Data: FinePDFs" src="https://img.shields.io/badge/data-FinePDFs-f2b705"></a>
@@ -96,12 +96,12 @@ judged documents, corrected by the reviewed ones.
 ## Quickstart
 
 ```bash
-git clone https://github.com/FareedKhan-dev/pdf-refinery.git
-cd pdf-refinery
+git clone https://github.com/FareedKhan-dev/big-data-ai-agents.git
+cd big-data-ai-agents
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -e ".[notebook]"
-jupyter lab notebook/pdf_refinery.ipynb
+jupyter lab notebook/big_data_ai_agents.ipynb
 ```
 
 Run all cells. The notebook needs **no GPU, no API key and no paid request**, and finishes in about a minute. Its first run
@@ -109,7 +109,7 @@ fetches 20 public test documents from the Hugging Face Hub (about 34 MB).
 
 | Notebook | What it is |
 |---|---|
-| [`notebook/pdf_refinery.ipynb`](notebook/pdf_refinery.ipynb) | **Start here.** The pipeline part by part on saved records of the real run, ending with a cell for your own text |
+| [`notebook/big_data_ai_agents.ipynb`](notebook/big_data_ai_agents.ipynb) | **Start here.** The pipeline part by part on saved records of the real run, ending with a cell for your own text |
 | [`notebook/full_study.ipynb`](notebook/full_study.ipynb) | The complete study for reading, 347 cells with every output and figure in place |
 
 The package works on any text:
@@ -204,7 +204,7 @@ versions every artifact and survives a crash. Each agent is a prompt, a tool sch
 
 | Path | What it holds |
 |---|---|
-| `refinery/` | the package: 47 modules for the agents, the pipeline, the lake and the exams |
+| `refinery/` | the Python package, imported as `refinery`: 47 modules for the agents, the pipeline, the lake and the exams |
 | `vm/` | what runs on the rented machines: setup, training, the trial, the production pass, the CPU fill |
 | `scripts/` | the laptop's side: one script per stage, the session driver, the exams |
 | `notebook/` | the runnable notebook and the full study |
@@ -307,10 +307,10 @@ The code is released under the [MIT License](LICENSE). FinePDFs is ODC-BY 1.0 an
 ## Citation
 
 ```bibtex
-@misc{khan2026pdfrefinery,
+@misc{khan2026bigdataaiagents,
   author = {Fareed Khan},
-  title  = {PDF Refinery: An Agentic Data Pipeline for 200M+ Messy Web PDFs},
+  title  = {Big Data AI Agents: An Agentic Data Pipeline for 200M+ Messy Web PDFs},
   year   = {2026},
-  url    = {https://github.com/FareedKhan-dev/pdf-refinery}
+  url    = {https://github.com/FareedKhan-dev/big-data-ai-agents}
 }
 ```

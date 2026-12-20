@@ -12,7 +12,7 @@ import nbformat
 from nbclient import NotebookClient
 
 ROOT = Path(__file__).resolve().parents[1]
-NOTEBOOK = ROOT / "notebook" / "pdf_refinery.ipynb"
+NOTEBOOK = ROOT / "notebook" / "big_data_ai_agents.ipynb"
 
 
 def printed(cell) -> str:

@@ -16,7 +16,7 @@ changed, so `python tools/check_seal.py check` passes here as it did in the stud
 | `refinery/config.py` | `4e437b1544481d29` | `2ea73801cab3b76d` |
 | `refinery/data.py` | `d2b66a3bd0d007e9` | `a4ad7769b47d0a91` |
 | `refinery/figures.py` | `443a53f16cc141a4` | `9f51452fefaee1d8` |
-| `refinery/gpu.py` | `7ff4641ed10543e6` | `6ef4e73f221ca939` |
+| `refinery/gpu.py` | `7ff4641ed10543e6` | `8b44ddb1f5500631` |
 | `refinery/kinds.py` | `5c0912184256baef` | `197f7a7c31452762` |
 | `refinery/labelling.py` | `521c97989653994a` | `6fbce29be81f5361` |
 | `refinery/lake.py` | `462e3b5da81e403d` | `0fd466d8c95cd929` |
@@ -67,7 +67,7 @@ changed, so `python tools/check_seal.py check` passes here as it did in the stud
 | `vm/gpu_gates.py` | `f21fdb33e5ccc9b1` | `c5115081eeb652a0` |
 | `vm/production.py` | `faa5bf052b8b027a` | `fc39bdcceb9136c0` |
 | `vm/readers.py` | `7b06bd22c912c564` | `81dcf0c9e0da8048` |
-| `vm/setup.sh` | `5e5fc923dae3ba94` | `daeea9345277f91d` |
+| `vm/setup.sh` | `5e5fc923dae3ba94` | `cf2e8d3578ad8bab` |
 | `vm/train_lora.py` | `49cf3834e3bad5ef` | `ea8150012980ba5f` |
 | `vm/train_tagger.py` | `22a9192805ef6a7b` | `6e75fe4140edf798` |
 | `vm/trial.py` | `8be12a66a3ffbfbe` | `f911f675321fbf13` |
