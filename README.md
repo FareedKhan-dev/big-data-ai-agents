@@ -26,9 +26,9 @@
 
 ## Overview
 
-[FinePDFs](https://huggingface.co/datasets/HuggingFaceFW/finepdfs) holds the text of 206,917,202 English PDFs from the
-public web: 2.48 TB with no shared template, about 30% of it read by OCR. A small model that reads every document
-once would need about 21,900 GPU hours.
+The English part of [FinePDFs](https://huggingface.co/datasets/HuggingFaceFW/finepdfs) holds the text of 206,917,202 PDFs
+from the public web: 2.48 TB with no shared template, about 30% of the files read by OCR. A small model that reads every
+document once would need about 21,900 GPU hours.
 
 In this project twelve AI agents study about 15,600 documents and write what a pipeline needs: the kinds of document, a
 data contract for each kind, labels that quote their evidence, and extraction programs. Code and a 32M tagger then read
@@ -38,7 +38,7 @@ the collection. The run recorded here rented one GPU for 11.77 hours and a few C
   14.28 GB of Parquet.
 - **An index of nearly everything:** one small row for 206,916,202 documents, with each one's kind, its counts and what
   the programs found in its head and tail.
-- **A measured result:** eight exams, with the predictions sealed by hash before any score was computed.
+- **A measured result:** eight exams, with the predictions sealed by hash before any exam was graded.
 
 ### What makes it different
 
@@ -49,7 +49,7 @@ the collection. The run recorded here rented one GPU for 11.77 hours and a few C
 - **Every value can be traced.** The lake stores positions in the pinned source, the program or model that found the value,
   and a calibrated chance that it is right.
 - **Values are accepted on evidence.** A field must pass a test on held-out labels before its values are trusted. In this run
-  no field passed, so all 34.8 million stored values wait in a review queue instead of being called clean.
+  no core field passed, so all 34.8 million stored values wait in a review queue instead of being called clean.
 - **It resumes, and it cannot overspend.** Jobs, shards and model answers are cached and idempotent, and every budget is a
   hard stop in code.
 
@@ -74,7 +74,8 @@ identifier, place):
 | The index | 0.192 | CPU only | CPU only |
 
 The 4B is more accurate on a single document. The pipeline finds 72 times as many right values for each GPU second,
-which is what makes a collection of this size affordable. Over the 10 million documents drawn for the full pipeline, an
+which is what makes a collection of this size affordable. GPU time counts the whole main run, 7.53 hours with setup
+included. Counting every hour this project rented, it is 46 times. Over the 10 million documents drawn for the full pipeline, an
 estimated 55.8% of its core-field decisions are right (95% interval 53.8% to 57.7%). That estimate comes from 3,400
 judged documents, corrected by the reviewed ones.
 
