@@ -69,13 +69,13 @@ identifier, place):
 | System | F1 | GPU time a document | Right values a GPU second |
 |---|---|---|---|
 | **This pipeline** (version 2) | **0.420** | **3.36 ms** | **386.7** |
-| This pipeline before the repair loop (version 1) | 0.407 | | |
+| This pipeline before the repair loop (version 1) | 0.407 | not measured | not measured |
 | Qwen3.5-4B reading every document | 0.695 | 381 ms | 5.3 |
-| The index | 0.192 | none | |
+| The index | 0.192 | CPU only | CPU only |
 
 The 4B is more accurate on a single document. The pipeline finds 72 times as many right values for each GPU second,
 which is what makes a collection of this size affordable. Over the 10 million documents drawn for the full pipeline, an
-estimated 0.558 of its core-field decisions are right (95% interval 0.538 to 0.577). That estimate comes from 3,400
+estimated 55.8% of its core-field decisions are right (95% interval 53.8% to 57.7%). That estimate comes from 3,400
 judged documents, corrected by the reviewed ones.
 
 **The sealed predictions, as they came out:**
