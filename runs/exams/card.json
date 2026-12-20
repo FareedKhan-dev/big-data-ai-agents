@@ -1,0 +1,1138 @@
+{
+ "exam1_registries": {
+  "documents": 2000,
+  "answered": 1792,
+  "fields": {
+   "arxiv": {
+    "title": {
+     "right": 482,
+     "wrong": 68
+    },
+    "authors": {
+     "right": 308,
+     "wrong": 220,
+     "missed": 21
+    },
+    "date": {
+     "missed": 403,
+     "right": 69,
+     "wrong": 78
+    },
+    "date_month": {
+     "right": 48,
+     "wrong": 15
+    },
+    "date_day": {
+     "wrong": 54,
+     "right": 3
+    }
+   },
+   "govinfo": {
+    "title": {
+     "missed": 143,
+     "right": 33,
+     "wrong": 252
+    },
+    "authors": {
+     "wrong": 4,
+     "missed": 1,
+     "right": 1
+    },
+    "date": {
+     "right": 285,
+     "missed": 105,
+     "wrong": 38
+    },
+    "date_month": {
+     "right": 146,
+     "wrong": 76
+    },
+    "date_day": {
+     "right": 52,
+     "wrong": 164
+    }
+   },
+   "eric": {
+    "title": {
+     "right": 74,
+     "wrong": 49,
+     "missed": 2
+    },
+    "authors": {
+     "right": 37,
+     "wrong": 65,
+     "missed": 2
+    },
+    "date": {
+     "missed": 61,
+     "right": 55,
+     "wrong": 9
+    },
+    "date_month": {},
+    "date_day": {}
+   },
+   "crossref": {
+    "title": {
+     "right": 501,
+     "wrong": 180,
+     "missed": 8
+    },
+    "authors": {
+     "wrong": 386,
+     "right": 246,
+     "missed": 32
+    },
+    "date": {
+     "missed": 319,
+     "right": 309,
+     "wrong": 54
+    },
+    "date_month": {
+     "right": 106,
+     "wrong": 65
+    },
+    "date_day": {
+     "right": 58,
+     "wrong": 58
+    }
+   },
+   "pooled": {
+    "title": {
+     "missed": 153,
+     "right": 1090,
+     "wrong": 549
+    },
+    "authors": {
+     "wrong": 675,
+     "right": 592,
+     "missed": 56
+    },
+    "date": {
+     "right": 718,
+     "missed": 888,
+     "wrong": 179
+    },
+    "date_month": {
+     "right": 300,
+     "wrong": 156
+    },
+    "date_day": {
+     "wrong": 276,
+     "right": 113
+    }
+   }
+  },
+  "h6": {
+   "arxiv": {
+    "n": 481,
+    "share": 0.9604989604989606,
+    "low": 0.9361702127659575,
+    "high": 0.9802958359832276,
+    "design_effect": 1.6333685609502053
+   },
+   "govinfo": {
+    "n": 272,
+    "share": 0.1213235294117647,
+    "low": 0.07420167517340663,
+    "high": 0.17322976775917448,
+    "design_effect": 1.6215213587386281
+   },
+   "eric": {
+    "n": 100,
+    "share": 0.71,
+    "low": 0.6016931927793854,
+    "high": 0.8191521404768007,
+    "design_effect": 1.5083778783910817
+   },
+   "crossref": {
+    "n": 623,
+    "share": 0.7656500802568218,
+    "low": 0.722478949478749,
+    "high": 0.809364683570977,
+    "design_effect": 1.676248743661439
+   },
+   "pooled": {
+    "n": 1476,
+    "share": 0.7066395663956639,
+    "low": 0.6614722549211625,
+    "high": 0.7486346103269922,
+    "design_effect": 3.55201335084815,
+    "verdict": "not met"
+   }
+  }
+ },
+ "exam2_gold": {
+  "v2": {
+   "random_400": 0.41969330104923325,
+   "gold_640": 0.4160971905846621
+  },
+  "v2pass": {
+   "random_400": 0.41969330104923325,
+   "gold_640": 0.4160971905846621
+  },
+  "v1": {
+   "random_400": 0.4072185170655159,
+   "gold_640": 0.4013722126929674
+  },
+  "b4": {
+   "random_400": 0.6945392491467577
+  },
+  "tier": {
+   "random_400": 0.19201995012468828,
+   "new_200": 0.16993464052287582
+  }
+ },
+ "exam3_cuad": {
+  "contracts": 102,
+  "read": 102,
+  "title": {
+   "precision": 0.3069306930693069,
+   "recall": 0.30392156862745096,
+   "f1": 0.3054187192118227,
+   "right": 31,
+   "wrong": 70,
+   "missed": 1,
+   "invented": 0,
+   "absent": 0,
+   "unscorable": 0,
+   "scored": 102,
+   "missed_share": 0.00980392156862745,
+   "invented_share": 0.0,
+   "not_stated_right": null
+  },
+  "date": {
+   "precision": 0.7702702702702703,
+   "recall": 0.59375,
+   "f1": 0.6705882352941176,
+   "right": 57,
+   "wrong": 15,
+   "missed": 24,
+   "invented": 2,
+   "absent": 2,
+   "unscorable": 2,
+   "scored": 100,
+   "missed_share": 0.24,
+   "invented_share": 0.02,
+   "not_stated_right": 0.5
+  },
+  "issuer": {
+   "precision": 0.4657534246575342,
+   "recall": 0.3333333333333333,
+   "f1": 0.38857142857142857,
+   "right": 34,
+   "wrong": 39,
+   "missed": 29,
+   "invented": 0,
+   "absent": 0,
+   "unscorable": 0,
+   "scored": 102,
+   "missed_share": 0.28431372549019607,
+   "invented_share": 0.0,
+   "not_stated_right": null
+  },
+  "governing_law": {
+   "kinds_with_a_field": {
+    "policy document": [
+     "governing_authority"
+    ],
+    "legislation": [
+     "jurisdiction"
+    ]
+   },
+   "measurable_contracts": 30,
+   "right": 0,
+   "kinds_of_the_contracts": {
+    "legal filing": 45,
+    "legislation": 22,
+    "policy document": 14,
+    "other": 6,
+    "press release": 5,
+    "technical manual": 4,
+    "research article": 3,
+    "educational worksheet": 1,
+    "financial report": 1,
+    "registration form": 1
+   }
+  }
+ },
+ "exam4_questions": {
+  "share_right": {
+   "record": 0.05485449394797837,
+   "tables": 0.1359773371104816,
+   "bm25": 0.5789338140612929,
+   "full": 0.857326809168169
+  },
+  "h4": {
+   "difference": -0.44295647695081125,
+   "low_one_sided": -0.46852891088302273,
+   "low": -0.47299821031808187,
+   "high": -0.4134612808145766,
+   "design_effect": 1.6553258988686743,
+   "verdict": "not met"
+  }
+ },
+ "exam5_code_checks": {
+  "pass_failures": 0,
+  "failure_kinds": {},
+  "shards_home": 8068,
+  "shards_checked": 100,
+  "documents_checked": 100000,
+  "problems": 0,
+  "first_problems": []
+ },
+ "exam6_population": {
+  "documents": 3400,
+  "gold_documents": 399,
+  "gold_items": 2260,
+  "other_items": 17237,
+  "lam": 0.712916087768379,
+  "ppi": {
+   "point": 0.5580350028155175,
+   "low": 0.53823339895147,
+   "high": 0.5773300479889913,
+   "low_one": 0.5413715547178151,
+   "high_one": 0.574207246176232,
+   "design_effect": 1.937123206780541
+  },
+  "gold_only": {
+   "point": 0.565929203539823,
+   "low": 0.5390314430059105,
+   "high": 0.5926592929933839,
+   "low_one": 0.5431730522394632,
+   "high_one": 0.5882096164511654,
+   "design_effect": 1.3033720693916766
+  },
+  "judge_only": {
+   "point": 0.6273785710622147,
+   "low": 0.6158071973487504,
+   "high": 0.6389636452125219,
+   "low_one": 0.6177016287092243,
+   "high_one": 0.6371402048755517,
+   "design_effect": 2.0393392120518783
+  },
+  "judge_on_gold_documents": 0.6371681415929203,
+  "gold_on_gold_documents": 0.565929203539823,
+  "ppi_classical": {
+   "point": 0.5580350028155175,
+   "low": 0.5443642302819433,
+   "high": 0.5717057753490918,
+   "lam": 0.712916087768379,
+   "n_gold": 2260,
+   "n_rest": 17237
+  },
+  "by_field": {
+   "title": {
+    "lam": 0.6643201958810533,
+    "ppi": {
+     "point": 0.5491632918683894,
+     "low": 0.4939222110807587,
+     "high": 0.6031508882085782,
+     "low_one": 0.5022882835992879,
+     "high_one": 0.5949323573706974,
+     "design_effect": 2.059594606298735
+    },
+    "gold_only": {
+     "point": 0.5316455696202531,
+     "low": 0.4695367552601055,
+     "high": 0.5928769645262685,
+     "low_one": 0.47971269520128906,
+     "high_one": 0.5826972010178118,
+     "design_effect": 1.5574133473745033
+    },
+    "judge_only": {
+     "point": 0.7169531713100178,
+     "low": 0.6960600667988728,
+     "high": 0.7372162636276941,
+     "low_one": 0.6991199750862896,
+     "high_one": 0.7341312755314329,
+     "design_effect": 1.8783057742128357
+    }
+   },
+   "authors": {
+    "lam": 0.7988213891525475,
+    "ppi": {
+     "point": 0.512079600135562,
+     "low": 0.4741011868984045,
+     "high": 0.5478653227717827,
+     "low_one": 0.4807907792925079,
+     "high_one": 0.5425971909146646,
+     "design_effect": 2.0889455238930674
+    },
+    "gold_only": {
+     "point": 0.5322997416020672,
+     "low": 0.47354497354497355,
+     "high": 0.5912596401028277,
+     "low_one": 0.483199771804423,
+     "high_one": 0.5815217391304348,
+     "design_effect": 1.4208812943226392
+    },
+    "judge_only": {
+     "point": 0.5461468169357295,
+     "low": 0.5214385245882981,
+     "high": 0.5712971691370005,
+     "low_one": 0.5252737529214923,
+     "high_one": 0.5672934770321437,
+     "design_effect": 2.1536788958368143
+    }
+   },
+   "date": {
+    "lam": 0.7191732897161406,
+    "ppi": {
+     "point": 0.6715830767597253,
+     "low": 0.627604439249539,
+     "high": 0.7134898595365717,
+     "low_one": 0.634689720953991,
+     "high_one": 0.7071032340547033,
+     "design_effect": 1.8459886073860416
+    },
+    "gold_only": {
+     "point": 0.6777777777777778,
+     "low": 0.6207746454087918,
+     "high": 0.73224043715847,
+     "low_one": 0.6304347826086957,
+     "high_one": 0.7236878453038674,
+     "design_effect": 1.2954536868856696
+    },
+    "judge_only": {
+     "point": 0.7006845052893591,
+     "low": 0.6779035633906961,
+     "high": 0.7229627126650071,
+     "low_one": 0.6818578102839344,
+     "high_one": 0.7192676645742797,
+     "design_effect": 2.0595335025049217
+    }
+   },
+   "issuer": {
+    "lam": 0.6551840957683279,
+    "ppi": {
+     "point": 0.4128357838387023,
+     "low": 0.36416463816190736,
+     "high": 0.4609962234088089,
+     "low_one": 0.37163944733421234,
+     "high_one": 0.4532100522525679,
+     "design_effect": 1.8341539463977676
+    },
+    "gold_only": {
+     "point": 0.455026455026455,
+     "low": 0.394801893022232,
+     "high": 0.5158730158730159,
+     "low_one": 0.40502793296089384,
+     "high_one": 0.5053191489361702,
+     "design_effect": 1.4371852401717213
+    },
+    "judge_only": {
+     "point": 0.5012180267965896,
+     "low": 0.4766340405826387,
+     "high": 0.5258090732328878,
+     "low_one": 0.4804476544009357,
+     "high_one": 0.5221055199756023,
+     "design_effect": 2.108821032402915
+    }
+   },
+   "identifier": {
+    "lam": 0.8063223026670021,
+    "ppi": {
+     "point": 0.7328946855857204,
+     "low": 0.6965956683597307,
+     "high": 0.7667755015917939,
+     "low_one": 0.702573408444897,
+     "high_one": 0.7614555794264952,
+     "design_effect": 1.9824919503144898
+    },
+    "gold_only": {
+     "point": 0.7331460674157303,
+     "low": 0.6787709497206704,
+     "high": 0.7859196674894728,
+     "low_one": 0.6871279104037725,
+     "high_one": 0.7774872457519315,
+     "design_effect": 1.3488339031562384
+    },
+    "judge_only": {
+     "point": 0.7525335076822491,
+     "low": 0.7311441458880806,
+     "high": 0.7733861544675572,
+     "low_one": 0.7347328334550299,
+     "high_one": 0.7700269632625547,
+     "design_effect": 1.8929302754590709
+    }
+   },
+   "place": {
+    "lam": 0.6635986828755127,
+    "ppi": {
+     "point": 0.4860941799268183,
+     "low": 0.4346889296731199,
+     "high": 0.5364336176739978,
+     "low_one": 0.4429617249182096,
+     "high_one": 0.5273947897821345,
+     "design_effect": 2.0662252388160067
+    },
+    "gold_only": {
+     "point": 0.484375,
+     "low": 0.42480211081794195,
+     "high": 0.5454545454545454,
+     "low_one": 0.4339599115419,
+     "high_one": 0.5355329949238579,
+     "design_effect": 1.430811148553185
+    },
+    "judge_only": {
+     "point": 0.5543710021321961,
+     "low": 0.5292876528016888,
+     "high": 0.5783722278679106,
+     "low_one": 0.5335558347156723,
+     "high_one": 0.5747764918916891,
+     "design_effect": 2.0878960940279416
+    }
+   }
+  }
+ },
+ "exam7_tier": {
+  "tier_10m": {
+   "documents": 3399,
+   "gold_documents": 397,
+   "gold_items": 2215,
+   "other_items": 16858,
+   "lam": 0.612306576956636,
+   "ppi": {
+    "point": 0.5060372493941445,
+    "low": 0.4818600312858027,
+    "high": 0.5306115929725929,
+    "low_one": 0.48564109688004065,
+    "high_one": 0.5265239457388672,
+    "design_effect": 1.963664538441019
+   },
+   "gold_only": {
+    "point": 0.5074492099322799,
+    "low": 0.47612665079794836,
+    "high": 0.5381379519011938,
+    "low_one": 0.4815298258671753,
+    "high_one": 0.5328931480914112,
+    "design_effect": 1.3908149840925355
+   },
+   "judge_only": {
+    "point": 0.5677135217322917,
+    "low": 0.5535762769655542,
+    "high": 0.5818577894632517,
+    "low_one": 0.5557410343005834,
+    "high_one": 0.5794767531211062,
+    "design_effect": 2.1512557931547343
+   },
+   "judge_on_gold_documents": 0.5697516930022574,
+   "gold_on_gold_documents": 0.5074492099322799,
+   "ppi_classical": {
+    "point": 0.5060372493941445,
+    "low": 0.4901394923086265,
+    "high": 0.5219350064796625,
+    "lam": 0.612306576956636,
+    "n_gold": 2215,
+    "n_rest": 16858
+   }
+  },
+  "tier_new": {
+   "documents": 1699,
+   "gold_documents": 197,
+   "gold_items": 1102,
+   "other_items": 8315,
+   "lam": 0.6327576008042662,
+   "ppi": {
+    "point": 0.5040096194529256,
+    "low": 0.4681532087855783,
+    "high": 0.5402094109038471,
+    "low_one": 0.473981495794381,
+    "high_one": 0.5345059465674002,
+    "design_effect": 2.135206211671139
+   },
+   "gold_only": {
+    "point": 0.5054446460980037,
+    "low": 0.45895767238611945,
+    "high": 0.5505255620921491,
+    "low_one": 0.46671911650344255,
+    "high_one": 0.5434782608695652,
+    "design_effect": 1.5368905945315865
+   },
+   "judge_only": {
+    "point": 0.5651481363491557,
+    "low": 0.545609520511228,
+    "high": 0.5839335942171622,
+    "low_one": 0.548511392093159,
+    "high_one": 0.5810550784341106,
+    "design_effect": 2.064560184385632
+   },
+   "judge_on_gold_documents": 0.5671506352087115,
+   "gold_on_gold_documents": 0.5054446460980037,
+   "ppi_classical": {
+    "point": 0.5040096194529257,
+    "low": 0.4820444695931009,
+    "high": 0.5259747693127504,
+    "lam": 0.6327576008042662,
+    "n_gold": 1102,
+    "n_rest": 8315
+   }
+  }
+ },
+ "exam8_weak_spots": {
+  "exam2_v2_f1": {
+   "crawl_year=2014": {
+    "documents": 2,
+    "f1": 0.2857142857142857,
+    "low": 0.0,
+    "high": 0.5
+   },
+   "crawl_year=2015": {
+    "documents": 2,
+    "f1": 0.10526315789473684,
+    "low": 0.0,
+    "high": 0.2222222222222222
+   },
+   "crawl_year=2016": {
+    "documents": 1,
+    "f1": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   "crawl_year=2017": {
+    "documents": 42,
+    "f1": 0.43010752688172044,
+    "low": 0.32599118942731276,
+    "high": 0.5360903740569577
+   },
+   "crawl_year=2018": {
+    "documents": 67,
+    "f1": 0.4365482233502538,
+    "low": 0.3630952380952381,
+    "high": 0.5096158993576017
+   },
+   "crawl_year=2019": {
+    "documents": 74,
+    "f1": 0.39819004524886875,
+    "low": 0.32558139534883723,
+    "high": 0.4691372652273126
+   },
+   "crawl_year=2020": {
+    "documents": 66,
+    "f1": 0.3790523690773067,
+    "low": 0.2993189199670367,
+    "high": 0.4557653220275578
+   },
+   "crawl_year=2021": {
+    "documents": 106,
+    "f1": 0.4549483013293944,
+    "low": 0.3961352657004831,
+    "high": 0.5131972567456439
+   },
+   "crawl_year=2022": {
+    "documents": 61,
+    "f1": 0.4463276836158192,
+    "low": 0.3687491270949721,
+    "high": 0.5266457680250783
+   },
+   "crawl_year=2023": {
+    "documents": 67,
+    "f1": 0.45057471264367815,
+    "low": 0.37310195227765725,
+    "high": 0.5260548845742241
+   },
+   "crawl_year=2024": {
+    "documents": 133,
+    "f1": 0.3787128712871287,
+    "low": 0.3212724049834666,
+    "high": 0.43251181770433517
+   },
+   "crawl_year=2025": {
+    "documents": 19,
+    "f1": 0.4032258064516129,
+    "low": 0.272,
+    "high": 0.5585585585585585
+   },
+   "cut_off=False": {
+    "documents": 543,
+    "f1": 0.4202032277346085,
+    "low": 0.3896030980521343,
+    "high": 0.44989292877367654
+   },
+   "cut_off=True": {
+    "documents": 97,
+    "f1": 0.3933884297520661,
+    "low": 0.31914567288865686,
+    "high": 0.46471669645615427
+   },
+   "extractor=docling": {
+    "documents": 455,
+    "f1": 0.4253968253968254,
+    "low": 0.39405689615762873,
+    "high": 0.4583336818333891
+   },
+   "extractor=rolmOCR": {
+    "documents": 185,
+    "f1": 0.3924731182795699,
+    "low": 0.33714704953875296,
+    "high": 0.446602676701234
+   },
+   "long=no": {
+    "documents": 566,
+    "f1": 0.4171494785631518,
+    "low": 0.38707466051607853,
+    "high": 0.44659163718219136
+   },
+   "long=yes": {
+    "documents": 74,
+    "f1": 0.4088176352705411,
+    "low": 0.33593256430505414,
+    "high": 0.48031880536417315
+   },
+   "website_seen=False": {
+    "documents": 477,
+    "f1": 0.43248945147679324,
+    "low": 0.4009322364873867,
+    "high": 0.46352536906134123
+   },
+   "website_seen=True": {
+    "documents": 163,
+    "f1": 0.37398373983739835,
+    "low": 0.32938696363765746,
+    "high": 0.4197536217917831
+   }
+  },
+  "exam6_judge": {
+   "crawl_year=2013": {
+    "documents": 8,
+    "accuracy": 0.5531914893617021,
+    "low": 0.4,
+    "high": 0.6875
+   },
+   "crawl_year=2014": {
+    "documents": 7,
+    "accuracy": 0.6428571428571429,
+    "low": 0.5277777777777778,
+    "high": 0.7592592592592593
+   },
+   "crawl_year=2015": {
+    "documents": 6,
+    "accuracy": 0.7222222222222222,
+    "low": 0.6,
+    "high": 0.8095238095238095
+   },
+   "crawl_year=2016": {
+    "documents": 19,
+    "accuracy": 0.6339285714285714,
+    "low": 0.5408163265306123,
+    "high": 0.744450354609929
+   },
+   "crawl_year=2017": {
+    "documents": 236,
+    "accuracy": 0.6616270698344132,
+    "low": 0.6191166905387906,
+    "high": 0.6986219105099029
+   },
+   "crawl_year=2018": {
+    "documents": 353,
+    "accuracy": 0.6343394359228105,
+    "low": 0.6035550228316016,
+    "high": 0.6663098113307816
+   },
+   "crawl_year=2019": {
+    "documents": 400,
+    "accuracy": 0.6314636283961438,
+    "low": 0.5986151901836732,
+    "high": 0.6620505480943033
+   },
+   "crawl_year=2020": {
+    "documents": 303,
+    "accuracy": 0.6355353075170843,
+    "low": 0.6012514843969982,
+    "high": 0.6696258987661283
+   },
+   "crawl_year=2021": {
+    "documents": 563,
+    "accuracy": 0.6322160148975792,
+    "low": 0.6062265173067238,
+    "high": 0.657772800778695
+   },
+   "crawl_year=2022": {
+    "documents": 369,
+    "accuracy": 0.6237016052880076,
+    "low": 0.5894000424619034,
+    "high": 0.6567908963160765
+   },
+   "crawl_year=2023": {
+    "documents": 377,
+    "accuracy": 0.6046831955922864,
+    "low": 0.5759141790057121,
+    "high": 0.6322788464673404
+   },
+   "crawl_year=2024": {
+    "documents": 645,
+    "accuracy": 0.6140493626254407,
+    "low": 0.5883124379129511,
+    "high": 0.6371209376123771
+   },
+   "crawl_year=2025": {
+    "documents": 114,
+    "accuracy": 0.609984399375975,
+    "low": 0.5610447390811117,
+    "high": 0.6626726727096978
+   },
+   "cut_off=False": {
+    "documents": 2838,
+    "accuracy": 0.641299108218848,
+    "low": 0.6288364825788164,
+    "high": 0.6531167320891085
+   },
+   "cut_off=True": {
+    "documents": 562,
+    "accuracy": 0.5434412265758092,
+    "low": 0.5121600692494853,
+    "high": 0.5746699254495012
+   },
+   "extractor=docling": {
+    "documents": 2404,
+    "accuracy": 0.6450994318181819,
+    "low": 0.6325473692410469,
+    "high": 0.6573167486235556
+   },
+   "extractor=rolmOCR": {
+    "documents": 996,
+    "accuracy": 0.5787928820399927,
+    "low": 0.5561682295810895,
+    "high": 0.600738248692156
+   },
+   "long=no": {
+    "documents": 2927,
+    "accuracy": 0.6533187998393667,
+    "low": 0.6419158217046029,
+    "high": 0.66411449775986
+   },
+   "long=yes": {
+    "documents": 473,
+    "accuracy": 0.40476190476190477,
+    "low": 0.3762803896591223,
+    "high": 0.43203048568602814
+   },
+   "website_seen=False": {
+    "documents": 2563,
+    "accuracy": 0.6399567596784002,
+    "low": 0.6276101022444321,
+    "high": 0.65295357607482
+   },
+   "website_seen=True": {
+    "documents": 837,
+    "accuracy": 0.5847780126849894,
+    "low": 0.562419352963623,
+    "high": 0.6058860163282395
+   }
+  },
+  "exam7_tier_new_judge": {
+   "crawl_year=2013": {
+    "documents": 8,
+    "accuracy": 0.6046511627906976,
+    "low": 0.43243243243243246,
+    "high": 0.7407407407407407
+   },
+   "crawl_year=2014": {
+    "documents": 6,
+    "accuracy": 0.5862068965517241,
+    "low": 0.3181818181818182,
+    "high": 0.8333333333333334
+   },
+   "crawl_year=2015": {
+    "documents": 1,
+    "accuracy": 0.6666666666666666,
+    "low": 0.6666666666666666,
+    "high": 0.6666666666666666
+   },
+   "crawl_year=2016": {
+    "documents": 1,
+    "accuracy": 0.3333333333333333,
+    "low": 0.3333333333333333,
+    "high": 0.3333333333333333
+   },
+   "crawl_year=2017": {
+    "documents": 115,
+    "accuracy": 0.6298507462686567,
+    "low": 0.5690143010415031,
+    "high": 0.6862767379679144
+   },
+   "crawl_year=2018": {
+    "documents": 167,
+    "accuracy": 0.5811240721102863,
+    "low": 0.5271775001088423,
+    "high": 0.6336216515357991
+   },
+   "crawl_year=2019": {
+    "documents": 144,
+    "accuracy": 0.5264516129032258,
+    "low": 0.4600677083333333,
+    "high": 0.5878693998617025
+   },
+   "crawl_year=2020": {
+    "documents": 139,
+    "accuracy": 0.5462724935732648,
+    "low": 0.4884656725393779,
+    "high": 0.6024936387910841
+   },
+   "crawl_year=2021": {
+    "documents": 299,
+    "accuracy": 0.5611638954869359,
+    "low": 0.5201588908214705,
+    "high": 0.607321779623933
+   },
+   "crawl_year=2022": {
+    "documents": 296,
+    "accuracy": 0.571773220747889,
+    "low": 0.5257882642040472,
+    "high": 0.6151656037257597
+   },
+   "crawl_year=2023": {
+    "documents": 177,
+    "accuracy": 0.5805439330543933,
+    "low": 0.5278336197021765,
+    "high": 0.6315818234109865
+   },
+   "crawl_year=2024": {
+    "documents": 284,
+    "accuracy": 0.535645472061657,
+    "low": 0.48918675069600687,
+    "high": 0.5814441849119061
+   },
+   "crawl_year=2025": {
+    "documents": 62,
+    "accuracy": 0.5805471124620061,
+    "low": 0.4672741433021807,
+    "high": 0.6607958059390491
+   },
+   "cut_off=False": {
+    "documents": 1335,
+    "accuracy": 0.582886301190632,
+    "low": 0.5638836031629,
+    "high": 0.6015909408986377
+   },
+   "cut_off=True": {
+    "documents": 364,
+    "accuracy": 0.48576214405360135,
+    "low": 0.4416956300529391,
+    "high": 0.5283716633914681
+   },
+   "extractor=docling": {
+    "documents": 1098,
+    "accuracy": 0.5787888395688016,
+    "low": 0.5568811884012222,
+    "high": 0.6008105955848925
+   },
+   "extractor=rolmOCR": {
+    "documents": 601,
+    "accuracy": 0.5355086372360844,
+    "low": 0.4992882310503018,
+    "high": 0.5693741067704903
+   },
+   "long=no": {
+    "documents": 1434,
+    "accuracy": 0.604849201655825,
+    "low": 0.5860450943675556,
+    "high": 0.6251340908192009
+   },
+   "long=yes": {
+    "documents": 265,
+    "accuracy": 0.21552604698672115,
+    "low": 0.17810818649238305,
+    "high": 0.25425572008981073
+   },
+   "website_seen=False": {
+    "documents": 1298,
+    "accuracy": 0.5866813428728673,
+    "low": 0.5645732373454466,
+    "high": 0.6092391709209535
+   },
+   "website_seen=True": {
+    "documents": 401,
+    "accuracy": 0.48984302862419205,
+    "low": 0.4545048676497324,
+    "high": 0.5261534316225088
+   }
+  }
+ },
+ "h1_gpu": {
+  "session_c2": {
+   "version": "v2",
+   "cut": 0.7447864981625457,
+   "split": {
+    "tier": 22,
+    "pipe": 13,
+    "window": 5
+   },
+   "program_cap": [
+    10000,
+    3500
+   ],
+   "deadline": 1797582786.0,
+   "pass": {
+    "files_to_do": 214,
+    "tier_groups_left_out": 10153,
+    "tier_rows_left_out": 10150208,
+    "row_groups": 11154,
+    "documents": 11148529,
+    "bytes": 134042117802,
+    "fetch_s": 4845.9663597110775,
+    "cpu_s": 14597.435731798007,
+    "full_shards": 1076,
+    "tier_files": 65,
+    "tier_rows": 11148529,
+    "files_left_at_the_stop": 149,
+    "seconds": 1826.3,
+    "final": true,
+    "counted_requests": 65,
+    "gb_per_s": 0.0734,
+    "failures": []
+   },
+   "full": {
+    "shards": 1076,
+    "documents": 1076000,
+    "failures": 0,
+    "hard": 1076000,
+    "offered": 11229,
+    "tag_s": 1262.214465379715,
+    "prep_s": 1438.9775331020355,
+    "cpu_s": 10181.398102283478
+   },
+   "seconds": {
+    "pass": 1845.2,
+    "exam_reads": 1069.0
+   },
+   "reader": {
+    "read": 10672,
+    "card_seconds": 1078.6,
+    "waiting_left": 557,
+    "dropped": 0,
+    "error_at_start": null,
+    "error": null
+   },
+   "exam_reads": 0,
+   "exam_jobs_rebuilt": 3400,
+   "revoted": {
+    "documents": 10672,
+    "shards": 1069
+   },
+   "pre_tokens": {
+    "ok": true,
+    "why": "",
+    "windows": 256
+   },
+   "page_candidates": 2000,
+   "earlier_runs": [
+    {
+     "files_to_do": 531,
+     "tier_groups_left_out": 9403,
+     "tier_rows_left_out": 9402120,
+     "row_groups": 15259,
+     "documents": 15258198,
+     "bytes": 181426520594,
+     "fetch_s": 7117.949195456957,
+     "cpu_s": 22939.86736472691,
+     "full_shards": 1115,
+     "kept_documents": 2256,
+     "tier_files": 58,
+     "tier_rows": 14573198,
+     "seconds": 2230.1,
+     "final": false,
+     "counted_requests": 279,
+     "gb_per_s": 0.0814,
+     "failures": []
+    },
+    {
+     "files_to_do": 473,
+     "tier_groups_left_out": 44125,
+     "tier_rows_left_out": 44114467,
+     "row_groups": 51422,
+     "documents": 51412172,
+     "bytes": 619502070942,
+     "fetch_s": 24703.35079870287,
+     "cpu_s": 68692.84589555702,
+     "full_shards": 4489,
+     "kept_documents": 6387,
+     "tier_files": 258,
+     "tier_rows": 50982172,
+     "memory_waits": 142,
+     "seconds": 8000.7,
+     "final": false,
+     "counted_requests": 265,
+     "gb_per_s": 0.0774,
+     "failures": []
+    }
+   ],
+   "done_before": {
+    "shards": 1143,
+    "tier_files": 48
+   },
+   "prelude": null
+  }
+ },
+ "h1_time": {
+  "documents": 8068000,
+  "production_hours": 7.533,
+  "all_hours": 11.771,
+  "seconds_per_document": 0.003361369739769116,
+  "all_in_seconds_per_document": 0.005252094294183256,
+  "b4_seconds_per_document": 0.381,
+  "ratio": 0.008822492755299517,
+  "all_in_ratio": 0.013785024394181772,
+  "under_one_hundredth": true
+ },
+ "h7_exploratory": {
+  "note": "not measured: session C2's pass wrote no exam reads (D72)"
+ },
+ "exploratory_word_spans": {
+  "gold_400": {
+   "values_grown": {
+    "issuer": 39,
+    "place": 17,
+    "title": 29,
+    "identifier": 11
+   },
+   "f1_stored": 0.41969330104923325,
+   "f1_grown": 0.43422114608555284,
+   "difference": 0.014527845036319598,
+   "low_one": 0.008224268322675837,
+   "high_one": 0.021617510224395727,
+   "by_field": {
+    "title": [
+     0.5333333333333333,
+     0.5472222222222223
+    ],
+    "authors": [
+     0.2947976878612717,
+     0.2947976878612717
+    ],
+    "date": [
+     0.5944584382871536,
+     0.5944584382871536
+    ],
+    "issuer": [
+     0.3779527559055118,
+     0.39763779527559057
+    ],
+    "identifier": [
+     0.2345679012345679,
+     0.2716049382716049
+    ],
+    "place": [
+     0.25507246376811593,
+     0.28405797101449276
+    ]
+   }
+  },
+  "h6_titles": {
+   "documents": 1476,
+   "titles_grown": 101,
+   "share_stored": 0.7066395663956639,
+   "share_grown": 0.7079945799457995
+  }
+ },
+ "verdicts": {
+  "H1": "not met",
+  "H2": "met",
+  "H3": "not testable: no core value was accepted (D42)",
+  "H4": "not met",
+  "H5": "met",
+  "H6": "not met",
+  "H7": "not testable as sealed: no value is accepted, so no field can be fixed (D42), and the exploratory version is below"
+ },
+ "seal": "seal holds"
+}

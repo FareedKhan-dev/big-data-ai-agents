@@ -1,0 +1,48 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[test]"
+      - name: Lint
+        run: python -m pyflakes refinery scripts vm tests tools
+      - name: The sealed predictions and exam rules are unchanged
+        run: python tools/check_seal.py check
+      - name: Fetch the public test documents at the pinned revision
+        run: python scripts/fetch_fixtures.py
+      - name: Tests, the notebook's cells included
+        run: python -m pytest -rs
+
+  quickstart:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Install as the README says
+        run: pip install -e ".[notebook]"
+      - name: Run every cell of the notebook from a fresh clone
+        run: jupyter execute notebook/pdf_refinery.ipynb

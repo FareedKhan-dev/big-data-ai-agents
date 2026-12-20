@@ -1,0 +1,19 @@
+* text=auto eol=lf
+
+# exact bytes: their hashes are sealed, or they are records
+notes/hypotheses.md -text
+notes/hypotheses.sha256 -text
+refinery/matching.py -text
+refinery/toolbox.py -text
+refinery/cuad.py -text
+data/cuad/gold.json -text
+backups/** -text
+runs/** -text
+
+*.parquet binary
+*.bin binary
+*.gif binary
+*.png binary
+
+# the language bar counts the package, not the notebooks' outputs
+*.ipynb linguist-documentation

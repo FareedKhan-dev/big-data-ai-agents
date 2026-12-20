@@ -1,0 +1,12 @@
+{"t": 1797472194.1014404, "event": "create", "vm": 1, "flavor": "A6000-spot", "usd_per_hour": 0.4}
+{"t": 1797474134.5167315, "event": "delete", "vm": 1}
+{"t": 1797474169.6275232, "event": "create", "vm": 2, "flavor": "A6000-spot", "usd_per_hour": 0.4}
+{"t": 1797475419.6102338, "event": "delete", "vm": 2}
+{"t": 1797498308.0796342, "event": "create", "vm": 3, "flavor": "A6000-spot", "usd_per_hour": 0.4}
+{"t": 1797500707.6665735, "event": "delete", "vm": 3, "note": "deleted outside our code after the chain failed (tagger_pick); time from the provider's bill, 0.2711 USD for Dec 17 06:00 to 23:59 UTC at 0.40672 USD an hour"}
+{"t": 1797505338.4003036, "event": "create", "vm": 4, "flavor": "A6000", "usd_per_hour": 0.5}
+{"t": 1797515002.7810676, "event": "delete", "vm": 4}
+{"t": 1797518976.9436662, "event": "create", "vm": 5, "flavor": "A6000-spot", "usd_per_hour": 0.4}
+{"t": 1797526454.3086183, "event": "delete", "vm": 5}
+{"t": 1797563577.51515, "event": "create", "vm": 6, "flavor": "A6000-spot", "usd_per_hour": 0.4}
+{"t": 1797583219.6812584, "event": "delete", "vm": 6}

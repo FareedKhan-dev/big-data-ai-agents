@@ -1,0 +1,18 @@
+{"t": 1797579478.1830337, "event": "create", "vm": 11, "machine": 0, "flavor": "cpu-8", "usd_per_hour": 0.6000000000000001}
+{"t": 1797579479.4310176, "event": "create", "vm": 12, "machine": 1, "flavor": "cpu-8", "usd_per_hour": 0.6000000000000001}
+{"t": 1797579480.7545972, "event": "create", "vm": 13, "machine": 2, "flavor": "cpu-8", "usd_per_hour": 0.6000000000000001}
+{"t": 1797579481.8771403, "event": "create", "vm": 14, "machine": 3, "flavor": "cpu-8", "usd_per_hour": 0.6000000000000001}
+{"t": 1797580484.0864694, "event": "start", "vm": 11, "machine": 0}
+{"t": 1797580550.5614543, "event": "create", "vm": 15, "machine": 1, "flavor": "cpu-8", "usd_per_hour": 0.6000000000000001}
+{"t": 1797580670.8540416, "event": "create", "vm": 16, "machine": 2, "flavor": "cpu-8", "usd_per_hour": 0.6000000000000001}
+{"t": 1797580671.894799, "event": "create", "vm": 17, "machine": 3, "flavor": "cpu-8", "usd_per_hour": 0.6000000000000001}
+{"t": 1797581422.2102726, "event": "start", "vm": 15, "machine": 1}
+{"t": 1797581422.419798, "event": "start", "vm": 17, "machine": 3}
+{"t": 1797581448.9685097, "event": "start", "vm": 12, "machine": 2}
+{"t": 1797582198.3584123, "event": "delete", "vm": 13, "machine": -1, "why": "never started", "http": 200}
+{"t": 1797583597.1875544, "event": "delete", "vm": 16, "machine": -1, "why": "never started", "http": 200}
+{"t": 1797585030.202246, "event": "delete", "vm": 14, "machine": -1, "why": "never started", "http": 200}
+{"t": 1797588443.7333753, "event": "delete", "vm": 15, "machine": 1, "why": "done and home", "http": 200}
+{"t": 1797588690.1540127, "event": "delete", "vm": 17, "machine": 3, "why": "done and home", "http": 200}
+{"t": 1797588884.6127443, "event": "delete", "vm": 11, "machine": 0, "why": "done and home", "http": 200}
+{"t": 1797589303.9878173, "event": "delete", "vm": 12, "machine": 2, "why": "done and home", "http": 200}

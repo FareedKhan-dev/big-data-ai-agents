@@ -1,0 +1,1266 @@
+{
+ "gold_documents": {
+  "random": 400,
+  "spread": 240,
+  "new": 200
+ },
+ "systems": {
+  "v2": {
+   "random_400": {
+    "precision": 0.39423805913570886,
+    "recall": 0.4486626402070751,
+    "f1": 0.41969330104923325,
+    "right": 520,
+    "wrong": 443,
+    "missed": 196,
+    "invented": 356,
+    "absent": 759,
+    "unscorable": 126,
+    "scored": 2274,
+    "missed_share": 0.08619173262972735,
+    "invented_share": 0.1565523306948109,
+    "not_stated_right": 0.6807174887892377,
+    "documents": 400,
+    "f1_low": 0.38689932869938976,
+    "f1_high": 0.45329155847886604,
+    "design_effect": 1.4584584435860484,
+    "by_field": {
+     "title": {
+      "precision": 0.5203252032520326,
+      "recall": 0.5470085470085471,
+      "f1": 0.5333333333333333,
+      "right": 192,
+      "wrong": 149,
+      "missed": 10,
+      "invented": 28,
+      "absent": 18,
+      "unscorable": 3,
+      "scored": 397,
+      "missed_share": 0.02518891687657431,
+      "invented_share": 0.07052896725440806,
+      "not_stated_right": 0.391304347826087
+     },
+     "authors": {
+      "precision": 0.24170616113744076,
+      "recall": 0.37777777777777777,
+      "f1": 0.2947976878612717,
+      "right": 51,
+      "wrong": 62,
+      "missed": 22,
+      "invented": 98,
+      "absent": 155,
+      "unscorable": 12,
+      "scored": 388,
+      "missed_share": 0.05670103092783505,
+      "invented_share": 0.25257731958762886,
+      "not_stated_right": 0.6126482213438735
+     },
+     "date": {
+      "precision": 0.6276595744680851,
+      "recall": 0.5645933014354066,
+      "f1": 0.5944584382871536,
+      "right": 118,
+      "wrong": 42,
+      "missed": 49,
+      "invented": 28,
+      "absent": 126,
+      "unscorable": 37,
+      "scored": 363,
+      "missed_share": 0.1349862258953168,
+      "invented_share": 0.07713498622589532,
+      "not_stated_right": 0.8181818181818182
+     },
+     "issuer": {
+      "precision": 0.375,
+      "recall": 0.38095238095238093,
+      "f1": 0.3779527559055118,
+      "right": 96,
+      "wrong": 104,
+      "missed": 52,
+      "invented": 56,
+      "absent": 76,
+      "unscorable": 16,
+      "scored": 384,
+      "missed_share": 0.13541666666666666,
+      "invented_share": 0.14583333333333334,
+      "not_stated_right": 0.5757575757575758
+     },
+     "identifier": {
+      "precision": 0.1958762886597938,
+      "recall": 0.2923076923076923,
+      "f1": 0.2345679012345679,
+      "right": 19,
+      "wrong": 28,
+      "missed": 18,
+      "invented": 50,
+      "absent": 242,
+      "unscorable": 43,
+      "scored": 357,
+      "missed_share": 0.05042016806722689,
+      "invented_share": 0.1400560224089636,
+      "not_stated_right": 0.8287671232876712
+     },
+     "place": {
+      "precision": 0.2222222222222222,
+      "recall": 0.29931972789115646,
+      "f1": 0.25507246376811593,
+      "right": 44,
+      "wrong": 58,
+      "missed": 45,
+      "invented": 96,
+      "absent": 142,
+      "unscorable": 15,
+      "scored": 385,
+      "missed_share": 0.11688311688311688,
+      "invented_share": 0.24935064935064935,
+      "not_stated_right": 0.5966386554621849
+     }
+    }
+   },
+   "gold_640": {
+    "precision": 0.38755304101838756,
+    "recall": 0.4491803278688525,
+    "f1": 0.4160971905846621,
+    "right": 822,
+    "wrong": 696,
+    "missed": 312,
+    "invented": 603,
+    "absent": 1203,
+    "unscorable": 204,
+    "scored": 3636,
+    "missed_share": 0.0858085808580858,
+    "invented_share": 0.16584158415841585,
+    "not_stated_right": 0.6661129568106312,
+    "documents": 640,
+    "f1_low": 0.3881802757490865,
+    "f1_high": 0.44422280281971016,
+    "design_effect": 1.5742880294665322,
+    "by_field": {
+     "title": {
+      "precision": 0.504258943781942,
+      "recall": 0.5323741007194245,
+      "f1": 0.5179352580927384,
+      "right": 296,
+      "wrong": 240,
+      "missed": 20,
+      "invented": 51,
+      "absent": 29,
+      "unscorable": 4,
+      "scored": 636,
+      "missed_share": 0.031446540880503145,
+      "invented_share": 0.08018867924528301,
+      "not_stated_right": 0.3625
+     },
+     "authors": {
+      "precision": 0.20987654320987653,
+      "recall": 0.34,
+      "f1": 0.2595419847328244,
+      "right": 68,
+      "wrong": 95,
+      "missed": 37,
+      "invented": 161,
+      "absent": 253,
+      "unscorable": 26,
+      "scored": 614,
+      "missed_share": 0.06026058631921824,
+      "invented_share": 0.26221498371335505,
+      "not_stated_right": 0.6111111111111112
+     },
+     "date": {
+      "precision": 0.6269592476489029,
+      "recall": 0.6024096385542169,
+      "f1": 0.6144393241167435,
+      "right": 200,
+      "wrong": 60,
+      "missed": 72,
+      "invented": 59,
+      "absent": 189,
+      "unscorable": 60,
+      "scored": 580,
+      "missed_share": 0.12413793103448276,
+      "invented_share": 0.10172413793103448,
+      "not_stated_right": 0.7620967741935484
+     },
+     "issuer": {
+      "precision": 0.3723150357995227,
+      "recall": 0.39,
+      "f1": 0.38095238095238093,
+      "right": 156,
+      "wrong": 163,
+      "missed": 81,
+      "invented": 100,
+      "absent": 116,
+      "unscorable": 24,
+      "scored": 616,
+      "missed_share": 0.1314935064935065,
+      "invented_share": 0.16233766233766234,
+      "not_stated_right": 0.5370370370370371
+     },
+     "identifier": {
+      "precision": 0.17391304347826086,
+      "recall": 0.2857142857142857,
+      "f1": 0.21621621621621623,
+      "right": 28,
+      "wrong": 46,
+      "missed": 24,
+      "invented": 87,
+      "absent": 388,
+      "unscorable": 67,
+      "scored": 573,
+      "missed_share": 0.041884816753926704,
+      "invented_share": 0.1518324607329843,
+      "not_stated_right": 0.8168421052631579
+     },
+     "place": {
+      "precision": 0.2379421221864952,
+      "recall": 0.30327868852459017,
+      "f1": 0.26666666666666666,
+      "right": 74,
+      "wrong": 92,
+      "missed": 78,
+      "invented": 145,
+      "absent": 228,
+      "unscorable": 23,
+      "scored": 617,
+      "missed_share": 0.12641815235008103,
+      "invented_share": 0.23500810372771475,
+      "not_stated_right": 0.6112600536193029
+     }
+    }
+   }
+  },
+  "v2pass": {
+   "random_400": {
+    "precision": 0.39423805913570886,
+    "recall": 0.4486626402070751,
+    "f1": 0.41969330104923325,
+    "right": 520,
+    "wrong": 443,
+    "missed": 196,
+    "invented": 356,
+    "absent": 759,
+    "unscorable": 126,
+    "scored": 2274,
+    "missed_share": 0.08619173262972735,
+    "invented_share": 0.1565523306948109,
+    "not_stated_right": 0.6807174887892377,
+    "documents": 400,
+    "f1_low": 0.38689932869938976,
+    "f1_high": 0.45329155847886604,
+    "design_effect": 1.4584584435860484,
+    "by_field": {
+     "title": {
+      "precision": 0.5203252032520326,
+      "recall": 0.5470085470085471,
+      "f1": 0.5333333333333333,
+      "right": 192,
+      "wrong": 149,
+      "missed": 10,
+      "invented": 28,
+      "absent": 18,
+      "unscorable": 3,
+      "scored": 397,
+      "missed_share": 0.02518891687657431,
+      "invented_share": 0.07052896725440806,
+      "not_stated_right": 0.391304347826087
+     },
+     "authors": {
+      "precision": 0.24170616113744076,
+      "recall": 0.37777777777777777,
+      "f1": 0.2947976878612717,
+      "right": 51,
+      "wrong": 62,
+      "missed": 22,
+      "invented": 98,
+      "absent": 155,
+      "unscorable": 12,
+      "scored": 388,
+      "missed_share": 0.05670103092783505,
+      "invented_share": 0.25257731958762886,
+      "not_stated_right": 0.6126482213438735
+     },
+     "date": {
+      "precision": 0.6276595744680851,
+      "recall": 0.5645933014354066,
+      "f1": 0.5944584382871536,
+      "right": 118,
+      "wrong": 42,
+      "missed": 49,
+      "invented": 28,
+      "absent": 126,
+      "unscorable": 37,
+      "scored": 363,
+      "missed_share": 0.1349862258953168,
+      "invented_share": 0.07713498622589532,
+      "not_stated_right": 0.8181818181818182
+     },
+     "issuer": {
+      "precision": 0.375,
+      "recall": 0.38095238095238093,
+      "f1": 0.3779527559055118,
+      "right": 96,
+      "wrong": 104,
+      "missed": 52,
+      "invented": 56,
+      "absent": 76,
+      "unscorable": 16,
+      "scored": 384,
+      "missed_share": 0.13541666666666666,
+      "invented_share": 0.14583333333333334,
+      "not_stated_right": 0.5757575757575758
+     },
+     "identifier": {
+      "precision": 0.1958762886597938,
+      "recall": 0.2923076923076923,
+      "f1": 0.2345679012345679,
+      "right": 19,
+      "wrong": 28,
+      "missed": 18,
+      "invented": 50,
+      "absent": 242,
+      "unscorable": 43,
+      "scored": 357,
+      "missed_share": 0.05042016806722689,
+      "invented_share": 0.1400560224089636,
+      "not_stated_right": 0.8287671232876712
+     },
+     "place": {
+      "precision": 0.2222222222222222,
+      "recall": 0.29931972789115646,
+      "f1": 0.25507246376811593,
+      "right": 44,
+      "wrong": 58,
+      "missed": 45,
+      "invented": 96,
+      "absent": 142,
+      "unscorable": 15,
+      "scored": 385,
+      "missed_share": 0.11688311688311688,
+      "invented_share": 0.24935064935064935,
+      "not_stated_right": 0.5966386554621849
+     }
+    }
+   },
+   "gold_640": {
+    "precision": 0.38755304101838756,
+    "recall": 0.4491803278688525,
+    "f1": 0.4160971905846621,
+    "right": 822,
+    "wrong": 696,
+    "missed": 312,
+    "invented": 603,
+    "absent": 1203,
+    "unscorable": 204,
+    "scored": 3636,
+    "missed_share": 0.0858085808580858,
+    "invented_share": 0.16584158415841585,
+    "not_stated_right": 0.6661129568106312,
+    "documents": 640,
+    "f1_low": 0.3881802757490865,
+    "f1_high": 0.44422280281971016,
+    "design_effect": 1.5742880294665322,
+    "by_field": {
+     "title": {
+      "precision": 0.504258943781942,
+      "recall": 0.5323741007194245,
+      "f1": 0.5179352580927384,
+      "right": 296,
+      "wrong": 240,
+      "missed": 20,
+      "invented": 51,
+      "absent": 29,
+      "unscorable": 4,
+      "scored": 636,
+      "missed_share": 0.031446540880503145,
+      "invented_share": 0.08018867924528301,
+      "not_stated_right": 0.3625
+     },
+     "authors": {
+      "precision": 0.20987654320987653,
+      "recall": 0.34,
+      "f1": 0.2595419847328244,
+      "right": 68,
+      "wrong": 95,
+      "missed": 37,
+      "invented": 161,
+      "absent": 253,
+      "unscorable": 26,
+      "scored": 614,
+      "missed_share": 0.06026058631921824,
+      "invented_share": 0.26221498371335505,
+      "not_stated_right": 0.6111111111111112
+     },
+     "date": {
+      "precision": 0.6269592476489029,
+      "recall": 0.6024096385542169,
+      "f1": 0.6144393241167435,
+      "right": 200,
+      "wrong": 60,
+      "missed": 72,
+      "invented": 59,
+      "absent": 189,
+      "unscorable": 60,
+      "scored": 580,
+      "missed_share": 0.12413793103448276,
+      "invented_share": 0.10172413793103448,
+      "not_stated_right": 0.7620967741935484
+     },
+     "issuer": {
+      "precision": 0.3723150357995227,
+      "recall": 0.39,
+      "f1": 0.38095238095238093,
+      "right": 156,
+      "wrong": 163,
+      "missed": 81,
+      "invented": 100,
+      "absent": 116,
+      "unscorable": 24,
+      "scored": 616,
+      "missed_share": 0.1314935064935065,
+      "invented_share": 0.16233766233766234,
+      "not_stated_right": 0.5370370370370371
+     },
+     "identifier": {
+      "precision": 0.17391304347826086,
+      "recall": 0.2857142857142857,
+      "f1": 0.21621621621621623,
+      "right": 28,
+      "wrong": 46,
+      "missed": 24,
+      "invented": 87,
+      "absent": 388,
+      "unscorable": 67,
+      "scored": 573,
+      "missed_share": 0.041884816753926704,
+      "invented_share": 0.1518324607329843,
+      "not_stated_right": 0.8168421052631579
+     },
+     "place": {
+      "precision": 0.2379421221864952,
+      "recall": 0.30327868852459017,
+      "f1": 0.26666666666666666,
+      "right": 74,
+      "wrong": 92,
+      "missed": 78,
+      "invented": 145,
+      "absent": 228,
+      "unscorable": 23,
+      "scored": 617,
+      "missed_share": 0.12641815235008103,
+      "invented_share": 0.23500810372771475,
+      "not_stated_right": 0.6112600536193029
+     }
+    }
+   }
+  },
+  "v1": {
+   "random_400": {
+    "precision": 0.3733812949640288,
+    "recall": 0.44779982743744606,
+    "f1": 0.4072185170655159,
+    "right": 519,
+    "wrong": 464,
+    "missed": 176,
+    "invented": 407,
+    "absent": 717,
+    "unscorable": 117,
+    "scored": 2283,
+    "missed_share": 0.07709154621112571,
+    "invented_share": 0.1782742006132282,
+    "not_stated_right": 0.6379003558718861,
+    "documents": 400,
+    "f1_low": 0.37479462900594007,
+    "f1_high": 0.43957808827421657,
+    "design_effect": 1.4874421055329603,
+    "by_field": {
+     "title": {
+      "precision": 0.5338753387533876,
+      "recall": 0.5612535612535613,
+      "f1": 0.5472222222222223,
+      "right": 197,
+      "wrong": 143,
+      "missed": 11,
+      "invented": 29,
+      "absent": 17,
+      "unscorable": 3,
+      "scored": 397,
+      "missed_share": 0.027707808564231738,
+      "invented_share": 0.07304785894206549,
+      "not_stated_right": 0.3695652173913043
+     },
+     "authors": {
+      "precision": 0.18421052631578946,
+      "recall": 0.3111111111111111,
+      "f1": 0.23140495867768596,
+      "right": 42,
+      "wrong": 71,
+      "missed": 22,
+      "invented": 115,
+      "absent": 140,
+      "unscorable": 10,
+      "scored": 390,
+      "missed_share": 0.05641025641025641,
+      "invented_share": 0.2948717948717949,
+      "not_stated_right": 0.5490196078431373
+     },
+     "date": {
+      "precision": 0.5781990521327014,
+      "recall": 0.583732057416268,
+      "f1": 0.580952380952381,
+      "right": 122,
+      "wrong": 46,
+      "missed": 41,
+      "invented": 43,
+      "absent": 114,
+      "unscorable": 34,
+      "scored": 366,
+      "missed_share": 0.11202185792349727,
+      "invented_share": 0.11748633879781421,
+      "not_stated_right": 0.7261146496815286
+     },
+     "issuer": {
+      "precision": 0.3726235741444867,
+      "recall": 0.3888888888888889,
+      "f1": 0.38058252427184464,
+      "right": 98,
+      "wrong": 107,
+      "missed": 47,
+      "invented": 58,
+      "absent": 75,
+      "unscorable": 15,
+      "scored": 385,
+      "missed_share": 0.12207792207792208,
+      "invented_share": 0.15064935064935064,
+      "not_stated_right": 0.5639097744360902
+     },
+     "identifier": {
+      "precision": 0.18811881188118812,
+      "recall": 0.2923076923076923,
+      "f1": 0.2289156626506024,
+      "right": 19,
+      "wrong": 28,
+      "missed": 18,
+      "invented": 54,
+      "absent": 238,
+      "unscorable": 43,
+      "scored": 357,
+      "missed_share": 0.05042016806722689,
+      "invented_share": 0.15126050420168066,
+      "not_stated_right": 0.815068493150685
+     },
+     "place": {
+      "precision": 0.18807339449541285,
+      "recall": 0.2789115646258503,
+      "f1": 0.22465753424657534,
+      "right": 41,
+      "wrong": 69,
+      "missed": 37,
+      "invented": 108,
+      "absent": 133,
+      "unscorable": 12,
+      "scored": 388,
+      "missed_share": 0.09536082474226804,
+      "invented_share": 0.27835051546391754,
+      "not_stated_right": 0.5518672199170125
+     }
+    }
+   },
+   "gold_640": {
+    "precision": 0.36383829409151486,
+    "recall": 0.44754098360655736,
+    "f1": 0.4013722126929674,
+    "right": 819,
+    "wrong": 737,
+    "missed": 274,
+    "invented": 695,
+    "absent": 1128,
+    "unscorable": 187,
+    "scored": 3653,
+    "missed_share": 0.07500684369011772,
+    "invented_share": 0.19025458527237887,
+    "not_stated_right": 0.6187602852441031,
+    "documents": 640,
+    "f1_low": 0.3746514024019774,
+    "f1_high": 0.4278982558607132,
+    "design_effect": 1.5559259291377172,
+    "by_field": {
+     "title": {
+      "precision": 0.5085324232081911,
+      "recall": 0.5359712230215827,
+      "f1": 0.521891418563923,
+      "right": 298,
+      "wrong": 240,
+      "missed": 18,
+      "invented": 48,
+      "absent": 29,
+      "unscorable": 7,
+      "scored": 633,
+      "missed_share": 0.02843601895734597,
+      "invented_share": 0.07582938388625593,
+      "not_stated_right": 0.37662337662337664
+     },
+     "authors": {
+      "precision": 0.15789473684210525,
+      "recall": 0.285,
+      "f1": 0.20320855614973263,
+      "right": 57,
+      "wrong": 109,
+      "missed": 34,
+      "invented": 195,
+      "absent": 224,
+      "unscorable": 21,
+      "scored": 619,
+      "missed_share": 0.05492730210016155,
+      "invented_share": 0.3150242326332795,
+      "not_stated_right": 0.5346062052505967
+     },
+     "date": {
+      "precision": 0.5873925501432665,
+      "recall": 0.6174698795180723,
+      "f1": 0.6020558002936858,
+      "right": 205,
+      "wrong": 65,
+      "missed": 62,
+      "invented": 79,
+      "absent": 172,
+      "unscorable": 57,
+      "scored": 583,
+      "missed_share": 0.10634648370497427,
+      "invented_share": 0.13550600343053174,
+      "not_stated_right": 0.6852589641434262
+     },
+     "issuer": {
+      "precision": 0.3741339491916859,
+      "recall": 0.405,
+      "f1": 0.38895558223289317,
+      "right": 162,
+      "wrong": 167,
+      "missed": 71,
+      "invented": 104,
+      "absent": 115,
+      "unscorable": 21,
+      "scored": 619,
+      "missed_share": 0.1147011308562197,
+      "invented_share": 0.1680129240710824,
+      "not_stated_right": 0.5251141552511416
+     },
+     "identifier": {
+      "precision": 0.1676300578034682,
+      "recall": 0.29591836734693877,
+      "f1": 0.2140221402214022,
+      "right": 29,
+      "wrong": 45,
+      "missed": 24,
+      "invented": 99,
+      "absent": 380,
+      "unscorable": 63,
+      "scored": 577,
+      "missed_share": 0.0415944540727903,
+      "invented_share": 0.17157712305025996,
+      "not_stated_right": 0.7933194154488518
+     },
+     "place": {
+      "precision": 0.19484240687679083,
+      "recall": 0.2786885245901639,
+      "f1": 0.22934232715008432,
+      "right": 68,
+      "wrong": 111,
+      "missed": 65,
+      "invented": 170,
+      "absent": 208,
+      "unscorable": 18,
+      "scored": 622,
+      "missed_share": 0.1045016077170418,
+      "invented_share": 0.2733118971061093,
+      "not_stated_right": 0.5502645502645502
+     }
+    }
+   }
+  },
+  "b4": {
+   "random_400": {
+    "precision": 0.6869198312236287,
+    "recall": 0.7023295944779983,
+    "f1": 0.6945392491467577,
+    "right": 814,
+    "wrong": 193,
+    "missed": 152,
+    "invented": 178,
+    "absent": 922,
+    "unscorable": 141,
+    "scored": 2259,
+    "missed_share": 0.06728640991589199,
+    "invented_share": 0.0787959274015051,
+    "not_stated_right": 0.8381818181818181,
+    "documents": 400,
+    "f1_low": 0.6629925593530361,
+    "f1_high": 0.7250620336617667,
+    "design_effect": 1.5744149657460373,
+    "by_field": {
+     "title": {
+      "precision": 0.744927536231884,
+      "recall": 0.7321937321937322,
+      "f1": 0.7385057471264368,
+      "right": 257,
+      "wrong": 71,
+      "missed": 23,
+      "invented": 17,
+      "absent": 30,
+      "unscorable": 2,
+      "scored": 398,
+      "missed_share": 0.05778894472361809,
+      "invented_share": 0.04271356783919598,
+      "not_stated_right": 0.6382978723404256
+     },
+     "authors": {
+      "precision": 0.744,
+      "recall": 0.6888888888888889,
+      "f1": 0.7153846153846154,
+      "right": 93,
+      "wrong": 12,
+      "missed": 30,
+      "invented": 20,
+      "absent": 222,
+      "unscorable": 23,
+      "scored": 377,
+      "missed_share": 0.07957559681697612,
+      "invented_share": 0.05305039787798409,
+      "not_stated_right": 0.9173553719008265
+     },
+     "date": {
+      "precision": 0.670995670995671,
+      "recall": 0.7416267942583732,
+      "f1": 0.7045454545454546,
+      "right": 155,
+      "wrong": 46,
+      "missed": 8,
+      "invented": 30,
+      "absent": 125,
+      "unscorable": 36,
+      "scored": 364,
+      "missed_share": 0.02197802197802198,
+      "invented_share": 0.08241758241758242,
+      "not_stated_right": 0.8064516129032258
+     },
+     "issuer": {
+      "precision": 0.6964980544747081,
+      "recall": 0.7103174603174603,
+      "f1": 0.7033398821218074,
+      "right": 179,
+      "wrong": 34,
+      "missed": 39,
+      "invented": 44,
+      "absent": 90,
+      "unscorable": 14,
+      "scored": 386,
+      "missed_share": 0.10103626943005181,
+      "invented_share": 0.11398963730569948,
+      "not_stated_right": 0.6716417910447762
+     },
+     "identifier": {
+      "precision": 0.7384615384615385,
+      "recall": 0.7384615384615385,
+      "f1": 0.7384615384615385,
+      "right": 48,
+      "wrong": 3,
+      "missed": 14,
+      "invented": 14,
+      "absent": 278,
+      "unscorable": 43,
+      "scored": 357,
+      "missed_share": 0.0392156862745098,
+      "invented_share": 0.0392156862745098,
+      "not_stated_right": 0.952054794520548
+     },
+     "place": {
+      "precision": 0.5061728395061729,
+      "recall": 0.5578231292517006,
+      "f1": 0.5307443365695793,
+      "right": 82,
+      "wrong": 27,
+      "missed": 38,
+      "invented": 53,
+      "absent": 177,
+      "unscorable": 23,
+      "scored": 377,
+      "missed_share": 0.10079575596816977,
+      "invented_share": 0.14058355437665782,
+      "not_stated_right": 0.7695652173913043
+     }
+    }
+   }
+  },
+  "tier": {
+   "random_400": {
+    "precision": 0.34606741573033706,
+    "recall": 0.13287316652286454,
+    "f1": 0.19201995012468828,
+    "right": 154,
+    "wrong": 177,
+    "missed": 828,
+    "invented": 114,
+    "absent": 970,
+    "unscorable": 157,
+    "scored": 2243,
+    "missed_share": 0.3691484618814088,
+    "invented_share": 0.05082478823004904,
+    "not_stated_right": 0.8948339483394834,
+    "documents": 400,
+    "f1_low": 0.16277600419206917,
+    "f1_high": 0.22209217020141386,
+    "design_effect": 1.347381192166446,
+    "by_field": {
+     "title": {
+      "precision": 0.4358974358974359,
+      "recall": 0.19373219373219372,
+      "f1": 0.2682445759368836,
+      "right": 68,
+      "wrong": 77,
+      "missed": 206,
+      "invented": 11,
+      "absent": 34,
+      "unscorable": 4,
+      "scored": 396,
+      "missed_share": 0.5202020202020202,
+      "invented_share": 0.027777777777777776,
+      "not_stated_right": 0.7555555555555555
+     },
+     "authors": {
+      "precision": 0.12962962962962962,
+      "recall": 0.05185185185185185,
+      "f1": 0.07407407407407407,
+      "right": 7,
+      "wrong": 26,
+      "missed": 102,
+      "invented": 21,
+      "absent": 221,
+      "unscorable": 23,
+      "scored": 377,
+      "missed_share": 0.27055702917771884,
+      "invented_share": 0.05570291777188329,
+      "not_stated_right": 0.9132231404958677
+     },
+     "date": {
+      "precision": 0.7213114754098361,
+      "recall": 0.21052631578947367,
+      "f1": 0.32592592592592595,
+      "right": 44,
+      "wrong": 11,
+      "missed": 154,
+      "invented": 6,
+      "absent": 145,
+      "unscorable": 40,
+      "scored": 360,
+      "missed_share": 0.42777777777777776,
+      "invented_share": 0.016666666666666666,
+      "not_stated_right": 0.9602649006622517
+     },
+     "issuer": {
+      "precision": 0.25,
+      "recall": 0.07142857142857142,
+      "f1": 0.1111111111111111,
+      "right": 18,
+      "wrong": 38,
+      "missed": 196,
+      "invented": 16,
+      "absent": 113,
+      "unscorable": 19,
+      "scored": 381,
+      "missed_share": 0.5144356955380578,
+      "invented_share": 0.04199475065616798,
+      "not_stated_right": 0.875968992248062
+     },
+     "identifier": {
+      "precision": 0.13043478260869565,
+      "recall": 0.046153846153846156,
+      "f1": 0.06818181818181818,
+      "right": 3,
+      "wrong": 4,
+      "missed": 58,
+      "invented": 16,
+      "absent": 272,
+      "unscorable": 47,
+      "scored": 353,
+      "missed_share": 0.1643059490084986,
+      "invented_share": 0.0453257790368272,
+      "not_stated_right": 0.9444444444444444
+     },
+     "place": {
+      "precision": 0.17721518987341772,
+      "recall": 0.09523809523809523,
+      "f1": 0.12389380530973451,
+      "right": 14,
+      "wrong": 21,
+      "missed": 112,
+      "invented": 44,
+      "absent": 185,
+      "unscorable": 24,
+      "scored": 376,
+      "missed_share": 0.2978723404255319,
+      "invented_share": 0.11702127659574468,
+      "not_stated_right": 0.8078602620087336
+     }
+    }
+   },
+   "new_200": {
+    "precision": 0.34210526315789475,
+    "recall": 0.11304347826086956,
+    "f1": 0.16993464052287582,
+    "right": 65,
+    "wrong": 75,
+    "missed": 435,
+    "invented": 50,
+    "absent": 492,
+    "unscorable": 83,
+    "scored": 1117,
+    "missed_share": 0.38943598925693823,
+    "invented_share": 0.044762757385854966,
+    "not_stated_right": 0.9077490774907749,
+    "documents": 200,
+    "f1_low": 0.12894727817486104,
+    "f1_high": 0.21264367816091953,
+    "design_effect": 1.5766034441269399,
+    "by_field": {
+     "title": {
+      "precision": 0.484375,
+      "recall": 0.18562874251497005,
+      "f1": 0.2683982683982684,
+      "right": 31,
+      "wrong": 29,
+      "missed": 107,
+      "invented": 4,
+      "absent": 22,
+      "unscorable": 7,
+      "scored": 193,
+      "missed_share": 0.5544041450777202,
+      "invented_share": 0.02072538860103627,
+      "not_stated_right": 0.8461538461538461
+     },
+     "authors": {
+      "precision": 0.125,
+      "recall": 0.045454545454545456,
+      "f1": 0.06666666666666667,
+      "right": 3,
+      "wrong": 16,
+      "missed": 47,
+      "invented": 5,
+      "absent": 115,
+      "unscorable": 14,
+      "scored": 186,
+      "missed_share": 0.25268817204301075,
+      "invented_share": 0.026881720430107527,
+      "not_stated_right": 0.9583333333333334
+     },
+     "date": {
+      "precision": 0.76,
+      "recall": 0.19387755102040816,
+      "f1": 0.3089430894308943,
+      "right": 19,
+      "wrong": 6,
+      "missed": 73,
+      "invented": 0,
+      "absent": 83,
+      "unscorable": 19,
+      "scored": 181,
+      "missed_share": 0.40331491712707185,
+      "invented_share": 0.0,
+      "not_stated_right": 1.0
+     },
+     "issuer": {
+      "precision": 0.2413793103448276,
+      "recall": 0.050724637681159424,
+      "f1": 0.08383233532934131,
+      "right": 7,
+      "wrong": 13,
+      "missed": 118,
+      "invented": 9,
+      "absent": 45,
+      "unscorable": 8,
+      "scored": 192,
+      "missed_share": 0.6145833333333334,
+      "invented_share": 0.046875,
+      "not_stated_right": 0.8333333333333334
+     },
+     "identifier": {
+      "precision": 0.1,
+      "recall": 0.02702702702702703,
+      "f1": 0.0425531914893617,
+      "right": 1,
+      "wrong": 3,
+      "missed": 33,
+      "invented": 6,
+      "absent": 135,
+      "unscorable": 22,
+      "scored": 178,
+      "missed_share": 0.1853932584269663,
+      "invented_share": 0.033707865168539325,
+      "not_stated_right": 0.9574468085106383
+     },
+     "place": {
+      "precision": 0.10526315789473684,
+      "recall": 0.057971014492753624,
+      "f1": 0.07476635514018691,
+      "right": 4,
+      "wrong": 8,
+      "missed": 57,
+      "invented": 26,
+      "absent": 92,
+      "unscorable": 13,
+      "scored": 187,
+      "missed_share": 0.3048128342245989,
+      "invented_share": 0.13903743315508021,
+      "not_stated_right": 0.7796610169491526
+     }
+    }
+   }
+  }
+ },
+ "h1": {
+  "ratio": 0.6042758585131466,
+  "low": 0.5597760079856556,
+  "high": 0.6496218400010006,
+  "design_effect": 1.3419494157639118,
+  "documents": 400,
+  "f1_verdict": "not met"
+ },
+ "h2": {
+  "difference": 0.01472497789169469,
+  "low_one_sided": 0.005001292745018463,
+  "low": 0.0031646126812316933,
+  "high": 0.026664419655962782,
+  "design_effect": 1.471257606044561,
+  "documents": 640,
+  "verdict": "met",
+  "with_the_reader_overlay": {
+   "difference": 0.01472497789169469,
+   "low_one_sided": 0.005001292745018463
+  }
+ },
+ "h3": {
+  "accepted_values": 0,
+  "verdict": "not testable: no core value was accepted (D42)"
+ },
+ "risk_coverage_v2": {
+  "n": 1319,
+  "aurc": 0.3466343780764898,
+  "curve": [
+   {
+    "coverage": 0.050037907505686124,
+    "accuracy": 0.8484848484848485,
+    "chance_at": 0.9624403715133667
+   },
+   {
+    "coverage": 0.10007581501137225,
+    "accuracy": 0.8636363636363636,
+    "chance_at": 0.9281225800514221
+   },
+   {
+    "coverage": 0.15011372251705837,
+    "accuracy": 0.8131313131313131,
+    "chance_at": 0.8181979060173035
+   },
+   {
+    "coverage": 0.2001516300227445,
+    "accuracy": 0.8068181818181818,
+    "chance_at": 0.7646616101264954
+   },
+   {
+    "coverage": 0.25018953752843065,
+    "accuracy": 0.806060606060606,
+    "chance_at": 0.683265209197998
+   },
+   {
+    "coverage": 0.30022744503411675,
+    "accuracy": 0.8005050505050505,
+    "chance_at": 0.6146631240844727
+   },
+   {
+    "coverage": 0.3502653525398029,
+    "accuracy": 0.7770562770562771,
+    "chance_at": 0.5528035163879395
+   },
+   {
+    "coverage": 0.400303260045489,
+    "accuracy": 0.7462121212121212,
+    "chance_at": 0.49894312024116516
+   },
+   {
+    "coverage": 0.45034116755117515,
+    "accuracy": 0.7188552188552189,
+    "chance_at": 0.4403635859489441
+   },
+   {
+    "coverage": 0.5003790750568613,
+    "accuracy": 0.6833333333333333,
+    "chance_at": 0.3810493052005768
+   },
+   {
+    "coverage": 0.5496588324488249,
+    "accuracy": 0.6441379310344828,
+    "chance_at": 0.3330470323562622
+   },
+   {
+    "coverage": 0.599696739954511,
+    "accuracy": 0.6005056890012642,
+    "chance_at": 0.27414077520370483
+   },
+   {
+    "coverage": 0.6497346474601972,
+    "accuracy": 0.5694282380396732,
+    "chance_at": 0.22604265809059143
+   },
+   {
+    "coverage": 0.6997725549658832,
+    "accuracy": 0.5406283856988082,
+    "chance_at": 0.1780444234609604
+   },
+   {
+    "coverage": 0.7498104624715694,
+    "accuracy": 0.5116279069767442,
+    "chance_at": 0.0956110805273056
+   },
+   {
+    "coverage": 0.7998483699772555,
+    "accuracy": 0.48625592417061614,
+    "chance_at": 0.08435170352458954
+   },
+   {
+    "coverage": 0.8498862774829417,
+    "accuracy": 0.46119536128456734,
+    "chance_at": 0.050378791987895966
+   },
+   {
+    "coverage": 0.8999241849886277,
+    "accuracy": 0.43723673125526535,
+    "chance_at": 0.04749375954270363
+   },
+   {
+    "coverage": 0.9499620924943138,
+    "accuracy": 0.4142059058260176,
+    "chance_at": 0.021323872730135918
+   },
+   {
+    "coverage": 1.0,
+    "accuracy": 0.39423805913570886,
+    "chance_at": 0.016097616404294968
+   }
+  ],
+  "accuracy_all": 0.39423805913570886
+ },
+ "kinds": {
+  "random_400": {
+   "n": 400,
+   "accuracy": 0.5675,
+   "macro_f1": 0.5407873462969599,
+   "kappa": 0.5249536623875883,
+   "ece": 0.20249187394976614,
+   "confusions": [
+    [
+     "other -> research article",
+     9
+    ],
+    [
+     "other -> news article",
+     9
+    ],
+    [
+     "other -> legal filing",
+     5
+    ],
+    [
+     "other -> registration form",
+     5
+    ],
+    [
+     "technical manual -> research article",
+     5
+    ],
+    [
+     "promotional flyer -> other",
+     5
+    ],
+    [
+     "other -> product catalog",
+     4
+    ],
+    [
+     "other -> technical manual",
+     4
+    ],
+    [
+     "correspondence -> other",
+     4
+    ],
+    [
+     "other -> promotional flyer",
+     4
+    ],
+    [
+     "educational worksheet -> newsletter",
+     4
+    ],
+    [
+     "other -> financial report",
+     4
+    ]
+   ]
+  },
+  "gold_640": {
+   "n": 640,
+   "accuracy": 0.584375,
+   "macro_f1": 0.5767626204697534,
+   "kappa": 0.5492647487119202,
+   "ece": 0.18337717582471666,
+   "confusions": [
+    [
+     "other -> research article",
+     12
+    ],
+    [
+     "other -> news article",
+     10
+    ],
+    [
+     "other -> product catalog",
+     8
+    ],
+    [
+     "other -> newsletter",
+     7
+    ],
+    [
+     "other -> legal filing",
+     6
+    ],
+    [
+     "other -> policy document",
+     6
+    ],
+    [
+     "other -> registration form",
+     6
+    ],
+    [
+     "promotional flyer -> other",
+     6
+    ],
+    [
+     "meeting agenda -> meeting minutes",
+     6
+    ],
+    [
+     "correspondence -> other",
+     5
+    ],
+    [
+     "other -> promotional flyer",
+     5
+    ],
+    [
+     "technical manual -> research article",
+     5
+    ]
+   ]
+  }
+ }
+}

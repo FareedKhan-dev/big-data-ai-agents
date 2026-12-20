@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-refinery"
+version = "1.0.0"
+description = "An agentic data pipeline for 200M+ messy web PDFs: agents write the programs, labels and rules, plain code reads the rest"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [{name = "Fareed Khan"}]
+keywords = ["agents", "llm", "data-engineering", "information-extraction", "pdf", "parquet", "evaluation"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Text Processing",
+]
+# the versions the study ran on are the lower bounds
+dependencies = [
+  "google-re2>=1.1",
+  "httpx>=0.29",
+  "numpy>=2.5",
+  "pyarrow>=26",
+  "scipy>=1.18",
+]
+
+[project.optional-dependencies]
+# the runnable notebook
+notebook = ["ipykernel>=7.4", "jupyterlab>=4.4", "matplotlib>=3.11"]
+# the agents' and the judge's paid requests to Claude (Qwen is reached with httpx)
+agents = ["anthropic>=2.22"]
+# everything the test suite reads, the notebook's own test included
+test = [
+  "anthropic>=2.22",
+  "ipykernel>=7.4",
+  "matplotlib>=3.11",
+  "nbclient>=0.11",
+  "nbformat>=5.11",
+  "ppi-python>=0.2.3",
+  "pyflakes>=4.1",
+  "pytest>=9.2",
+  "scikit-learn>=1.10",
+]
+
+[project.urls]
+Repository = "https://github.com/FareedKhan-dev/pdf-refinery"
+Issues = "https://github.com/FareedKhan-dev/pdf-refinery/issues"
+Dataset = "https://huggingface.co/datasets/HuggingFaceFW/finepdfs"
+
+[tool.setuptools.packages.find]
+include = ["refinery*"]

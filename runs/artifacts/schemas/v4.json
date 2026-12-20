@@ -1,0 +1,928 @@
+[
+ {
+  "kind": "meeting minutes",
+  "fields": [
+   {
+    "cleaning": "24-hour format HH:MM",
+    "description": "The specific time the meeting was officially closed.",
+    "evidence": "adjourned at, meeting closed at, ended at",
+    "name": "adjournment_time",
+    "not_stated": "not recorded",
+    "type": "text"
+   },
+   {
+    "cleaning": "lowercase with underscores",
+    "description": "The disposition of the minutes from the previous meeting.",
+    "evidence": "approved as read, approved as amended, tabled, deferred, not presented",
+    "name": "prior_minutes_status",
+    "not_stated": "not_mentioned",
+    "type": "enum",
+    "values": [
+     "approved_as_amended",
+     "approved_as_read",
+     "deferred",
+     "not_presented",
+     "tabled"
+    ]
+   },
+   {
+    "cleaning": "ISO 8601 YYYY-MM-DD",
+    "description": "The scheduled date for the subsequent meeting of this body.",
+    "evidence": "next meeting, next scheduled meeting, will meet again on",
+    "name": "next_meeting_date",
+    "not_stated": "not_scheduled",
+    "type": "date"
+   },
+   {
+    "cleaning": "lowercase with underscores",
+    "description": "The classification of the meeting session recorded in the minutes.",
+    "evidence": "Regular Meeting, Special Meeting, Work Session, Executive Session, Annual General Meeting, Emergency Meeting",
+    "name": "meeting_type",
+    "not_stated": "no meeting type is stated",
+    "type": "enum",
+    "values": [
+     "annual_general_meeting",
+     "committee_meeting",
+     "emergency_meeting",
+     "executive_session",
+     "regular_meeting",
+     "special_meeting",
+     "work_session"
+    ]
+   },
+   {
+    "cleaning": "List names separated by semicolons; exclude authors/signers already captured in the authors field.",
+    "description": "Individuals explicitly listed as present at the meeting who are not authors or signatories, including staff, guests, observers, or members arriving late.",
+    "evidence": "Present, Also present, Community members present, Attendees",
+    "name": "attendees",
+    "not_stated": "no attendees other than authors or signers are listed",
+    "type": "text"
+   },
+   {
+    "cleaning": "List names separated by semicolons.",
+    "description": "Members or expected participants explicitly noted as absent from the meeting.",
+    "evidence": "Absent, Apologies, Absences",
+    "name": "absentees",
+    "not_stated": "no absences are recorded",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "kind": "meeting agenda",
+  "fields": [
+   {
+    "cleaning": "24-hour format HH:MM",
+    "description": "The scheduled start time of the meeting.",
+    "evidence": "Time listed near the meeting date or in the notice header, e.g., '4:00 pm', '9:00 A.M.'",
+    "name": "meeting_time",
+    "not_stated": "Leave blank if only a date is provided without a specific start time.",
+    "type": "text"
+   },
+   {
+    "cleaning": "Full address or URL as stated; remove instructional text like 'click here'",
+    "description": "The physical venue, room name, or virtual platform link where the meeting will be held.",
+    "evidence": "Phrases such as 'at City Hall', 'in Council Chambers', 'Zoom link', or 'held on... at'",
+    "name": "location",
+    "not_stated": "Leave blank if no physical or virtual location is specified.",
+    "type": "text"
+   },
+   {
+    "cleaning": "ISO 8601 YYYY-MM-DD",
+    "description": "The scheduled date of the subsequent meeting as noted in the agenda.",
+    "evidence": "Statements like 'Next Meeting', 'NEXT MEETING TO BE HELD ON', or future date references at the end of the document",
+    "name": "next_meeting_date",
+    "not_stated": "Leave blank if the next meeting date is not mentioned.",
+    "type": "date"
+   },
+   {
+    "cleaning": "Official full name as stated in the header or title",
+    "description": "The specific name of the council, board, committee, or court holding the meeting.",
+    "evidence": "Header text identifying the body, e.g., 'Sanitary Board', 'Policy Steering Committee', 'Commissioners Court'",
+    "name": "committee_name",
+    "not_stated": "No specific committee or body name is stated in the document",
+    "type": "text"
+   },
+   {
+    "cleaning": "Select one value",
+    "description": "Indicates whether the agenda includes a consent calendar for routine items.",
+    "evidence": "Headings or items labeled 'Consent Agenda', 'Consent Calendar', or 'Routine Matters'",
+    "name": "consent_agenda_present",
+    "not_stated": "No consent agenda or consent calendar is listed",
+    "type": "enum",
+    "values": [
+     "no",
+     "yes"
+    ]
+   },
+   {
+    "cleaning": "Capture the exact disclaimer text regarding schedule or sequence changes, truncated to 300 characters; exclude specific agenda item content",
+    "description": "Standard disclaimer stating that agenda item order is subject to change, times are approximate, or additional items may be added.",
+    "evidence": "Phrases such as 'subject to change', 'times listed are approximate', 'may not be considered in sequence', or 'order is subject to change'",
+    "name": "agenda_flexibility_notice",
+    "not_stated": "No disclaimer regarding agenda flexibility or scheduling changes is present",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "kind": "press release",
+  "fields": [
+   {
+    "cleaning": "city name only, no date or punctuation",
+    "description": "The city or location stated at the beginning of the release body indicating where the news originates.",
+    "evidence": "bolded city name followed by date or dash at start of first paragraph",
+    "name": "dateline_location",
+    "not_stated": "leave blank",
+    "type": "text"
+   },
+   {
+    "cleaning": "first and last name only, no titles",
+    "description": "The name of the person designated for media inquiries about this release.",
+    "evidence": "'Media Contact:', 'For further information:', or 'Press Office' followed by name",
+    "name": "media_contact_name",
+    "not_stated": "leave blank",
+    "type": "text"
+   },
+   {
+    "cleaning": "lowercase enum value",
+    "description": "The category of news being announced in the press release.",
+    "evidence": "content of headline and first paragraph describing the event",
+    "name": "announcement_type",
+    "not_stated": "no announcement type is stated",
+    "type": "enum",
+    "values": [
+     "acquisition",
+     "advisory",
+     "event",
+     "financial_results",
+     "office_expansion",
+     "partnership",
+     "personnel_appointment",
+     "product_launch"
+    ]
+   },
+   {
+    "cleaning": "Format as YYYY-MM-DD HH:MM if time is present, otherwise YYYY-MM-DD.",
+    "description": "The specific date and time of an event announced or reported in the press release, distinct from the document's issue date.",
+    "evidence": "'on', 'at', 'from', 'scheduled for', or 'will be held on' followed by a date or time",
+    "name": "event_datetime",
+    "not_stated": "no specific event timing is provided",
+    "type": "date"
+   }
+  ]
+ },
+ {
+  "kind": "newsletter",
+  "fields": [
+   {
+    "cleaning": "alphanumeric string as printed",
+    "description": "The sequential number or volume designation identifying this specific newsletter issue.",
+    "evidence": "Bulletin No., Vol., Issue, Number",
+    "name": "issue_number",
+    "not_stated": "no issue number or volume designation is stated",
+    "type": "text"
+   },
+   {
+    "cleaning": "title case full name",
+    "description": "The name of the person responsible for compiling or editing the newsletter content.",
+    "evidence": "Editor:, Edited by, Contact the Editors",
+    "name": "editor_name",
+    "not_stated": "no editor name is stated",
+    "type": "text"
+   },
+   {
+    "cleaning": "full URL including protocol",
+    "description": "The web address where the newsletter, organization, or related resources can be found online.",
+    "evidence": "Web:, Website:, www., http",
+    "name": "website_url",
+    "not_stated": "no website URL is stated",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "kind": "event program",
+  "fields": [
+   {
+    "cleaning": "Standardize to lowercase; map synonyms like 'virtual', 'web conference', and 'online access' to 'online'; map 'in-person', 'on-site', and physical addresses without online indicators to 'in_person'; map events stating both options to 'hybrid'.",
+    "description": "The medium or setting in which the event takes place.",
+    "evidence": "Online Hosts, Online access, Web Conference, Virtual, Location, Venue, Address",
+    "name": "event_format",
+    "not_stated": "no format is specified",
+    "type": "enum",
+    "values": [
+     "hybrid",
+     "in_person",
+     "online"
+    ]
+   },
+   {
+    "cleaning": "Convert to YYYY-MM-DD format.",
+    "description": "The final date by which participants must register or submit entries for the event.",
+    "evidence": "Reservations... must be received by, Entries Close on, Nominations Close, Registration deadline, Register by",
+    "name": "registration_deadline",
+    "not_stated": "no registration deadline is stated",
+    "type": "date"
+   },
+   {
+    "cleaning": "Standardize currency symbol and amount; exclude per-person qualifiers if the field represents a single unit price.",
+    "description": "The stated cost for an individual to attend or participate in the event.",
+    "evidence": "Donation $, Fee, Cost, Price, Subscription of $, Entry fee",
+    "name": "registration_fee",
+    "not_stated": "no registration fee is stated",
+    "type": "money"
+   },
+   {
+    "cleaning": "Include protocol (http/https) if present; remove trailing punctuation not part of the URL.",
+    "description": "A web address provided for the event, registration, or related resources.",
+    "evidence": "Website, http://, https://, www., Visit",
+    "name": "website_url",
+    "not_stated": "no website URL is stated",
+    "type": "text"
+   },
+   {
+    "cleaning": "Extract the exact designation such as ordinal numbers, years, or edition labels.",
+    "description": "The specific iteration, year, or numbered sequence of a recurring event stated in the document.",
+    "evidence": "Annual, 2021, Seventh, Edition, Meeting, Season",
+    "name": "edition",
+    "not_stated": "no edition or iteration is specified",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "kind": "registration form",
+  "fields": [
+   {
+    "cleaning": "Title case, trimmed whitespace",
+    "description": "The specific name of the event, course, job position, or program for which registration is requested.",
+    "evidence": "Course Name, Program, Position Applied For, Grade Level, Camp Name",
+    "name": "program_or_course_name",
+    "not_stated": "Document does not specify the target program or activity",
+    "type": "text"
+   },
+   {
+    "cleaning": "Decimal number with currency symbol",
+    "description": "The monetary value of the reservation fee, deposit, or application payment recorded.",
+    "evidence": "Deposit, Fee, Payment Amount, Re-Enrollment Deposit, Cost",
+    "name": "deposit_amount",
+    "not_stated": "No deposit or fee amount is mentioned",
+    "type": "money"
+   }
+  ]
+ },
+ {
+  "kind": "financial report",
+  "fields": [
+   {
+    "cleaning": "Standardized text format (e.g., FY2017-2018, Q1 2023)",
+    "description": "The specific fiscal year or date range covered by the financial report.",
+    "evidence": "Phrases like 'fiscal year ended', 'period covered', 'for the year ended', or header dates indicating the reporting cycle",
+    "name": "fiscal_period",
+    "not_stated": "The specific accounting period for the financial data is not defined in the document",
+    "type": "text"
+   },
+   {
+    "cleaning": "Exact enum value matching the standard cited",
+    "description": "The set of accounting standards or principles used to prepare the financial statements.",
+    "evidence": "References to 'IFRS', 'GAAP', 'National Gas Code', 'basis of preparation', or 'accounting standards'",
+    "name": "accounting_framework",
+    "not_stated": "No specific accounting framework or standard is identified for the report",
+    "type": "enum",
+    "values": [
+     "Accrual Basis",
+     "Cash Basis",
+     "IFRS",
+     "Local GAAP",
+     "Regulatory Framework",
+     "US GAAP"
+    ]
+   },
+   {
+    "cleaning": "Numeric value with currency code, no commas",
+    "description": "The aggregate income or revenue reported for the organization during the fiscal period.",
+    "evidence": "Line items labeled 'Total Revenue', 'Operating Income', 'General Fund Revenue', or 'Revenue Stream'",
+    "name": "total_revenue",
+    "not_stated": "No total revenue or income figure is presented in the document",
+    "type": "money"
+   },
+   {
+    "cleaning": "Numeric value with currency code, negative for losses",
+    "description": "The final profit or loss after all expenses and taxes have been deducted from revenue.",
+    "evidence": "Line items labeled 'Net Income', 'Surplus/Deficit', 'Return on Assets', or 'Bottom Line'",
+    "name": "net_income",
+    "not_stated": "No net income, surplus, or deficit figure is explicitly stated",
+    "type": "money"
+   },
+   {
+    "cleaning": "Exact enum value describing the audit outcome",
+    "description": "The current status or opinion of the external audit regarding the financial statements.",
+    "evidence": "Sections titled 'Auditor's Report', 'Independent Auditor's Opinion', or references to audit findings",
+    "name": "auditor_status",
+    "not_stated": "No auditor opinion or status is mentioned in the report",
+    "type": "enum",
+    "values": [
+     "Adverse",
+     "Disclaimer",
+     "Not Audited",
+     "Qualified",
+     "Review Only",
+     "Unqualified"
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "policy document",
+  "fields": [
+   {
+    "cleaning": "ISO date",
+    "description": "The date on which the policy or agreement becomes active and enforceable.",
+    "evidence": "Effective date, effective year, publication date, or commencement clause",
+    "name": "effective_date",
+    "not_stated": "Policy status regarding start date is unknown",
+    "type": "date"
+   },
+   {
+    "cleaning": "ISO date",
+    "description": "The most recent date the document was amended, updated, or revised.",
+    "evidence": "Revision date, amendment date, last updated, or modified on",
+    "name": "revision_date",
+    "not_stated": "No revisions have been recorded or the date is not disclosed",
+    "type": "date"
+   },
+   {
+    "cleaning": "Standardized organizational name",
+    "description": "The specific board, committee, or authority that formally adopted or approved the document.",
+    "evidence": "Adopted by, approved by, Board of Directors, or signatory title",
+    "name": "approving_body",
+    "not_stated": "The adopting authority is not identified",
+    "type": "text"
+   },
+   {
+    "cleaning": "Sentence case text",
+    "description": "The defined boundaries, jurisdiction, or population to which the policy applies.",
+    "evidence": "Scope, jurisdiction, applicability, eligible recipients, or covered scenarios",
+    "name": "policy_scope",
+    "not_stated": "The extent of application is not explicitly defined",
+    "type": "text"
+   },
+   {
+    "cleaning": "Full official citation or title",
+    "description": "The legislation, regulation, or parent instrument cited as the legal basis for the policy.",
+    "evidence": "Pursuant to, under authority of, governing legislation, or in accordance with",
+    "name": "governing_authority",
+    "not_stated": "No external legal authority is referenced",
+    "type": "text"
+   },
+   {
+    "cleaning": "Extract the full name and date/identifier of the replaced document as stated; do not include general statements about replacing 'previous policies' without a specific citation.",
+    "description": "The title, identifier, or reference of the specific prior policy or document that this document explicitly replaces or amends.",
+    "evidence": "Replaces, supersedes, rescinds, replaces clause, or amendment to",
+    "name": "superseded_policy",
+    "not_stated": "No specific predecessor document is named",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "kind": "legislation",
+  "fields": [
+   {
+    "cleaning": "ISO 8601 date (YYYY-MM-DD)",
+    "description": "The specific calendar date on which the legislation or regulation enters into force and becomes legally binding.",
+    "evidence": "stated in phrases like 'effective date', 'shall take effect on', 'done this [date]', or within an effectiveness clause",
+    "name": "effective_date",
+    "not_stated": "effectiveness is contingent on future event or not specified in text",
+    "type": "date"
+   },
+   {
+    "cleaning": "official full name of the body or office",
+    "description": "The specific legislative chamber, government agency, or official that formally enacted or issued the instrument.",
+    "evidence": "found in enactment clauses ('Be it enacted by...'), signatures, seals, or headings indicating authority",
+    "name": "enacting_body",
+    "not_stated": "issuing authority is unclear or only implied by context",
+    "type": "text"
+   },
+   {
+    "cleaning": "standard legal citation format or full title of enabling act",
+    "description": "The constitutional provision, statute, or prior law explicitly referenced as the source of power for enacting this legislation.",
+    "evidence": "introduced by 'pursuant to', 'under authority of', 'in accordance with', or 'whereas' clauses citing specific laws",
+    "name": "legal_authority_cited",
+    "not_stated": "no enabling legislation or legal basis is explicitly mentioned",
+    "type": "text"
+   },
+   {
+    "cleaning": "numeric or alphanumeric code reference with punctuation preserved",
+    "description": "The specific statutory code section number that is amended, repealed, added, or otherwise modified by this legislation.",
+    "evidence": "listed under 'amends', 'repeals', 'adds', or in amendment instructions referencing specific sections",
+    "name": "code_section_affected",
+    "not_stated": "legislation does not modify existing codified law",
+    "type": "identifier"
+   },
+   {
+    "cleaning": "title case, removing filler words like 'concerning' or 'relating to'",
+    "description": "The specific phrase stating the primary topic, fund, program, or legal issue addressed by the legislation as it appears in the document.",
+    "evidence": "found in the act's title, purpose clause ('FOR the purpose of'), or subject heading",
+    "name": "subject_matter",
+    "not_stated": "no distinct subject phrase is stated in the text",
+    "type": "text"
+   },
+   {
+    "cleaning": "official geographic or administrative name",
+    "description": "The geographic area, municipality, district, or administrative region over which the legislation has legal force.",
+    "evidence": "stated in territorial applicability clauses, preambles, or definitions of scope",
+    "name": "jurisdiction",
+    "not_stated": "no jurisdiction is explicitly specified in the document",
+    "type": "text"
+   },
+   {
+    "cleaning": "Extract names and titles; remove introductory phrases; normalize to a list of names",
+    "description": "The legislators or officials who introduced, sponsored, or co-sponsored the bill or legislation.",
+    "evidence": "appears after labels such as 'Introduced by', 'Sponsored by', 'BY SENATORS', 'BY REPRESENTATIVES', or 'Co-sponsor'",
+    "name": "sponsors",
+    "not_stated": "no specific sponsors or introducers are named in the document",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "kind": "legal filing",
+  "fields": [
+   {
+    "cleaning": "official name as stated in header or signature block",
+    "description": "The full name of the court, tribunal, commission, or regulatory body where the document is filed or issued.",
+    "evidence": "appears in letterhead, caption, or signature line such as United States Bankruptcy Court or Supreme Court of Michigan",
+    "name": "court_name",
+    "not_stated": "adjudicative body is not identified in the document",
+    "type": "text"
+   },
+   {
+    "cleaning": "lowercase enum value",
+    "description": "The procedural category of the legal filing based on its content and purpose.",
+    "evidence": "title or heading such as Order, Motion, Brief, Opinion, Syllabus, Petition, or Certificate of Service",
+    "name": "document_type",
+    "not_stated": "document type cannot be determined from text",
+    "type": "enum",
+    "values": [
+     "brief",
+     "certificate_of_service",
+     "consent_order",
+     "cover_sheet",
+     "motion",
+     "opinion",
+     "order",
+     "petition",
+     "pleading",
+     "syllabus"
+    ]
+   },
+   {
+    "cleaning": "standard legal citation format",
+    "description": "The primary statute, regulation, or code section cited as the legal basis for the filing or decision.",
+    "evidence": "references introduced by pursuant to, under, citing, or MCL/U.S.C./G.L. c. followed by section numbers",
+    "name": "statute_cited",
+    "not_stated": "no specific statutory authority is referenced",
+    "type": "text"
+   },
+   {
+    "cleaning": "full name without honorifics",
+    "description": "The name of the judge, justice, or adjudicator who authored or signed the order or opinion.",
+    "evidence": "signature block, byline, or attribution such as Justice Viviano or Judge Clark",
+    "name": "judge_name",
+    "not_stated": "individual adjudicator is not named",
+    "type": "text"
+   },
+   {
+    "cleaning": "Extract the operative language of the ruling or order; exclude introductory phrases and citations.",
+    "description": "The court's ruling, order, or procedural outcome stated in the document.",
+    "evidence": "ordered, held, reversed, affirmed, granted, denied, remanded",
+    "name": "disposition",
+    "not_stated": "No disposition or ruling is stated in the document.",
+    "type": "text"
+   },
+   {
+    "cleaning": "Convert to YYYY-MM-DD format; if only a month/year is given, use YYYY-MM.",
+    "description": "A specific date set by the document for a future action, filing, or event.",
+    "evidence": "no later than, by, file by, put up on, due",
+    "name": "deadline",
+    "not_stated": "No specific deadline or future date is set in the document.",
+    "type": "date"
+   }
+  ]
+ },
+ {
+  "kind": "research article",
+  "fields": [
+   {
+    "cleaning": "semicolon-separated lowercase terms",
+    "description": "List of subject terms or phrases indexing the article content.",
+    "evidence": "heading labeled Key words, Keywords, or Index terms",
+    "name": "keywords",
+    "not_stated": "no keywords listed",
+    "type": "text"
+   },
+   {
+    "cleaning": "full official institution name",
+    "description": "Institutional organization associated with the authors or the awarding body for a thesis.",
+    "evidence": "text under author names labeled Affiliation, Department, University, or Awarding Institution",
+    "name": "affiliation",
+    "not_stated": "institution not specified",
+    "type": "text"
+   },
+   {
+    "cleaning": "lowercase enum value",
+    "description": "Category of the scholarly work such as original research, review, or thesis.",
+    "evidence": "statement like Article Type, Original Article, Review, Thesis, or Conference Abstract",
+    "name": "article_type",
+    "not_stated": "no article type is stated in the document",
+    "type": "enum",
+    "values": [
+     "case study",
+     "conference abstract",
+     "original article",
+     "review article",
+     "theoretical paper",
+     "thesis"
+    ]
+   },
+   {
+    "cleaning": "List funding agencies and grant/contract numbers; exclude general acknowledgments of non-financial support.",
+    "description": "Grant numbers, contract numbers, or names of agencies that provided financial support for the research.",
+    "evidence": "Funding, Supported by, Grant, Contract, Financial support",
+    "name": "funding",
+    "not_stated": "No funding sources are acknowledged in the document.",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "kind": "technical manual",
+  "fields": [
+   {
+    "cleaning": "alphanumeric string preserving original formatting",
+    "description": "The version identifier, revision letter, or edition number of the technical manual.",
+    "evidence": "Manual number, Rev., Revision, Edition, Version, ECN number",
+    "name": "document_revision",
+    "not_stated": "No revision or version information is provided in the document",
+    "type": "text"
+   },
+   {
+    "cleaning": "comma-separated list of model identifiers",
+    "description": "Specific model numbers, product names, or equipment identifiers that this manual applies to.",
+    "evidence": "Models covered, Applicable models, Unit No., Type, Product Name, header table columns",
+    "name": "models_covered",
+    "not_stated": "No specific model numbers are listed or the manual applies generally",
+    "type": "text"
+   },
+   {
+    "cleaning": "comma-separated list of standard codes and names",
+    "description": "Regulatory standards, safety directives, or certification codes referenced for compliance.",
+    "evidence": "Normen, Complies with, Certified by, ANSI, NFPA, FCC, ETL, CSA, Declaration of Conformity",
+    "name": "compliance_standards",
+    "not_stated": "No compliance standards or certifications are mentioned",
+    "type": "text"
+   },
+   {
+    "cleaning": "comma-separated list of interface names and types",
+    "description": "Communication interfaces, connectors, ports, or bus protocols supported by the equipment.",
+    "evidence": "Interface, Connector, Port, M-bus, S0, USB, Ethernet, Pin assignments",
+    "name": "interface_type",
+    "not_stated": "No communication interfaces or connection types are described",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "kind": "product catalog",
+  "fields": [
+   {
+    "cleaning": "Three-letter uppercase ISO code",
+    "description": "The ISO currency code used for pricing in the catalog.",
+    "evidence": "Currency symbols ($, £, €) or explicit currency names mentioned near prices",
+    "name": "currency",
+    "not_stated": "No currency code or symbol is stated in the document",
+    "type": "enum",
+    "values": [
+     "AUD",
+     "CAD",
+     "CNY",
+     "EUR",
+     "GBP",
+     "JPY",
+     "USD"
+    ]
+   },
+   {
+    "cleaning": "Trim whitespace and preserve original formatting",
+    "description": "The version, revision, or edition identifier of the catalog or menu.",
+    "evidence": "Version, Revision, Edition, Catalog Year, Menu Date, Effective Date",
+    "name": "catalog_version",
+    "not_stated": "No version, revision, or edition is stated in the document",
+    "type": "text"
+   },
+   {
+    "cleaning": "Trim whitespace",
+    "description": "The name of the product collection, series, or family to which items belong.",
+    "evidence": "Collection, Series, Family, Range, Line",
+    "name": "collection_name",
+    "not_stated": "No collection or series name is stated in the document",
+    "type": "text"
+   },
+   {
+    "cleaning": "Title case",
+    "description": "The category of business or cuisine type for menus and hospitality catalogs.",
+    "evidence": "Cuisine Type, Establishment Type, Category, Style",
+    "name": "establishment_type",
+    "not_stated": "No establishment or cuisine type is stated in the document",
+    "type": "enum",
+    "values": [
+     "Bar",
+     "Cafe",
+     "Catering",
+     "Commercial",
+     "Residential",
+     "Restaurant",
+     "Retail"
+    ]
+   },
+   {
+    "cleaning": "List standard names or numbers as stated",
+    "description": "Industry standards, certifications, or patents cited for products in the catalog.",
+    "evidence": "Certified, Standards, Patent No., ISO, ANSI, UL, CE",
+    "name": "certification_standards",
+    "not_stated": "No certification standards or patents are cited in the document",
+    "type": "text"
+   },
+   {
+    "cleaning": "List materials as stated",
+    "description": "Primary materials used in the manufacture or construction of cataloged products.",
+    "evidence": "Construction, Materials, Made Of, Fabric, Finish, Composition",
+    "name": "construction_materials",
+    "not_stated": "No construction materials are stated in the document",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "kind": "educational worksheet",
+  "fields": [
+   {
+    "cleaning": "uppercase alphanumeric string without spaces",
+    "description": "The alphanumeric code identifying the specific course or class associated with the worksheet.",
+    "evidence": "Course number, course code, module code, MH2601",
+    "name": "course_code",
+    "not_stated": "The worksheet is not associated with a specific coded course",
+    "type": "identifier"
+   },
+   {
+    "cleaning": "standardized education level term",
+    "description": "The educational stage, year, or proficiency level targeted by the instructional material.",
+    "evidence": "Grade level, education cycle, second cycle, competency level",
+    "name": "grade_level",
+    "not_stated": "No specific grade or proficiency level is indicated",
+    "type": "text"
+   },
+   {
+    "cleaning": "sentence case text describing the goal",
+    "description": "The specific skill, concept, or outcome the student is expected to achieve through the activity.",
+    "evidence": "Learning outcomes, intended learning outcomes, competency, concept, objectives",
+    "name": "learning_objective",
+    "not_stated": "No explicit learning goal or outcome is stated",
+    "type": "text"
+   },
+   {
+    "cleaning": "title case subject name",
+    "description": "The academic discipline or topic covered by the worksheet content.",
+    "evidence": "Main field of study, unit title, principles and elements of fashion design, combustion thermodynamics",
+    "name": "subject_area",
+    "not_stated": "The specific subject area is not mentioned",
+    "type": "text"
+   },
+   {
+    "cleaning": "Normalize to standard time units where possible; retain original phrasing if ambiguous.",
+    "description": "The time commitment or length of the course, workshop, or daily activity, as stated in the document.",
+    "evidence": "Explicit statements of hours per day, total course hours, or academic year span.",
+    "name": "duration",
+    "not_stated": "Leave blank if no time commitment is specified.",
+    "type": "text"
+   },
+   {
+    "cleaning": "lowercase enum value",
+    "description": "The format or pedagogical method of the instructional exercise.",
+    "evidence": "Word search, assignment, laboratory work, written examination, fill-in-the-blank, discussion",
+    "name": "activity_type",
+    "not_stated": "The type of activity is not explicitly categorized",
+    "type": "enum",
+    "values": [
+     "discussion_prompt",
+     "lab_exercise",
+     "problem_set",
+     "project",
+     "reading_assignment",
+     "vocabulary_drill",
+     "word_search",
+     "written_exam"
+    ]
+   },
+   {
+    "cleaning": "Exact phrase from document, max 300 characters",
+    "description": "A specific instructional method or pedagogical strategy stated in a single location within the document.",
+    "evidence": "Teaching strategies, lecture/discussion, preparation, motivator",
+    "name": "teaching_methodology",
+    "not_stated": "No specific teaching method is stated in a single location",
+    "type": "text"
+   },
+   {
+    "cleaning": "Exact phrase from document, max 300 characters",
+    "description": "A specific statement of assessment structure or components appearing in one place in the document.",
+    "evidence": "Examination, unit assignments, grading criteria",
+    "name": "assessment_scheme",
+    "not_stated": "No assessment structure is stated in a single location",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "kind": "promotional flyer",
+  "fields": [
+   {
+    "cleaning": "Full URL including protocol if present, otherwise lowercase domain",
+    "description": "The website address provided for applications, registration, or further information.",
+    "evidence": "Text containing 'www.', '.com', '.org', or phrases like 'Apply at fender.com/careers' or 'visit our school website'",
+    "name": "contact_url",
+    "not_stated": "Leave blank if no web address is listed",
+    "type": "text"
+   },
+   {
+    "cleaning": "Sentence case, imperative mood preferred",
+    "description": "The specific instruction telling the reader what step to take next.",
+    "evidence": "Phrases such as 'Apply now', 'Become a sponsor', 'Click here for Zoom Link', or 'Send your completed application form'",
+    "name": "call_to_action",
+    "not_stated": "Leave blank if no explicit action is requested",
+    "type": "text"
+   },
+   {
+    "cleaning": "Decimal format with currency symbol (e.g. $3000.00)",
+    "description": "The monetary amount required for sponsorship, tickets, services, or donations mentioned in the flyer.",
+    "evidence": "Dollar signs or currency words next to amounts like '$3,000', '$500', or 'MPS' salary scales when specified as a figure",
+    "name": "price_or_fee",
+    "not_stated": "Leave blank if no specific monetary value is advertised",
+    "type": "money"
+   },
+   {
+    "cleaning": "Title case, trimmed whitespace",
+    "description": "The specific title or name of the event, sale, service, or campaign being promoted.",
+    "evidence": "Headlines or prominent text such as 'A Night For New Life Ranch', 'Flint & Steel Trail Run', or 'History Teacher Application Pack'",
+    "name": "event_name",
+    "not_stated": "No distinct event name is present",
+    "type": "text"
+   },
+   {
+    "cleaning": "Normalize whitespace; remove bullet points and list markers; sentence case.",
+    "description": "The specific requirements, qualifications, or target demographic necessary to participate in, apply for, or receive the promoted service, program, or position.",
+    "evidence": "Labels or phrases such as 'Requirements', 'Qualifications', 'Knowledge/Requirements', 'Person Specification', or 'Suitable for'",
+    "name": "eligibility_criteria",
+    "not_stated": "No specific eligibility or qualification requirements are mentioned",
+    "type": "text"
+   },
+   {
+    "cleaning": "Normalize capitalization; remove introductory phrases like 'Perfect for' or 'suitable for'.",
+    "description": "The specific demographic, group, or institution type the promotion is intended for or marketed to.",
+    "evidence": "Labels or phrases such as 'For Students', 'For Faculty', 'Target Audience', or 'Perfect for'",
+    "name": "target_audience",
+    "not_stated": "No specific target audience is mentioned",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "kind": "news article",
+  "fields": [
+   {
+    "cleaning": "City name only, title case",
+    "description": "The city or location from which the article was reported as stated in the dateline.",
+    "evidence": "Dateline at start of article body (e.g., 'NASHVILLE (BP)--')",
+    "name": "dateline_location",
+    "not_stated": "Location not specified in dateline",
+    "type": "text"
+   },
+   {
+    "cleaning": "Proper noun phrase",
+    "description": "The primary person, organization, or event that is the main focus of the article.",
+    "evidence": "Headline subject, lead paragraph focus, or recurring topic throughout text",
+    "name": "subject_entity",
+    "not_stated": "No single dominant subject identified",
+    "type": "text"
+   },
+   {
+    "cleaning": "Full name as written",
+    "description": "Name of a person directly quoted in the article providing commentary or information.",
+    "evidence": "Text enclosed in quotation marks attributed to a named individual",
+    "name": "quoted_source",
+    "not_stated": "No direct quotes with attribution present",
+    "type": "text"
+   },
+   {
+    "cleaning": "Lowercase enum value",
+    "description": "The journalistic format or genre of the news article.",
+    "evidence": "Byline style, content structure, labels like 'Obituary' or 'Editorial', or narrative tone",
+    "name": "article_type",
+    "not_stated": "No article type or genre label is stated",
+    "type": "enum",
+    "values": [
+     "business_profile",
+     "feature",
+     "investigative",
+     "obituary",
+     "opinion",
+     "wire_service"
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "seo scrape",
+  "fields": [
+   {
+    "cleaning": "title case, remove download/free/pdf keywords",
+    "description": "The specific book, manual, or document title the page is primarily optimized to attract traffic for.",
+    "evidence": "main heading, page title tag, or first sentence mentioning the resource name",
+    "name": "target_title",
+    "not_stated": "page aggregates multiple unrelated titles without a single primary target",
+    "type": "text"
+   },
+   {
+    "cleaning": "lowercase standard extension",
+    "description": "The digital file type advertised for download or access on the page.",
+    "evidence": "words like PDF, EPUB, MOBI, DOCX near download links or file descriptions",
+    "name": "file_format",
+    "not_stated": "no specific file format is mentioned for the resource",
+    "type": "enum",
+    "values": [
+     "docx",
+     "epub",
+     "html",
+     "mobi",
+     "pdf",
+     "rar",
+     "zip"
+    ]
+   },
+   {
+    "cleaning": "ordinal numbers converted to digits, trim whitespace",
+    "description": "The specific edition number, version, or revision of the targeted publication stated on the page.",
+    "evidence": "phrases like '8th Edition', 'Version 2.0', 'Revised Edition', or year appended to title",
+    "name": "edition_version",
+    "not_stated": "no edition or version information is provided for the resource",
+    "type": "text"
+   },
+   {
+    "cleaning": "lowercase, singular form",
+    "description": "The subject matter genre or classification assigned to the aggregated resources.",
+    "evidence": "category labels, breadcrumbs, or keyword lists such as 'Engineering', 'Fiction', 'Manuals', or 'Textbooks'",
+    "name": "content_category",
+    "not_stated": "no topical category or genre is specified for the content",
+    "type": "text"
+   }
+  ]
+ },
+ {
+  "kind": "correspondence",
+  "fields": [
+   {
+    "cleaning": "Remove honorifics and titles; retain full name or organization name as written",
+    "description": "The name of the individual or entity to whom the correspondence is directed.",
+    "evidence": "Appears after salutation (e.g., 'Dear Mr. Smith') or in address block",
+    "name": "addressee_name",
+    "not_stated": "Recipient is anonymous, generic (e.g., 'To Whom It May Concern'), or not specified",
+    "type": "text"
+   },
+   {
+    "cleaning": "Alphanumeric string preserving hyphens and slashes; remove surrounding punctuation",
+    "description": "A file number, docket number, or case citation referenced for tracking or context.",
+    "evidence": "Labeled as 'Ref', 'Reference', 'Case No', 'Docket', or appearing near the date/header",
+    "name": "reference_identifier",
+    "not_stated": "No external tracking number or case reference is cited",
+    "type": "identifier"
+   },
+   {
+    "cleaning": "Semicolon-separated list of names; remove 'cc:' prefix and titles",
+    "description": "List of individuals or organizations receiving a carbon copy of the correspondence.",
+    "evidence": "Listed under 'cc', 'c.c.', or 'Carbon Copy' typically at the bottom of the letter",
+    "name": "cc_recipients",
+    "not_stated": "No carbon copy recipients are indicated",
+    "type": "text"
+   },
+   {
+    "cleaning": "Standardize capitalization; exclude personal name and organization name",
+    "description": "The professional title or role of the person signing the correspondence.",
+    "evidence": "Appears below the signature or in the signature block identifying the sender's role",
+    "name": "signatory_title",
+    "not_stated": "Signer is unidentified or no professional title is provided",
+    "type": "text"
+   }
+  ]
+ }
+]

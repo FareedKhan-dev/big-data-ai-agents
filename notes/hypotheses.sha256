@@ -1,0 +1,11 @@
+# sealed 2026-12-17 06:53:36 UTC, before session B runs version 1 on any exam document and before any grading
+f080e4427a46b6a5706e8ebea1c200843c3c4dfbe7aa110d989ea36e00459983  notes/hypotheses.md
+805cebf91c31dd0adc0b69caaedd806aba50bbaeea27ebbb5d33521dd96bc68f  refinery/matching.py
+151969e1f11d16889dccb52b61eba9a2570a8bd7d715a0c062fd5642530bd821  refinery/toolbox.py::parse_date
+8c09e8ecb863b0369f1b6cb8d7618672413bc9452f72d13a9e69907e295418ed  refinery/toolbox.py::to_number
+7e7ac0942829b19d5e5c15342d5faf992540270cb5ce7560a4df7ed3f24965ad  refinery/cuad.py
+ab2df7fb73e23c4fc96e550a9c7231b8610dcb4b5717a954aee65162bb841aaf  data/cuad/gold.json
+# amendment 1, 2026-12-18 05:30:44 UTC: parse_date and to_number changed in form by D38 with the same output on every scored string (tools/check_parser_amendment.py); notes/hypotheses.md records it
+e5964fd7392e368dfa226c6f34a46ea6d5c01cf0e7450c00c320b89453fe4f59  notes/hypotheses.md
+96043996d500864ec960cc95c99f8fab28d94e48c2b1a8c6840dde5483457329  refinery/toolbox.py::parse_date
+e9a53ad7304ff38ac6ea2f5cccdda8970bc6cc9acb48fd1eb2a25ebc9f1d0c93  refinery/toolbox.py::to_number

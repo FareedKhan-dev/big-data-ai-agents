@@ -1,0 +1,6576 @@
+{
+ "record": [
+  [
+   "*",
+   "authors",
+   "program:correspondence/layout_positions",
+   1,
+   23
+  ],
+  [
+   "*",
+   "authors",
+   "program:correspondence/sentence_patterns",
+   2,
+   43
+  ],
+  [
+   "*",
+   "authors",
+   "program:educational worksheet/labelled_lines",
+   0,
+   39
+  ],
+  [
+   "*",
+   "authors",
+   "program:event program/sentence_patterns",
+   0,
+   17
+  ],
+  [
+   "*",
+   "authors",
+   "program:financial report/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "*",
+   "authors",
+   "program:financial report/layout_header",
+   0,
+   2
+  ],
+  [
+   "*",
+   "authors",
+   "program:financial report/sentence_patterns",
+   0,
+   3
+  ],
+  [
+   "*",
+   "authors",
+   "program:legal filing/label_lines",
+   3,
+   8
+  ],
+  [
+   "*",
+   "authors",
+   "program:legal filing/phrase_context",
+   1,
+   6
+  ],
+  [
+   "*",
+   "authors",
+   "program:legislation/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "*",
+   "authors",
+   "program:meeting agenda/labelled_lines",
+   1,
+   3
+  ],
+  [
+   "*",
+   "authors",
+   "program:meeting agenda/layout_header",
+   1,
+   1
+  ],
+  [
+   "*",
+   "authors",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   4
+  ],
+  [
+   "*",
+   "authors",
+   "program:meeting minutes/header_layout",
+   2,
+   7
+  ],
+  [
+   "*",
+   "authors",
+   "program:meeting minutes/label_lines",
+   2,
+   6
+  ],
+  [
+   "*",
+   "authors",
+   "program:news article/labelled_lines",
+   0,
+   3
+  ],
+  [
+   "*",
+   "authors",
+   "program:news article/sentence_patterns",
+   3,
+   75
+  ],
+  [
+   "*",
+   "authors",
+   "program:news article/structural_markers",
+   1,
+   9
+  ],
+  [
+   "*",
+   "authors",
+   "program:newsletter/labelled_lines",
+   1,
+   7
+  ],
+  [
+   "*",
+   "authors",
+   "program:policy document/labelled_lines",
+   0,
+   24
+  ],
+  [
+   "*",
+   "authors",
+   "program:policy document/sentence_patterns",
+   1,
+   10
+  ],
+  [
+   "*",
+   "authors",
+   "program:press release/layout_positions",
+   0,
+   1
+  ],
+  [
+   "*",
+   "authors",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   4
+  ],
+  [
+   "*",
+   "authors",
+   "program:research article/header_layout",
+   2,
+   112
+  ],
+  [
+   "*",
+   "authors",
+   "program:seo scrape/body_patterns",
+   3,
+   13
+  ],
+  [
+   "*",
+   "authors",
+   "program:seo scrape/header_title",
+   0,
+   10
+  ],
+  [
+   "*",
+   "authors",
+   "program:seo scrape/layout_footer",
+   0,
+   9
+  ],
+  [
+   "*",
+   "authors",
+   "program:technical manual/layout_top",
+   0,
+   2
+  ],
+  [
+   "*",
+   "authors",
+   "program:technical manual/sentence_patterns",
+   0,
+   58
+  ],
+  [
+   "*",
+   "authors",
+   "tagger",
+   93,
+   232
+  ],
+  [
+   "*",
+   "date",
+   "program:correspondence/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "*",
+   "date",
+   "program:correspondence/layout_positions",
+   24,
+   26
+  ],
+  [
+   "*",
+   "date",
+   "program:financial report/layout_header",
+   11,
+   29
+  ],
+  [
+   "*",
+   "date",
+   "program:financial report/sentence_patterns",
+   0,
+   10
+  ],
+  [
+   "*",
+   "date",
+   "program:legal filing/label_lines",
+   3,
+   7
+  ],
+  [
+   "*",
+   "date",
+   "program:legal filing/phrase_context",
+   1,
+   5
+  ],
+  [
+   "*",
+   "date",
+   "program:legislation/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "*",
+   "date",
+   "program:meeting agenda/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "*",
+   "date",
+   "program:meeting agenda/sentence_patterns",
+   5,
+   8
+  ],
+  [
+   "*",
+   "date",
+   "program:meeting minutes/header_layout",
+   36,
+   38
+  ],
+  [
+   "*",
+   "date",
+   "program:news article/labelled_lines",
+   21,
+   71
+  ],
+  [
+   "*",
+   "date",
+   "program:news article/structural_markers",
+   16,
+   38
+  ],
+  [
+   "*",
+   "date",
+   "program:newsletter/labelled_lines",
+   31,
+   54
+  ],
+  [
+   "*",
+   "date",
+   "program:policy document/labelled_lines",
+   3,
+   11
+  ],
+  [
+   "*",
+   "date",
+   "program:policy document/layout_positions",
+   3,
+   6
+  ],
+  [
+   "*",
+   "date",
+   "program:press release/body_sentences",
+   3,
+   3
+  ],
+  [
+   "*",
+   "date",
+   "program:press release/label_lines",
+   3,
+   4
+  ],
+  [
+   "*",
+   "date",
+   "program:press release/layout_positions",
+   5,
+   8
+  ],
+  [
+   "*",
+   "date",
+   "program:promotional flyer/sentence_patterns",
+   15,
+   26
+  ],
+  [
+   "*",
+   "date",
+   "program:registration form/label_lines",
+   2,
+   3
+  ],
+  [
+   "*",
+   "date",
+   "program:registration form/phrase_scan",
+   8,
+   10
+  ],
+  [
+   "*",
+   "date",
+   "program:research article/header_layout",
+   9,
+   15
+  ],
+  [
+   "*",
+   "date",
+   "program:research article/labelled_lines",
+   4,
+   10
+  ],
+  [
+   "*",
+   "date",
+   "program:seo scrape/header_title",
+   2,
+   7
+  ],
+  [
+   "*",
+   "date",
+   "program:seo scrape/layout_footer",
+   0,
+   9
+  ],
+  [
+   "*",
+   "date",
+   "program:technical manual/labelled_lines",
+   3,
+   9
+  ],
+  [
+   "*",
+   "date",
+   "program:technical manual/layout_top",
+   12,
+   46
+  ],
+  [
+   "*",
+   "date",
+   "tagger",
+   183,
+   241
+  ],
+  [
+   "*",
+   "identifier",
+   "program:correspondence/labelled_lines",
+   2,
+   3
+  ],
+  [
+   "*",
+   "identifier",
+   "program:correspondence/layout_positions",
+   4,
+   72
+  ],
+  [
+   "*",
+   "identifier",
+   "program:educational worksheet/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "*",
+   "identifier",
+   "program:event program/sentence_patterns",
+   0,
+   5
+  ],
+  [
+   "*",
+   "identifier",
+   "program:financial report/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "*",
+   "identifier",
+   "program:legal filing/label_lines",
+   8,
+   27
+  ],
+  [
+   "*",
+   "identifier",
+   "program:legislation/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "*",
+   "identifier",
+   "program:meeting agenda/labelled_lines",
+   0,
+   2
+  ],
+  [
+   "*",
+   "identifier",
+   "program:meeting agenda/layout_header",
+   0,
+   2
+  ],
+  [
+   "*",
+   "identifier",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "*",
+   "identifier",
+   "program:news article/labelled_lines",
+   2,
+   2
+  ],
+  [
+   "*",
+   "identifier",
+   "program:news article/structural_markers",
+   3,
+   5
+  ],
+  [
+   "*",
+   "identifier",
+   "program:newsletter/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "*",
+   "identifier",
+   "program:press release/layout_positions",
+   1,
+   4
+  ],
+  [
+   "*",
+   "identifier",
+   "program:promotional flyer/labelled_lines",
+   2,
+   2
+  ],
+  [
+   "*",
+   "identifier",
+   "program:registration form/label_lines",
+   1,
+   2
+  ],
+  [
+   "*",
+   "identifier",
+   "program:research article/header_layout",
+   0,
+   1
+  ],
+  [
+   "*",
+   "identifier",
+   "program:research article/labelled_lines",
+   4,
+   14
+  ],
+  [
+   "*",
+   "identifier",
+   "program:seo scrape/body_patterns",
+   1,
+   5
+  ],
+  [
+   "*",
+   "identifier",
+   "program:seo scrape/header_title",
+   2,
+   9
+  ],
+  [
+   "*",
+   "identifier",
+   "program:seo scrape/layout_footer",
+   2,
+   9
+  ],
+  [
+   "*",
+   "identifier",
+   "program:technical manual/layout_top",
+   0,
+   7
+  ],
+  [
+   "*",
+   "identifier",
+   "program:technical manual/sentence_patterns",
+   2,
+   9
+  ],
+  [
+   "*",
+   "identifier",
+   "tagger",
+   44,
+   121
+  ],
+  [
+   "*",
+   "issuer",
+   "program:correspondence/layout_positions",
+   9,
+   68
+  ],
+  [
+   "*",
+   "issuer",
+   "program:correspondence/sentence_patterns",
+   3,
+   9
+  ],
+  [
+   "*",
+   "issuer",
+   "program:educational worksheet/layout_top",
+   5,
+   27
+  ],
+  [
+   "*",
+   "issuer",
+   "program:event program/sentence_patterns",
+   8,
+   21
+  ],
+  [
+   "*",
+   "issuer",
+   "program:financial report/sentence_patterns",
+   0,
+   5
+  ],
+  [
+   "*",
+   "issuer",
+   "program:legislation/layout_positions",
+   3,
+   8
+  ],
+  [
+   "*",
+   "issuer",
+   "program:meeting agenda/layout_header",
+   11,
+   25
+  ],
+  [
+   "*",
+   "issuer",
+   "program:meeting agenda/sentence_patterns",
+   11,
+   25
+  ],
+  [
+   "*",
+   "issuer",
+   "program:news article/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "*",
+   "issuer",
+   "program:policy document/layout_positions",
+   0,
+   5
+  ],
+  [
+   "*",
+   "issuer",
+   "program:product catalog/layout_positions",
+   0,
+   18
+  ],
+  [
+   "*",
+   "issuer",
+   "program:product catalog/sentence_phrases",
+   1,
+   4
+  ],
+  [
+   "*",
+   "issuer",
+   "program:promotional flyer/layout_top",
+   5,
+   29
+  ],
+  [
+   "*",
+   "issuer",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   5
+  ],
+  [
+   "*",
+   "issuer",
+   "program:registration form/layout_top",
+   3,
+   15
+  ],
+  [
+   "*",
+   "issuer",
+   "program:research article/header_layout",
+   9,
+   36
+  ],
+  [
+   "*",
+   "issuer",
+   "program:research article/labelled_lines",
+   1,
+   4
+  ],
+  [
+   "*",
+   "issuer",
+   "program:research article/sentence_phrases",
+   9,
+   99
+  ],
+  [
+   "*",
+   "issuer",
+   "program:seo scrape/header_title",
+   1,
+   7
+  ],
+  [
+   "*",
+   "issuer",
+   "program:seo scrape/layout_footer",
+   1,
+   8
+  ],
+  [
+   "*",
+   "issuer",
+   "program:technical manual/labelled_lines",
+   0,
+   2
+  ],
+  [
+   "*",
+   "issuer",
+   "program:technical manual/layout_top",
+   9,
+   27
+  ],
+  [
+   "*",
+   "issuer",
+   "program:technical manual/sentence_patterns",
+   0,
+   5
+  ],
+  [
+   "*",
+   "issuer",
+   "tagger",
+   170,
+   313
+  ],
+  [
+   "*",
+   "place",
+   "program:educational worksheet/layout_top",
+   0,
+   26
+  ],
+  [
+   "*",
+   "place",
+   "program:event program/labelled_lines",
+   0,
+   10
+  ],
+  [
+   "*",
+   "place",
+   "program:financial report/layout_header",
+   3,
+   11
+  ],
+  [
+   "*",
+   "place",
+   "program:financial report/sentence_patterns",
+   3,
+   11
+  ],
+  [
+   "*",
+   "place",
+   "program:legislation/layout_positions",
+   1,
+   11
+  ],
+  [
+   "*",
+   "place",
+   "program:meeting agenda/labelled_lines",
+   1,
+   7
+  ],
+  [
+   "*",
+   "place",
+   "program:meeting agenda/layout_header",
+   1,
+   3
+  ],
+  [
+   "*",
+   "place",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   6
+  ],
+  [
+   "*",
+   "place",
+   "program:meeting minutes/header_layout",
+   1,
+   28
+  ],
+  [
+   "*",
+   "place",
+   "program:policy document/layout_positions",
+   2,
+   56
+  ],
+  [
+   "*",
+   "place",
+   "program:press release/label_lines",
+   3,
+   3
+  ],
+  [
+   "*",
+   "place",
+   "program:press release/layout_positions",
+   4,
+   8
+  ],
+  [
+   "*",
+   "place",
+   "program:product catalog/layout_positions",
+   3,
+   3
+  ],
+  [
+   "*",
+   "place",
+   "program:promotional flyer/layout_top",
+   4,
+   8
+  ],
+  [
+   "*",
+   "place",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   23
+  ],
+  [
+   "*",
+   "place",
+   "program:registration form/layout_top",
+   5,
+   12
+  ],
+  [
+   "*",
+   "place",
+   "program:research article/header_layout",
+   7,
+   121
+  ],
+  [
+   "*",
+   "place",
+   "program:research article/sentence_phrases",
+   7,
+   121
+  ],
+  [
+   "*",
+   "place",
+   "program:technical manual/labelled_lines",
+   2,
+   5
+  ],
+  [
+   "*",
+   "place",
+   "program:technical manual/layout_top",
+   3,
+   32
+  ],
+  [
+   "*",
+   "place",
+   "program:technical manual/sentence_patterns",
+   2,
+   5
+  ],
+  [
+   "*",
+   "place",
+   "tagger",
+   75,
+   190
+  ],
+  [
+   "*",
+   "title",
+   "program:correspondence/labelled_lines",
+   9,
+   16
+  ],
+  [
+   "*",
+   "title",
+   "program:financial report/labelled_lines",
+   1,
+   3
+  ],
+  [
+   "*",
+   "title",
+   "program:financial report/layout_header",
+   10,
+   28
+  ],
+  [
+   "*",
+   "title",
+   "program:legal filing/label_lines",
+   0,
+   6
+  ],
+  [
+   "*",
+   "title",
+   "program:legal filing/phrase_context",
+   2,
+   4
+  ],
+  [
+   "*",
+   "title",
+   "program:legislation/layout_positions",
+   0,
+   1
+  ],
+  [
+   "*",
+   "title",
+   "program:legislation/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "*",
+   "title",
+   "program:meeting agenda/labelled_lines",
+   7,
+   16
+  ],
+  [
+   "*",
+   "title",
+   "program:meeting agenda/layout_header",
+   7,
+   16
+  ],
+  [
+   "*",
+   "title",
+   "program:meeting agenda/sentence_patterns",
+   7,
+   16
+  ],
+  [
+   "*",
+   "title",
+   "program:news article/sentence_patterns",
+   22,
+   67
+  ],
+  [
+   "*",
+   "title",
+   "program:news article/structural_markers",
+   24,
+   65
+  ],
+  [
+   "*",
+   "title",
+   "program:policy document/labelled_lines",
+   1,
+   34
+  ],
+  [
+   "*",
+   "title",
+   "program:product catalog/layout_positions",
+   18,
+   45
+  ],
+  [
+   "*",
+   "title",
+   "program:promotional flyer/layout_top",
+   33,
+   90
+  ],
+  [
+   "*",
+   "title",
+   "program:promotional flyer/sentence_patterns",
+   2,
+   2
+  ],
+  [
+   "*",
+   "title",
+   "program:registration form/label_lines",
+   18,
+   41
+  ],
+  [
+   "*",
+   "title",
+   "program:registration form/layout_top",
+   21,
+   46
+  ],
+  [
+   "*",
+   "title",
+   "program:seo scrape/header_title",
+   15,
+   25
+  ],
+  [
+   "*",
+   "title",
+   "program:seo scrape/layout_footer",
+   14,
+   25
+  ],
+  [
+   "*",
+   "title",
+   "tagger",
+   343,
+   601
+  ],
+  [
+   "correspondence",
+   "authors",
+   "program:correspondence/layout_positions",
+   1,
+   10
+  ],
+  [
+   "correspondence",
+   "authors",
+   "program:correspondence/sentence_patterns",
+   0,
+   18
+  ],
+  [
+   "correspondence",
+   "authors",
+   "program:legal filing/label_lines",
+   0,
+   1
+  ],
+  [
+   "correspondence",
+   "authors",
+   "program:meeting agenda/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "correspondence",
+   "authors",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "correspondence",
+   "authors",
+   "program:news article/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "correspondence",
+   "authors",
+   "program:policy document/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "correspondence",
+   "authors",
+   "tagger",
+   3,
+   10
+  ],
+  [
+   "correspondence",
+   "date",
+   "program:correspondence/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "correspondence",
+   "date",
+   "program:correspondence/layout_positions",
+   12,
+   13
+  ],
+  [
+   "correspondence",
+   "date",
+   "program:meeting agenda/sentence_patterns",
+   1,
+   1
+  ],
+  [
+   "correspondence",
+   "date",
+   "program:meeting minutes/header_layout",
+   5,
+   6
+  ],
+  [
+   "correspondence",
+   "date",
+   "program:news article/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "correspondence",
+   "date",
+   "program:news article/structural_markers",
+   1,
+   1
+  ],
+  [
+   "correspondence",
+   "date",
+   "program:newsletter/labelled_lines",
+   5,
+   5
+  ],
+  [
+   "correspondence",
+   "date",
+   "program:policy document/labelled_lines",
+   0,
+   2
+  ],
+  [
+   "correspondence",
+   "date",
+   "program:press release/layout_positions",
+   2,
+   2
+  ],
+  [
+   "correspondence",
+   "date",
+   "program:registration form/phrase_scan",
+   1,
+   1
+  ],
+  [
+   "correspondence",
+   "date",
+   "tagger",
+   16,
+   17
+  ],
+  [
+   "correspondence",
+   "identifier",
+   "program:correspondence/labelled_lines",
+   1,
+   2
+  ],
+  [
+   "correspondence",
+   "identifier",
+   "program:correspondence/layout_positions",
+   4,
+   25
+  ],
+  [
+   "correspondence",
+   "identifier",
+   "program:legal filing/label_lines",
+   1,
+   4
+  ],
+  [
+   "correspondence",
+   "identifier",
+   "tagger",
+   3,
+   8
+  ],
+  [
+   "correspondence",
+   "issuer",
+   "program:correspondence/layout_positions",
+   6,
+   24
+  ],
+  [
+   "correspondence",
+   "issuer",
+   "program:correspondence/sentence_patterns",
+   3,
+   6
+  ],
+  [
+   "correspondence",
+   "issuer",
+   "program:meeting agenda/layout_header",
+   0,
+   3
+  ],
+  [
+   "correspondence",
+   "issuer",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   3
+  ],
+  [
+   "correspondence",
+   "issuer",
+   "program:registration form/layout_top",
+   0,
+   1
+  ],
+  [
+   "correspondence",
+   "issuer",
+   "tagger",
+   8,
+   14
+  ],
+  [
+   "correspondence",
+   "place",
+   "program:meeting agenda/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "correspondence",
+   "place",
+   "program:meeting agenda/layout_header",
+   0,
+   1
+  ],
+  [
+   "correspondence",
+   "place",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "correspondence",
+   "place",
+   "program:meeting minutes/header_layout",
+   0,
+   4
+  ],
+  [
+   "correspondence",
+   "place",
+   "program:policy document/layout_positions",
+   0,
+   3
+  ],
+  [
+   "correspondence",
+   "place",
+   "program:registration form/layout_top",
+   1,
+   1
+  ],
+  [
+   "correspondence",
+   "place",
+   "tagger",
+   3,
+   12
+  ],
+  [
+   "correspondence",
+   "title",
+   "program:correspondence/labelled_lines",
+   5,
+   10
+  ],
+  [
+   "correspondence",
+   "title",
+   "program:legal filing/label_lines",
+   0,
+   2
+  ],
+  [
+   "correspondence",
+   "title",
+   "program:meeting agenda/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "correspondence",
+   "title",
+   "program:meeting agenda/layout_header",
+   0,
+   1
+  ],
+  [
+   "correspondence",
+   "title",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "correspondence",
+   "title",
+   "program:policy document/labelled_lines",
+   0,
+   2
+  ],
+  [
+   "correspondence",
+   "title",
+   "program:registration form/label_lines",
+   1,
+   3
+  ],
+  [
+   "correspondence",
+   "title",
+   "program:registration form/layout_top",
+   1,
+   3
+  ],
+  [
+   "correspondence",
+   "title",
+   "tagger",
+   9,
+   24
+  ],
+  [
+   "educational worksheet",
+   "authors",
+   "program:educational worksheet/labelled_lines",
+   0,
+   19
+  ],
+  [
+   "educational worksheet",
+   "authors",
+   "program:research article/header_layout",
+   0,
+   1
+  ],
+  [
+   "educational worksheet",
+   "authors",
+   "program:technical manual/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "educational worksheet",
+   "authors",
+   "tagger",
+   1,
+   6
+  ],
+  [
+   "educational worksheet",
+   "date",
+   "program:policy document/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "educational worksheet",
+   "date",
+   "program:policy document/layout_positions",
+   1,
+   1
+  ],
+  [
+   "educational worksheet",
+   "date",
+   "program:promotional flyer/sentence_patterns",
+   1,
+   1
+  ],
+  [
+   "educational worksheet",
+   "date",
+   "tagger",
+   3,
+   4
+  ],
+  [
+   "educational worksheet",
+   "identifier",
+   "tagger",
+   1,
+   3
+  ],
+  [
+   "educational worksheet",
+   "issuer",
+   "program:educational worksheet/layout_top",
+   1,
+   8
+  ],
+  [
+   "educational worksheet",
+   "issuer",
+   "program:promotional flyer/layout_top",
+   0,
+   1
+  ],
+  [
+   "educational worksheet",
+   "issuer",
+   "program:research article/sentence_phrases",
+   0,
+   1
+  ],
+  [
+   "educational worksheet",
+   "issuer",
+   "tagger",
+   5,
+   8
+  ],
+  [
+   "educational worksheet",
+   "place",
+   "program:educational worksheet/layout_top",
+   0,
+   8
+  ],
+  [
+   "educational worksheet",
+   "place",
+   "program:policy document/layout_positions",
+   0,
+   1
+  ],
+  [
+   "educational worksheet",
+   "place",
+   "program:research article/header_layout",
+   0,
+   1
+  ],
+  [
+   "educational worksheet",
+   "place",
+   "program:research article/sentence_phrases",
+   0,
+   1
+  ],
+  [
+   "educational worksheet",
+   "place",
+   "program:technical manual/layout_top",
+   0,
+   1
+  ],
+  [
+   "educational worksheet",
+   "place",
+   "tagger",
+   2,
+   3
+  ],
+  [
+   "educational worksheet",
+   "title",
+   "program:promotional flyer/layout_top",
+   1,
+   2
+  ],
+  [
+   "educational worksheet",
+   "title",
+   "program:registration form/label_lines",
+   1,
+   1
+  ],
+  [
+   "educational worksheet",
+   "title",
+   "program:registration form/layout_top",
+   2,
+   2
+  ],
+  [
+   "educational worksheet",
+   "title",
+   "program:seo scrape/header_title",
+   0,
+   2
+  ],
+  [
+   "educational worksheet",
+   "title",
+   "program:seo scrape/layout_footer",
+   2,
+   2
+  ],
+  [
+   "educational worksheet",
+   "title",
+   "tagger",
+   14,
+   22
+  ],
+  [
+   "event program",
+   "authors",
+   "program:event program/sentence_patterns",
+   0,
+   7
+  ],
+  [
+   "event program",
+   "date",
+   "program:financial report/layout_header",
+   1,
+   1
+  ],
+  [
+   "event program",
+   "date",
+   "program:newsletter/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "event program",
+   "date",
+   "program:promotional flyer/sentence_patterns",
+   1,
+   1
+  ],
+  [
+   "event program",
+   "date",
+   "tagger",
+   3,
+   6
+  ],
+  [
+   "event program",
+   "identifier",
+   "program:event program/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "event program",
+   "identifier",
+   "tagger",
+   0,
+   1
+  ],
+  [
+   "event program",
+   "issuer",
+   "program:event program/sentence_patterns",
+   3,
+   10
+  ],
+  [
+   "event program",
+   "issuer",
+   "program:meeting agenda/layout_header",
+   1,
+   2
+  ],
+  [
+   "event program",
+   "issuer",
+   "program:meeting agenda/sentence_patterns",
+   1,
+   2
+  ],
+  [
+   "event program",
+   "issuer",
+   "program:promotional flyer/layout_top",
+   0,
+   2
+  ],
+  [
+   "event program",
+   "issuer",
+   "tagger",
+   2,
+   3
+  ],
+  [
+   "event program",
+   "place",
+   "program:event program/labelled_lines",
+   0,
+   2
+  ],
+  [
+   "event program",
+   "place",
+   "program:meeting agenda/layout_header",
+   1,
+   1
+  ],
+  [
+   "event program",
+   "place",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "event program",
+   "place",
+   "program:press release/layout_positions",
+   0,
+   1
+  ],
+  [
+   "event program",
+   "place",
+   "program:promotional flyer/layout_top",
+   0,
+   1
+  ],
+  [
+   "event program",
+   "place",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "event program",
+   "place",
+   "tagger",
+   3,
+   6
+  ],
+  [
+   "event program",
+   "title",
+   "program:financial report/layout_header",
+   0,
+   1
+  ],
+  [
+   "event program",
+   "title",
+   "program:meeting agenda/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "event program",
+   "title",
+   "program:meeting agenda/layout_header",
+   1,
+   1
+  ],
+  [
+   "event program",
+   "title",
+   "program:meeting agenda/sentence_patterns",
+   1,
+   1
+  ],
+  [
+   "event program",
+   "title",
+   "program:product catalog/layout_positions",
+   0,
+   1
+  ],
+  [
+   "event program",
+   "title",
+   "program:promotional flyer/layout_top",
+   1,
+   3
+  ],
+  [
+   "event program",
+   "title",
+   "tagger",
+   6,
+   9
+  ],
+  [
+   "financial report",
+   "authors",
+   "program:press release/layout_positions",
+   0,
+   1
+  ],
+  [
+   "financial report",
+   "authors",
+   "tagger",
+   1,
+   3
+  ],
+  [
+   "financial report",
+   "date",
+   "program:financial report/layout_header",
+   4,
+   10
+  ],
+  [
+   "financial report",
+   "date",
+   "program:financial report/sentence_patterns",
+   0,
+   5
+  ],
+  [
+   "financial report",
+   "date",
+   "program:press release/body_sentences",
+   1,
+   1
+  ],
+  [
+   "financial report",
+   "date",
+   "program:press release/label_lines",
+   1,
+   1
+  ],
+  [
+   "financial report",
+   "date",
+   "program:press release/layout_positions",
+   0,
+   1
+  ],
+  [
+   "financial report",
+   "date",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "financial report",
+   "date",
+   "tagger",
+   4,
+   5
+  ],
+  [
+   "financial report",
+   "identifier",
+   "tagger",
+   0,
+   3
+  ],
+  [
+   "financial report",
+   "issuer",
+   "program:financial report/sentence_patterns",
+   0,
+   3
+  ],
+  [
+   "financial report",
+   "issuer",
+   "program:legislation/layout_positions",
+   0,
+   1
+  ],
+  [
+   "financial report",
+   "issuer",
+   "program:promotional flyer/layout_top",
+   0,
+   1
+  ],
+  [
+   "financial report",
+   "issuer",
+   "tagger",
+   5,
+   7
+  ],
+  [
+   "financial report",
+   "place",
+   "program:financial report/layout_header",
+   1,
+   4
+  ],
+  [
+   "financial report",
+   "place",
+   "program:financial report/sentence_patterns",
+   1,
+   4
+  ],
+  [
+   "financial report",
+   "place",
+   "program:legislation/layout_positions",
+   0,
+   1
+  ],
+  [
+   "financial report",
+   "place",
+   "program:press release/label_lines",
+   1,
+   1
+  ],
+  [
+   "financial report",
+   "place",
+   "program:press release/layout_positions",
+   0,
+   1
+  ],
+  [
+   "financial report",
+   "place",
+   "tagger",
+   1,
+   4
+  ],
+  [
+   "financial report",
+   "title",
+   "program:financial report/layout_header",
+   2,
+   10
+  ],
+  [
+   "financial report",
+   "title",
+   "program:promotional flyer/layout_top",
+   1,
+   1
+  ],
+  [
+   "financial report",
+   "title",
+   "tagger",
+   3,
+   10
+  ],
+  [
+   "legal filing",
+   "authors",
+   "program:correspondence/layout_positions",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "authors",
+   "program:correspondence/sentence_patterns",
+   2,
+   4
+  ],
+  [
+   "legal filing",
+   "authors",
+   "program:financial report/layout_header",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "authors",
+   "program:financial report/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "authors",
+   "program:legal filing/label_lines",
+   3,
+   7
+  ],
+  [
+   "legal filing",
+   "authors",
+   "program:legal filing/phrase_context",
+   1,
+   5
+  ],
+  [
+   "legal filing",
+   "authors",
+   "program:news article/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "legal filing",
+   "authors",
+   "program:policy document/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "authors",
+   "program:research article/header_layout",
+   0,
+   4
+  ],
+  [
+   "legal filing",
+   "authors",
+   "tagger",
+   5,
+   14
+  ],
+  [
+   "legal filing",
+   "date",
+   "program:correspondence/layout_positions",
+   1,
+   1
+  ],
+  [
+   "legal filing",
+   "date",
+   "program:financial report/layout_header",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "date",
+   "program:financial report/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "date",
+   "program:legal filing/label_lines",
+   3,
+   7
+  ],
+  [
+   "legal filing",
+   "date",
+   "program:legal filing/phrase_context",
+   1,
+   4
+  ],
+  [
+   "legal filing",
+   "date",
+   "program:legislation/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "date",
+   "program:meeting minutes/header_layout",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "date",
+   "program:news article/labelled_lines",
+   2,
+   2
+  ],
+  [
+   "legal filing",
+   "date",
+   "program:news article/structural_markers",
+   2,
+   2
+  ],
+  [
+   "legal filing",
+   "date",
+   "program:registration form/phrase_scan",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "date",
+   "program:research article/header_layout",
+   1,
+   2
+  ],
+  [
+   "legal filing",
+   "date",
+   "program:research article/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "date",
+   "tagger",
+   18,
+   21
+  ],
+  [
+   "legal filing",
+   "identifier",
+   "program:correspondence/layout_positions",
+   0,
+   7
+  ],
+  [
+   "legal filing",
+   "identifier",
+   "program:legal filing/label_lines",
+   6,
+   14
+  ],
+  [
+   "legal filing",
+   "identifier",
+   "tagger",
+   5,
+   9
+  ],
+  [
+   "legal filing",
+   "issuer",
+   "program:correspondence/layout_positions",
+   1,
+   5
+  ],
+  [
+   "legal filing",
+   "issuer",
+   "program:correspondence/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "issuer",
+   "program:legislation/layout_positions",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "issuer",
+   "program:policy document/layout_positions",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "issuer",
+   "program:registration form/layout_top",
+   1,
+   1
+  ],
+  [
+   "legal filing",
+   "issuer",
+   "program:research article/header_layout",
+   1,
+   1
+  ],
+  [
+   "legal filing",
+   "issuer",
+   "program:research article/sentence_phrases",
+   1,
+   4
+  ],
+  [
+   "legal filing",
+   "issuer",
+   "tagger",
+   8,
+   18
+  ],
+  [
+   "legal filing",
+   "place",
+   "program:financial report/layout_header",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "place",
+   "program:financial report/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "place",
+   "program:legislation/layout_positions",
+   0,
+   2
+  ],
+  [
+   "legal filing",
+   "place",
+   "program:meeting minutes/header_layout",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "place",
+   "program:policy document/layout_positions",
+   0,
+   2
+  ],
+  [
+   "legal filing",
+   "place",
+   "program:registration form/layout_top",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "place",
+   "program:research article/header_layout",
+   0,
+   4
+  ],
+  [
+   "legal filing",
+   "place",
+   "program:research article/sentence_phrases",
+   0,
+   4
+  ],
+  [
+   "legal filing",
+   "place",
+   "tagger",
+   6,
+   16
+  ],
+  [
+   "legal filing",
+   "title",
+   "program:correspondence/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "title",
+   "program:financial report/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "title",
+   "program:financial report/layout_header",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "title",
+   "program:legal filing/label_lines",
+   0,
+   2
+  ],
+  [
+   "legal filing",
+   "title",
+   "program:legal filing/phrase_context",
+   2,
+   4
+  ],
+  [
+   "legal filing",
+   "title",
+   "program:news article/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "legal filing",
+   "title",
+   "program:news article/structural_markers",
+   0,
+   2
+  ],
+  [
+   "legal filing",
+   "title",
+   "program:policy document/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "legal filing",
+   "title",
+   "tagger",
+   9,
+   24
+  ],
+  [
+   "legislation",
+   "authors",
+   "program:legislation/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "legislation",
+   "authors",
+   "program:policy document/labelled_lines",
+   0,
+   3
+  ],
+  [
+   "legislation",
+   "authors",
+   "program:policy document/sentence_patterns",
+   0,
+   3
+  ],
+  [
+   "legislation",
+   "authors",
+   "tagger",
+   2,
+   7
+  ],
+  [
+   "legislation",
+   "date",
+   "program:financial report/layout_header",
+   0,
+   1
+  ],
+  [
+   "legislation",
+   "date",
+   "program:legal filing/phrase_context",
+   0,
+   1
+  ],
+  [
+   "legislation",
+   "date",
+   "program:meeting minutes/header_layout",
+   2,
+   2
+  ],
+  [
+   "legislation",
+   "date",
+   "program:policy document/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "legislation",
+   "date",
+   "program:policy document/layout_positions",
+   0,
+   1
+  ],
+  [
+   "legislation",
+   "date",
+   "tagger",
+   7,
+   10
+  ],
+  [
+   "legislation",
+   "identifier",
+   "program:correspondence/layout_positions",
+   0,
+   1
+  ],
+  [
+   "legislation",
+   "identifier",
+   "program:legal filing/label_lines",
+   0,
+   4
+  ],
+  [
+   "legislation",
+   "identifier",
+   "program:legislation/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "legislation",
+   "identifier",
+   "tagger",
+   3,
+   10
+  ],
+  [
+   "legislation",
+   "issuer",
+   "program:correspondence/layout_positions",
+   0,
+   1
+  ],
+  [
+   "legislation",
+   "issuer",
+   "program:legislation/layout_positions",
+   3,
+   5
+  ],
+  [
+   "legislation",
+   "issuer",
+   "tagger",
+   3,
+   9
+  ],
+  [
+   "legislation",
+   "place",
+   "program:legislation/layout_positions",
+   1,
+   6
+  ],
+  [
+   "legislation",
+   "place",
+   "program:meeting minutes/header_layout",
+   0,
+   1
+  ],
+  [
+   "legislation",
+   "place",
+   "program:policy document/layout_positions",
+   0,
+   4
+  ],
+  [
+   "legislation",
+   "place",
+   "tagger",
+   3,
+   7
+  ],
+  [
+   "legislation",
+   "title",
+   "program:financial report/layout_header",
+   0,
+   1
+  ],
+  [
+   "legislation",
+   "title",
+   "program:legal filing/label_lines",
+   0,
+   1
+  ],
+  [
+   "legislation",
+   "title",
+   "program:legislation/layout_positions",
+   0,
+   1
+  ],
+  [
+   "legislation",
+   "title",
+   "program:legislation/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "legislation",
+   "title",
+   "program:policy document/labelled_lines",
+   0,
+   5
+  ],
+  [
+   "legislation",
+   "title",
+   "tagger",
+   5,
+   17
+  ],
+  [
+   "meeting agenda",
+   "authors",
+   "program:meeting agenda/labelled_lines",
+   1,
+   2
+  ],
+  [
+   "meeting agenda",
+   "authors",
+   "program:meeting agenda/layout_header",
+   1,
+   1
+  ],
+  [
+   "meeting agenda",
+   "authors",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "meeting agenda",
+   "authors",
+   "tagger",
+   1,
+   2
+  ],
+  [
+   "meeting agenda",
+   "date",
+   "program:financial report/layout_header",
+   1,
+   1
+  ],
+  [
+   "meeting agenda",
+   "date",
+   "program:meeting agenda/sentence_patterns",
+   4,
+   6
+  ],
+  [
+   "meeting agenda",
+   "date",
+   "program:registration form/phrase_scan",
+   1,
+   1
+  ],
+  [
+   "meeting agenda",
+   "date",
+   "tagger",
+   6,
+   9
+  ],
+  [
+   "meeting agenda",
+   "identifier",
+   "program:meeting agenda/labelled_lines",
+   0,
+   2
+  ],
+  [
+   "meeting agenda",
+   "identifier",
+   "program:meeting agenda/layout_header",
+   0,
+   2
+  ],
+  [
+   "meeting agenda",
+   "identifier",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "meeting agenda",
+   "identifier",
+   "tagger",
+   0,
+   1
+  ],
+  [
+   "meeting agenda",
+   "issuer",
+   "program:meeting agenda/layout_header",
+   9,
+   14
+  ],
+  [
+   "meeting agenda",
+   "issuer",
+   "program:meeting agenda/sentence_patterns",
+   9,
+   14
+  ],
+  [
+   "meeting agenda",
+   "issuer",
+   "program:registration form/layout_top",
+   1,
+   1
+  ],
+  [
+   "meeting agenda",
+   "issuer",
+   "tagger",
+   9,
+   13
+  ],
+  [
+   "meeting agenda",
+   "place",
+   "program:meeting agenda/labelled_lines",
+   1,
+   5
+  ],
+  [
+   "meeting agenda",
+   "place",
+   "program:meeting agenda/layout_header",
+   0,
+   1
+  ],
+  [
+   "meeting agenda",
+   "place",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "meeting agenda",
+   "place",
+   "program:policy document/layout_positions",
+   0,
+   1
+  ],
+  [
+   "meeting agenda",
+   "place",
+   "tagger",
+   4,
+   6
+  ],
+  [
+   "meeting agenda",
+   "title",
+   "program:meeting agenda/labelled_lines",
+   5,
+   11
+  ],
+  [
+   "meeting agenda",
+   "title",
+   "program:meeting agenda/layout_header",
+   5,
+   11
+  ],
+  [
+   "meeting agenda",
+   "title",
+   "program:meeting agenda/sentence_patterns",
+   5,
+   11
+  ],
+  [
+   "meeting agenda",
+   "title",
+   "program:registration form/label_lines",
+   0,
+   1
+  ],
+  [
+   "meeting agenda",
+   "title",
+   "program:registration form/layout_top",
+   0,
+   1
+  ],
+  [
+   "meeting agenda",
+   "title",
+   "tagger",
+   3,
+   14
+  ],
+  [
+   "meeting minutes",
+   "authors",
+   "program:correspondence/layout_positions",
+   0,
+   2
+  ],
+  [
+   "meeting minutes",
+   "authors",
+   "program:correspondence/sentence_patterns",
+   0,
+   3
+  ],
+  [
+   "meeting minutes",
+   "authors",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "meeting minutes",
+   "authors",
+   "program:meeting minutes/header_layout",
+   2,
+   7
+  ],
+  [
+   "meeting minutes",
+   "authors",
+   "program:meeting minutes/label_lines",
+   2,
+   6
+  ],
+  [
+   "meeting minutes",
+   "authors",
+   "tagger",
+   6,
+   12
+  ],
+  [
+   "meeting minutes",
+   "date",
+   "program:correspondence/layout_positions",
+   1,
+   1
+  ],
+  [
+   "meeting minutes",
+   "date",
+   "program:financial report/layout_header",
+   0,
+   1
+  ],
+  [
+   "meeting minutes",
+   "date",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "meeting minutes",
+   "date",
+   "program:meeting minutes/header_layout",
+   26,
+   26
+  ],
+  [
+   "meeting minutes",
+   "date",
+   "tagger",
+   12,
+   16
+  ],
+  [
+   "meeting minutes",
+   "identifier",
+   "program:correspondence/layout_positions",
+   0,
+   6
+  ],
+  [
+   "meeting minutes",
+   "identifier",
+   "program:press release/layout_positions",
+   0,
+   1
+  ],
+  [
+   "meeting minutes",
+   "identifier",
+   "tagger",
+   0,
+   1
+  ],
+  [
+   "meeting minutes",
+   "issuer",
+   "program:correspondence/layout_positions",
+   1,
+   6
+  ],
+  [
+   "meeting minutes",
+   "issuer",
+   "program:legislation/layout_positions",
+   0,
+   1
+  ],
+  [
+   "meeting minutes",
+   "issuer",
+   "program:meeting agenda/layout_header",
+   0,
+   1
+  ],
+  [
+   "meeting minutes",
+   "issuer",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "meeting minutes",
+   "issuer",
+   "tagger",
+   13,
+   20
+  ],
+  [
+   "meeting minutes",
+   "place",
+   "program:legislation/layout_positions",
+   0,
+   1
+  ],
+  [
+   "meeting minutes",
+   "place",
+   "program:meeting agenda/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "meeting minutes",
+   "place",
+   "program:meeting minutes/header_layout",
+   1,
+   18
+  ],
+  [
+   "meeting minutes",
+   "place",
+   "program:press release/layout_positions",
+   1,
+   1
+  ],
+  [
+   "meeting minutes",
+   "place",
+   "tagger",
+   7,
+   8
+  ],
+  [
+   "meeting minutes",
+   "title",
+   "program:financial report/layout_header",
+   1,
+   1
+  ],
+  [
+   "meeting minutes",
+   "title",
+   "program:meeting agenda/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "meeting minutes",
+   "title",
+   "program:meeting agenda/layout_header",
+   0,
+   1
+  ],
+  [
+   "meeting minutes",
+   "title",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "meeting minutes",
+   "title",
+   "tagger",
+   12,
+   30
+  ],
+  [
+   "news article",
+   "authors",
+   "program:correspondence/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "news article",
+   "authors",
+   "program:news article/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "news article",
+   "authors",
+   "program:news article/sentence_patterns",
+   1,
+   33
+  ],
+  [
+   "news article",
+   "authors",
+   "program:news article/structural_markers",
+   1,
+   4
+  ],
+  [
+   "news article",
+   "authors",
+   "program:newsletter/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "news article",
+   "authors",
+   "program:research article/header_layout",
+   0,
+   3
+  ],
+  [
+   "news article",
+   "authors",
+   "program:technical manual/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "news article",
+   "authors",
+   "tagger",
+   5,
+   16
+  ],
+  [
+   "news article",
+   "date",
+   "program:news article/labelled_lines",
+   8,
+   31
+  ],
+  [
+   "news article",
+   "date",
+   "program:news article/structural_markers",
+   7,
+   17
+  ],
+  [
+   "news article",
+   "date",
+   "program:newsletter/labelled_lines",
+   4,
+   8
+  ],
+  [
+   "news article",
+   "date",
+   "program:promotional flyer/sentence_patterns",
+   1,
+   1
+  ],
+  [
+   "news article",
+   "date",
+   "program:technical manual/layout_top",
+   1,
+   1
+  ],
+  [
+   "news article",
+   "date",
+   "tagger",
+   4,
+   6
+  ],
+  [
+   "news article",
+   "identifier",
+   "program:correspondence/layout_positions",
+   0,
+   1
+  ],
+  [
+   "news article",
+   "identifier",
+   "program:news article/labelled_lines",
+   2,
+   2
+  ],
+  [
+   "news article",
+   "identifier",
+   "program:news article/structural_markers",
+   3,
+   4
+  ],
+  [
+   "news article",
+   "identifier",
+   "program:press release/layout_positions",
+   1,
+   1
+  ],
+  [
+   "news article",
+   "identifier",
+   "program:technical manual/sentence_patterns",
+   1,
+   1
+  ],
+  [
+   "news article",
+   "identifier",
+   "tagger",
+   2,
+   2
+  ],
+  [
+   "news article",
+   "issuer",
+   "program:correspondence/layout_positions",
+   0,
+   1
+  ],
+  [
+   "news article",
+   "issuer",
+   "program:correspondence/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "news article",
+   "issuer",
+   "program:news article/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "news article",
+   "issuer",
+   "program:promotional flyer/layout_top",
+   0,
+   1
+  ],
+  [
+   "news article",
+   "issuer",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "news article",
+   "issuer",
+   "program:research article/header_layout",
+   0,
+   1
+  ],
+  [
+   "news article",
+   "issuer",
+   "program:research article/sentence_phrases",
+   0,
+   3
+  ],
+  [
+   "news article",
+   "issuer",
+   "program:technical manual/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "news article",
+   "issuer",
+   "tagger",
+   3,
+   6
+  ],
+  [
+   "news article",
+   "place",
+   "program:research article/header_layout",
+   0,
+   3
+  ],
+  [
+   "news article",
+   "place",
+   "program:research article/sentence_phrases",
+   0,
+   3
+  ],
+  [
+   "news article",
+   "place",
+   "tagger",
+   0,
+   4
+  ],
+  [
+   "news article",
+   "title",
+   "program:news article/sentence_patterns",
+   7,
+   29
+  ],
+  [
+   "news article",
+   "title",
+   "program:news article/structural_markers",
+   9,
+   27
+  ],
+  [
+   "news article",
+   "title",
+   "program:promotional flyer/layout_top",
+   1,
+   3
+  ],
+  [
+   "news article",
+   "title",
+   "tagger",
+   16,
+   27
+  ],
+  [
+   "newsletter",
+   "authors",
+   "program:correspondence/layout_positions",
+   0,
+   4
+  ],
+  [
+   "newsletter",
+   "authors",
+   "program:correspondence/sentence_patterns",
+   0,
+   7
+  ],
+  [
+   "newsletter",
+   "authors",
+   "program:educational worksheet/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "newsletter",
+   "authors",
+   "program:event program/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "newsletter",
+   "authors",
+   "program:news article/sentence_patterns",
+   2,
+   15
+  ],
+  [
+   "newsletter",
+   "authors",
+   "program:news article/structural_markers",
+   0,
+   3
+  ],
+  [
+   "newsletter",
+   "authors",
+   "program:newsletter/labelled_lines",
+   0,
+   5
+  ],
+  [
+   "newsletter",
+   "authors",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "newsletter",
+   "authors",
+   "program:seo scrape/body_patterns",
+   1,
+   1
+  ],
+  [
+   "newsletter",
+   "authors",
+   "program:technical manual/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "newsletter",
+   "authors",
+   "tagger",
+   8,
+   19
+  ],
+  [
+   "newsletter",
+   "date",
+   "program:correspondence/layout_positions",
+   1,
+   1
+  ],
+  [
+   "newsletter",
+   "date",
+   "program:financial report/layout_header",
+   0,
+   1
+  ],
+  [
+   "newsletter",
+   "date",
+   "program:meeting minutes/header_layout",
+   3,
+   3
+  ],
+  [
+   "newsletter",
+   "date",
+   "program:news article/labelled_lines",
+   4,
+   11
+  ],
+  [
+   "newsletter",
+   "date",
+   "program:news article/structural_markers",
+   3,
+   6
+  ],
+  [
+   "newsletter",
+   "date",
+   "program:newsletter/labelled_lines",
+   16,
+   31
+  ],
+  [
+   "newsletter",
+   "date",
+   "program:promotional flyer/sentence_patterns",
+   3,
+   4
+  ],
+  [
+   "newsletter",
+   "date",
+   "program:seo scrape/layout_footer",
+   0,
+   1
+  ],
+  [
+   "newsletter",
+   "date",
+   "program:technical manual/layout_top",
+   1,
+   1
+  ],
+  [
+   "newsletter",
+   "date",
+   "tagger",
+   12,
+   16
+  ],
+  [
+   "newsletter",
+   "identifier",
+   "program:correspondence/layout_positions",
+   0,
+   11
+  ],
+  [
+   "newsletter",
+   "identifier",
+   "program:seo scrape/body_patterns",
+   1,
+   1
+  ],
+  [
+   "newsletter",
+   "identifier",
+   "program:seo scrape/header_title",
+   1,
+   1
+  ],
+  [
+   "newsletter",
+   "identifier",
+   "program:seo scrape/layout_footer",
+   1,
+   1
+  ],
+  [
+   "newsletter",
+   "identifier",
+   "tagger",
+   1,
+   5
+  ],
+  [
+   "newsletter",
+   "issuer",
+   "program:correspondence/layout_positions",
+   1,
+   10
+  ],
+  [
+   "newsletter",
+   "issuer",
+   "program:educational worksheet/layout_top",
+   0,
+   2
+  ],
+  [
+   "newsletter",
+   "issuer",
+   "program:event program/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "newsletter",
+   "issuer",
+   "program:promotional flyer/layout_top",
+   0,
+   4
+  ],
+  [
+   "newsletter",
+   "issuer",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "newsletter",
+   "issuer",
+   "program:technical manual/layout_top",
+   0,
+   1
+  ],
+  [
+   "newsletter",
+   "issuer",
+   "tagger",
+   14,
+   27
+  ],
+  [
+   "newsletter",
+   "place",
+   "program:educational worksheet/layout_top",
+   0,
+   2
+  ],
+  [
+   "newsletter",
+   "place",
+   "program:event program/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "newsletter",
+   "place",
+   "program:meeting minutes/header_layout",
+   0,
+   4
+  ],
+  [
+   "newsletter",
+   "place",
+   "program:policy document/layout_positions",
+   0,
+   1
+  ],
+  [
+   "newsletter",
+   "place",
+   "program:press release/layout_positions",
+   0,
+   1
+  ],
+  [
+   "newsletter",
+   "place",
+   "program:promotional flyer/layout_top",
+   1,
+   2
+  ],
+  [
+   "newsletter",
+   "place",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "newsletter",
+   "place",
+   "program:technical manual/layout_top",
+   0,
+   1
+  ],
+  [
+   "newsletter",
+   "place",
+   "tagger",
+   5,
+   17
+  ],
+  [
+   "newsletter",
+   "title",
+   "program:correspondence/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "newsletter",
+   "title",
+   "program:financial report/layout_header",
+   0,
+   1
+  ],
+  [
+   "newsletter",
+   "title",
+   "program:news article/sentence_patterns",
+   8,
+   13
+  ],
+  [
+   "newsletter",
+   "title",
+   "program:news article/structural_markers",
+   8,
+   13
+  ],
+  [
+   "newsletter",
+   "title",
+   "program:product catalog/layout_positions",
+   1,
+   1
+  ],
+  [
+   "newsletter",
+   "title",
+   "program:promotional flyer/layout_top",
+   1,
+   10
+  ],
+  [
+   "newsletter",
+   "title",
+   "program:registration form/label_lines",
+   1,
+   1
+  ],
+  [
+   "newsletter",
+   "title",
+   "program:registration form/layout_top",
+   1,
+   1
+  ],
+  [
+   "newsletter",
+   "title",
+   "program:seo scrape/header_title",
+   0,
+   1
+  ],
+  [
+   "newsletter",
+   "title",
+   "program:seo scrape/layout_footer",
+   0,
+   1
+  ],
+  [
+   "newsletter",
+   "title",
+   "tagger",
+   25,
+   54
+  ],
+  [
+   "other",
+   "authors",
+   "program:correspondence/layout_positions",
+   0,
+   1
+  ],
+  [
+   "other",
+   "authors",
+   "program:correspondence/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "other",
+   "authors",
+   "program:educational worksheet/labelled_lines",
+   0,
+   9
+  ],
+  [
+   "other",
+   "authors",
+   "program:event program/sentence_patterns",
+   0,
+   6
+  ],
+  [
+   "other",
+   "authors",
+   "program:financial report/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "other",
+   "authors",
+   "program:financial report/layout_header",
+   0,
+   1
+  ],
+  [
+   "other",
+   "authors",
+   "program:financial report/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "other",
+   "authors",
+   "program:legal filing/phrase_context",
+   0,
+   1
+  ],
+  [
+   "other",
+   "authors",
+   "program:news article/sentence_patterns",
+   0,
+   3
+  ],
+  [
+   "other",
+   "authors",
+   "program:policy document/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "other",
+   "authors",
+   "program:policy document/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "other",
+   "authors",
+   "program:research article/header_layout",
+   0,
+   11
+  ],
+  [
+   "other",
+   "authors",
+   "program:seo scrape/body_patterns",
+   0,
+   2
+  ],
+  [
+   "other",
+   "authors",
+   "program:seo scrape/header_title",
+   0,
+   2
+  ],
+  [
+   "other",
+   "authors",
+   "program:seo scrape/layout_footer",
+   0,
+   2
+  ],
+  [
+   "other",
+   "authors",
+   "program:technical manual/sentence_patterns",
+   0,
+   8
+  ],
+  [
+   "other",
+   "authors",
+   "tagger",
+   8,
+   28
+  ],
+  [
+   "other",
+   "date",
+   "program:correspondence/layout_positions",
+   2,
+   2
+  ],
+  [
+   "other",
+   "date",
+   "program:financial report/layout_header",
+   1,
+   7
+  ],
+  [
+   "other",
+   "date",
+   "program:financial report/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "other",
+   "date",
+   "program:news article/labelled_lines",
+   0,
+   3
+  ],
+  [
+   "other",
+   "date",
+   "program:news article/structural_markers",
+   0,
+   2
+  ],
+  [
+   "other",
+   "date",
+   "program:press release/layout_positions",
+   0,
+   1
+  ],
+  [
+   "other",
+   "date",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "other",
+   "date",
+   "program:seo scrape/layout_footer",
+   0,
+   1
+  ],
+  [
+   "other",
+   "date",
+   "program:technical manual/layout_top",
+   1,
+   8
+  ],
+  [
+   "other",
+   "date",
+   "tagger",
+   15,
+   26
+  ],
+  [
+   "other",
+   "identifier",
+   "program:correspondence/layout_positions",
+   0,
+   3
+  ],
+  [
+   "other",
+   "identifier",
+   "program:event program/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "other",
+   "identifier",
+   "program:financial report/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "other",
+   "identifier",
+   "program:legal filing/label_lines",
+   0,
+   2
+  ],
+  [
+   "other",
+   "identifier",
+   "program:press release/layout_positions",
+   0,
+   1
+  ],
+  [
+   "other",
+   "identifier",
+   "program:technical manual/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "other",
+   "identifier",
+   "tagger",
+   3,
+   13
+  ],
+  [
+   "other",
+   "issuer",
+   "program:correspondence/layout_positions",
+   0,
+   3
+  ],
+  [
+   "other",
+   "issuer",
+   "program:correspondence/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "other",
+   "issuer",
+   "program:educational worksheet/layout_top",
+   1,
+   8
+  ],
+  [
+   "other",
+   "issuer",
+   "program:event program/sentence_patterns",
+   4,
+   7
+  ],
+  [
+   "other",
+   "issuer",
+   "program:financial report/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "other",
+   "issuer",
+   "program:policy document/layout_positions",
+   0,
+   1
+  ],
+  [
+   "other",
+   "issuer",
+   "program:product catalog/layout_positions",
+   0,
+   3
+  ],
+  [
+   "other",
+   "issuer",
+   "program:product catalog/sentence_phrases",
+   0,
+   2
+  ],
+  [
+   "other",
+   "issuer",
+   "program:promotional flyer/layout_top",
+   0,
+   3
+  ],
+  [
+   "other",
+   "issuer",
+   "program:research article/header_layout",
+   1,
+   2
+  ],
+  [
+   "other",
+   "issuer",
+   "program:research article/sentence_phrases",
+   0,
+   7
+  ],
+  [
+   "other",
+   "issuer",
+   "program:technical manual/layout_top",
+   3,
+   6
+  ],
+  [
+   "other",
+   "issuer",
+   "program:technical manual/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "other",
+   "issuer",
+   "tagger",
+   14,
+   34
+  ],
+  [
+   "other",
+   "place",
+   "program:educational worksheet/layout_top",
+   0,
+   7
+  ],
+  [
+   "other",
+   "place",
+   "program:event program/labelled_lines",
+   0,
+   5
+  ],
+  [
+   "other",
+   "place",
+   "program:financial report/layout_header",
+   1,
+   5
+  ],
+  [
+   "other",
+   "place",
+   "program:financial report/sentence_patterns",
+   1,
+   5
+  ],
+  [
+   "other",
+   "place",
+   "program:policy document/layout_positions",
+   0,
+   5
+  ],
+  [
+   "other",
+   "place",
+   "program:product catalog/layout_positions",
+   1,
+   1
+  ],
+  [
+   "other",
+   "place",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "other",
+   "place",
+   "program:research article/header_layout",
+   1,
+   8
+  ],
+  [
+   "other",
+   "place",
+   "program:research article/sentence_phrases",
+   1,
+   8
+  ],
+  [
+   "other",
+   "place",
+   "program:technical manual/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "other",
+   "place",
+   "program:technical manual/layout_top",
+   0,
+   5
+  ],
+  [
+   "other",
+   "place",
+   "program:technical manual/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "other",
+   "place",
+   "tagger",
+   6,
+   25
+  ],
+  [
+   "other",
+   "title",
+   "program:financial report/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "other",
+   "title",
+   "program:financial report/layout_header",
+   4,
+   8
+  ],
+  [
+   "other",
+   "title",
+   "program:news article/sentence_patterns",
+   0,
+   3
+  ],
+  [
+   "other",
+   "title",
+   "program:news article/structural_markers",
+   0,
+   3
+  ],
+  [
+   "other",
+   "title",
+   "program:policy document/labelled_lines",
+   0,
+   4
+  ],
+  [
+   "other",
+   "title",
+   "program:product catalog/layout_positions",
+   3,
+   8
+  ],
+  [
+   "other",
+   "title",
+   "program:promotional flyer/layout_top",
+   7,
+   11
+  ],
+  [
+   "other",
+   "title",
+   "program:promotional flyer/sentence_patterns",
+   1,
+   1
+  ],
+  [
+   "other",
+   "title",
+   "program:registration form/label_lines",
+   2,
+   2
+  ],
+  [
+   "other",
+   "title",
+   "program:registration form/layout_top",
+   2,
+   2
+  ],
+  [
+   "other",
+   "title",
+   "program:seo scrape/header_title",
+   0,
+   2
+  ],
+  [
+   "other",
+   "title",
+   "program:seo scrape/layout_footer",
+   0,
+   2
+  ],
+  [
+   "other",
+   "title",
+   "tagger",
+   46,
+   76
+  ],
+  [
+   "policy document",
+   "authors",
+   "program:correspondence/sentence_patterns",
+   0,
+   4
+  ],
+  [
+   "policy document",
+   "authors",
+   "program:educational worksheet/labelled_lines",
+   0,
+   2
+  ],
+  [
+   "policy document",
+   "authors",
+   "program:policy document/labelled_lines",
+   0,
+   16
+  ],
+  [
+   "policy document",
+   "authors",
+   "program:policy document/sentence_patterns",
+   1,
+   5
+  ],
+  [
+   "policy document",
+   "authors",
+   "program:research article/header_layout",
+   0,
+   1
+  ],
+  [
+   "policy document",
+   "authors",
+   "program:technical manual/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "policy document",
+   "authors",
+   "tagger",
+   4,
+   7
+  ],
+  [
+   "policy document",
+   "date",
+   "program:correspondence/layout_positions",
+   3,
+   3
+  ],
+  [
+   "policy document",
+   "date",
+   "program:financial report/layout_header",
+   0,
+   1
+  ],
+  [
+   "policy document",
+   "date",
+   "program:meeting agenda/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "policy document",
+   "date",
+   "program:policy document/labelled_lines",
+   1,
+   6
+  ],
+  [
+   "policy document",
+   "date",
+   "program:policy document/layout_positions",
+   1,
+   3
+  ],
+  [
+   "policy document",
+   "date",
+   "program:promotional flyer/sentence_patterns",
+   1,
+   1
+  ],
+  [
+   "policy document",
+   "date",
+   "program:registration form/phrase_scan",
+   1,
+   1
+  ],
+  [
+   "policy document",
+   "date",
+   "program:technical manual/layout_top",
+   0,
+   2
+  ],
+  [
+   "policy document",
+   "date",
+   "tagger",
+   10,
+   14
+  ],
+  [
+   "policy document",
+   "identifier",
+   "program:correspondence/layout_positions",
+   0,
+   7
+  ],
+  [
+   "policy document",
+   "identifier",
+   "program:technical manual/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "policy document",
+   "identifier",
+   "tagger",
+   3,
+   7
+  ],
+  [
+   "policy document",
+   "issuer",
+   "program:correspondence/layout_positions",
+   0,
+   7
+  ],
+  [
+   "policy document",
+   "issuer",
+   "program:educational worksheet/layout_top",
+   2,
+   2
+  ],
+  [
+   "policy document",
+   "issuer",
+   "program:meeting agenda/layout_header",
+   1,
+   2
+  ],
+  [
+   "policy document",
+   "issuer",
+   "program:meeting agenda/sentence_patterns",
+   1,
+   2
+  ],
+  [
+   "policy document",
+   "issuer",
+   "program:policy document/layout_positions",
+   0,
+   3
+  ],
+  [
+   "policy document",
+   "issuer",
+   "program:promotional flyer/layout_top",
+   0,
+   1
+  ],
+  [
+   "policy document",
+   "issuer",
+   "program:registration form/layout_top",
+   0,
+   1
+  ],
+  [
+   "policy document",
+   "issuer",
+   "program:technical manual/layout_top",
+   0,
+   2
+  ],
+  [
+   "policy document",
+   "issuer",
+   "program:technical manual/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "policy document",
+   "issuer",
+   "tagger",
+   13,
+   22
+  ],
+  [
+   "policy document",
+   "place",
+   "program:educational worksheet/layout_top",
+   0,
+   2
+  ],
+  [
+   "policy document",
+   "place",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "policy document",
+   "place",
+   "program:policy document/layout_positions",
+   2,
+   26
+  ],
+  [
+   "policy document",
+   "place",
+   "program:technical manual/layout_top",
+   0,
+   1
+  ],
+  [
+   "policy document",
+   "place",
+   "tagger",
+   2,
+   6
+  ],
+  [
+   "policy document",
+   "title",
+   "program:correspondence/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "policy document",
+   "title",
+   "program:financial report/layout_header",
+   1,
+   1
+  ],
+  [
+   "policy document",
+   "title",
+   "program:meeting agenda/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "policy document",
+   "title",
+   "program:meeting agenda/layout_header",
+   1,
+   1
+  ],
+  [
+   "policy document",
+   "title",
+   "program:meeting agenda/sentence_patterns",
+   1,
+   1
+  ],
+  [
+   "policy document",
+   "title",
+   "program:policy document/labelled_lines",
+   1,
+   15
+  ],
+  [
+   "policy document",
+   "title",
+   "program:promotional flyer/layout_top",
+   1,
+   2
+  ],
+  [
+   "policy document",
+   "title",
+   "program:registration form/label_lines",
+   1,
+   4
+  ],
+  [
+   "policy document",
+   "title",
+   "program:registration form/layout_top",
+   1,
+   4
+  ],
+  [
+   "policy document",
+   "title",
+   "tagger",
+   22,
+   39
+  ],
+  [
+   "press release",
+   "authors",
+   "program:correspondence/layout_positions",
+   0,
+   2
+  ],
+  [
+   "press release",
+   "authors",
+   "program:correspondence/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "press release",
+   "authors",
+   "program:news article/sentence_patterns",
+   0,
+   7
+  ],
+  [
+   "press release",
+   "authors",
+   "program:news article/structural_markers",
+   0,
+   1
+  ],
+  [
+   "press release",
+   "authors",
+   "tagger",
+   1,
+   5
+  ],
+  [
+   "press release",
+   "date",
+   "program:correspondence/layout_positions",
+   3,
+   3
+  ],
+  [
+   "press release",
+   "date",
+   "program:financial report/layout_header",
+   1,
+   2
+  ],
+  [
+   "press release",
+   "date",
+   "program:financial report/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "press release",
+   "date",
+   "program:news article/labelled_lines",
+   4,
+   7
+  ],
+  [
+   "press release",
+   "date",
+   "program:news article/structural_markers",
+   3,
+   3
+  ],
+  [
+   "press release",
+   "date",
+   "program:newsletter/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "press release",
+   "date",
+   "program:press release/body_sentences",
+   2,
+   2
+  ],
+  [
+   "press release",
+   "date",
+   "program:press release/label_lines",
+   2,
+   3
+  ],
+  [
+   "press release",
+   "date",
+   "program:press release/layout_positions",
+   3,
+   4
+  ],
+  [
+   "press release",
+   "date",
+   "program:promotional flyer/sentence_patterns",
+   2,
+   2
+  ],
+  [
+   "press release",
+   "date",
+   "tagger",
+   16,
+   17
+  ],
+  [
+   "press release",
+   "identifier",
+   "program:correspondence/layout_positions",
+   0,
+   5
+  ],
+  [
+   "press release",
+   "identifier",
+   "program:legal filing/label_lines",
+   0,
+   2
+  ],
+  [
+   "press release",
+   "identifier",
+   "program:press release/layout_positions",
+   0,
+   1
+  ],
+  [
+   "press release",
+   "identifier",
+   "tagger",
+   1,
+   3
+  ],
+  [
+   "press release",
+   "issuer",
+   "program:correspondence/layout_positions",
+   0,
+   4
+  ],
+  [
+   "press release",
+   "issuer",
+   "program:meeting agenda/layout_header",
+   0,
+   1
+  ],
+  [
+   "press release",
+   "issuer",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "press release",
+   "issuer",
+   "tagger",
+   10,
+   17
+  ],
+  [
+   "press release",
+   "place",
+   "program:press release/label_lines",
+   2,
+   2
+  ],
+  [
+   "press release",
+   "place",
+   "program:press release/layout_positions",
+   3,
+   4
+  ],
+  [
+   "press release",
+   "place",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "press release",
+   "place",
+   "tagger",
+   9,
+   14
+  ],
+  [
+   "press release",
+   "title",
+   "program:correspondence/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "press release",
+   "title",
+   "program:financial report/layout_header",
+   1,
+   2
+  ],
+  [
+   "press release",
+   "title",
+   "program:news article/sentence_patterns",
+   2,
+   6
+  ],
+  [
+   "press release",
+   "title",
+   "program:news article/structural_markers",
+   2,
+   6
+  ],
+  [
+   "press release",
+   "title",
+   "program:promotional flyer/layout_top",
+   2,
+   3
+  ],
+  [
+   "press release",
+   "title",
+   "tagger",
+   13,
+   19
+  ],
+  [
+   "product catalog",
+   "authors",
+   "program:research article/header_layout",
+   0,
+   1
+  ],
+  [
+   "product catalog",
+   "authors",
+   "program:seo scrape/header_title",
+   0,
+   1
+  ],
+  [
+   "product catalog",
+   "authors",
+   "program:seo scrape/layout_footer",
+   0,
+   1
+  ],
+  [
+   "product catalog",
+   "authors",
+   "program:technical manual/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "product catalog",
+   "authors",
+   "tagger",
+   1,
+   3
+  ],
+  [
+   "product catalog",
+   "date",
+   "program:financial report/layout_header",
+   1,
+   1
+  ],
+  [
+   "product catalog",
+   "date",
+   "program:promotional flyer/sentence_patterns",
+   1,
+   2
+  ],
+  [
+   "product catalog",
+   "date",
+   "program:research article/header_layout",
+   1,
+   1
+  ],
+  [
+   "product catalog",
+   "date",
+   "program:research article/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "product catalog",
+   "date",
+   "program:technical manual/labelled_lines",
+   0,
+   2
+  ],
+  [
+   "product catalog",
+   "date",
+   "program:technical manual/layout_top",
+   0,
+   3
+  ],
+  [
+   "product catalog",
+   "date",
+   "tagger",
+   4,
+   7
+  ],
+  [
+   "product catalog",
+   "identifier",
+   "program:event program/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "product catalog",
+   "identifier",
+   "program:technical manual/layout_top",
+   0,
+   1
+  ],
+  [
+   "product catalog",
+   "identifier",
+   "tagger",
+   2,
+   5
+  ],
+  [
+   "product catalog",
+   "issuer",
+   "program:product catalog/layout_positions",
+   0,
+   10
+  ],
+  [
+   "product catalog",
+   "issuer",
+   "program:technical manual/layout_top",
+   1,
+   1
+  ],
+  [
+   "product catalog",
+   "issuer",
+   "tagger",
+   1,
+   5
+  ],
+  [
+   "product catalog",
+   "place",
+   "program:product catalog/layout_positions",
+   1,
+   1
+  ],
+  [
+   "product catalog",
+   "place",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "product catalog",
+   "place",
+   "program:technical manual/layout_top",
+   0,
+   3
+  ],
+  [
+   "product catalog",
+   "place",
+   "tagger",
+   2,
+   3
+  ],
+  [
+   "product catalog",
+   "title",
+   "program:financial report/layout_header",
+   1,
+   1
+  ],
+  [
+   "product catalog",
+   "title",
+   "program:product catalog/layout_positions",
+   7,
+   20
+  ],
+  [
+   "product catalog",
+   "title",
+   "program:promotional flyer/layout_top",
+   2,
+   7
+  ],
+  [
+   "product catalog",
+   "title",
+   "program:registration form/label_lines",
+   1,
+   1
+  ],
+  [
+   "product catalog",
+   "title",
+   "program:registration form/layout_top",
+   1,
+   1
+  ],
+  [
+   "product catalog",
+   "title",
+   "program:seo scrape/header_title",
+   0,
+   1
+  ],
+  [
+   "product catalog",
+   "title",
+   "program:seo scrape/layout_footer",
+   0,
+   1
+  ],
+  [
+   "product catalog",
+   "title",
+   "tagger",
+   10,
+   21
+  ],
+  [
+   "promotional flyer",
+   "authors",
+   "program:correspondence/layout_positions",
+   0,
+   1
+  ],
+  [
+   "promotional flyer",
+   "authors",
+   "program:educational worksheet/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "promotional flyer",
+   "authors",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "promotional flyer",
+   "authors",
+   "program:research article/header_layout",
+   0,
+   2
+  ],
+  [
+   "promotional flyer",
+   "authors",
+   "program:seo scrape/header_title",
+   0,
+   1
+  ],
+  [
+   "promotional flyer",
+   "authors",
+   "program:seo scrape/layout_footer",
+   0,
+   1
+  ],
+  [
+   "promotional flyer",
+   "authors",
+   "program:technical manual/sentence_patterns",
+   0,
+   4
+  ],
+  [
+   "promotional flyer",
+   "authors",
+   "tagger",
+   0,
+   5
+  ],
+  [
+   "promotional flyer",
+   "date",
+   "program:correspondence/layout_positions",
+   1,
+   1
+  ],
+  [
+   "promotional flyer",
+   "date",
+   "program:newsletter/labelled_lines",
+   1,
+   2
+  ],
+  [
+   "promotional flyer",
+   "date",
+   "program:promotional flyer/sentence_patterns",
+   3,
+   9
+  ],
+  [
+   "promotional flyer",
+   "date",
+   "program:research article/header_layout",
+   1,
+   1
+  ],
+  [
+   "promotional flyer",
+   "date",
+   "program:technical manual/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "promotional flyer",
+   "date",
+   "program:technical manual/layout_top",
+   0,
+   2
+  ],
+  [
+   "promotional flyer",
+   "date",
+   "tagger",
+   8,
+   9
+  ],
+  [
+   "promotional flyer",
+   "identifier",
+   "program:correspondence/layout_positions",
+   0,
+   2
+  ],
+  [
+   "promotional flyer",
+   "identifier",
+   "program:promotional flyer/labelled_lines",
+   2,
+   2
+  ],
+  [
+   "promotional flyer",
+   "identifier",
+   "program:technical manual/layout_top",
+   0,
+   1
+  ],
+  [
+   "promotional flyer",
+   "identifier",
+   "program:technical manual/sentence_patterns",
+   1,
+   1
+  ],
+  [
+   "promotional flyer",
+   "identifier",
+   "tagger",
+   0,
+   1
+  ],
+  [
+   "promotional flyer",
+   "issuer",
+   "program:correspondence/layout_positions",
+   0,
+   2
+  ],
+  [
+   "promotional flyer",
+   "issuer",
+   "program:educational worksheet/layout_top",
+   1,
+   1
+  ],
+  [
+   "promotional flyer",
+   "issuer",
+   "program:product catalog/sentence_phrases",
+   1,
+   2
+  ],
+  [
+   "promotional flyer",
+   "issuer",
+   "program:promotional flyer/layout_top",
+   4,
+   12
+  ],
+  [
+   "promotional flyer",
+   "issuer",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "promotional flyer",
+   "issuer",
+   "program:technical manual/layout_top",
+   1,
+   2
+  ],
+  [
+   "promotional flyer",
+   "issuer",
+   "tagger",
+   10,
+   20
+  ],
+  [
+   "promotional flyer",
+   "place",
+   "program:educational worksheet/layout_top",
+   0,
+   1
+  ],
+  [
+   "promotional flyer",
+   "place",
+   "program:policy document/layout_positions",
+   0,
+   1
+  ],
+  [
+   "promotional flyer",
+   "place",
+   "program:product catalog/layout_positions",
+   1,
+   1
+  ],
+  [
+   "promotional flyer",
+   "place",
+   "program:promotional flyer/layout_top",
+   3,
+   4
+  ],
+  [
+   "promotional flyer",
+   "place",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   11
+  ],
+  [
+   "promotional flyer",
+   "place",
+   "program:research article/header_layout",
+   0,
+   2
+  ],
+  [
+   "promotional flyer",
+   "place",
+   "program:research article/sentence_phrases",
+   0,
+   2
+  ],
+  [
+   "promotional flyer",
+   "place",
+   "program:technical manual/layout_top",
+   0,
+   2
+  ],
+  [
+   "promotional flyer",
+   "place",
+   "tagger",
+   5,
+   12
+  ],
+  [
+   "promotional flyer",
+   "title",
+   "program:policy document/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "promotional flyer",
+   "title",
+   "program:product catalog/layout_positions",
+   2,
+   6
+  ],
+  [
+   "promotional flyer",
+   "title",
+   "program:promotional flyer/layout_top",
+   10,
+   37
+  ],
+  [
+   "promotional flyer",
+   "title",
+   "program:promotional flyer/sentence_patterns",
+   1,
+   1
+  ],
+  [
+   "promotional flyer",
+   "title",
+   "program:registration form/label_lines",
+   1,
+   1
+  ],
+  [
+   "promotional flyer",
+   "title",
+   "program:registration form/layout_top",
+   1,
+   2
+  ],
+  [
+   "promotional flyer",
+   "title",
+   "program:seo scrape/layout_footer",
+   0,
+   1
+  ],
+  [
+   "promotional flyer",
+   "title",
+   "tagger",
+   8,
+   27
+  ],
+  [
+   "registration form",
+   "authors",
+   "program:correspondence/layout_positions",
+   0,
+   1
+  ],
+  [
+   "registration form",
+   "authors",
+   "program:correspondence/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "registration form",
+   "authors",
+   "program:event program/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "registration form",
+   "authors",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "registration form",
+   "authors",
+   "program:policy document/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "registration form",
+   "authors",
+   "tagger",
+   0,
+   2
+  ],
+  [
+   "registration form",
+   "date",
+   "program:policy document/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "registration form",
+   "date",
+   "program:policy document/layout_positions",
+   1,
+   1
+  ],
+  [
+   "registration form",
+   "date",
+   "program:registration form/label_lines",
+   2,
+   3
+  ],
+  [
+   "registration form",
+   "date",
+   "program:registration form/phrase_scan",
+   5,
+   6
+  ],
+  [
+   "registration form",
+   "date",
+   "tagger",
+   6,
+   9
+  ],
+  [
+   "registration form",
+   "identifier",
+   "program:correspondence/layout_positions",
+   0,
+   3
+  ],
+  [
+   "registration form",
+   "identifier",
+   "program:registration form/label_lines",
+   0,
+   1
+  ],
+  [
+   "registration form",
+   "identifier",
+   "tagger",
+   0,
+   3
+  ],
+  [
+   "registration form",
+   "issuer",
+   "program:correspondence/layout_positions",
+   0,
+   3
+  ],
+  [
+   "registration form",
+   "issuer",
+   "program:event program/sentence_patterns",
+   1,
+   2
+  ],
+  [
+   "registration form",
+   "issuer",
+   "program:meeting agenda/layout_header",
+   0,
+   2
+  ],
+  [
+   "registration form",
+   "issuer",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "registration form",
+   "issuer",
+   "program:promotional flyer/layout_top",
+   0,
+   1
+  ],
+  [
+   "registration form",
+   "issuer",
+   "program:registration form/layout_top",
+   1,
+   10
+  ],
+  [
+   "registration form",
+   "issuer",
+   "tagger",
+   17,
+   18
+  ],
+  [
+   "registration form",
+   "place",
+   "program:event program/labelled_lines",
+   0,
+   2
+  ],
+  [
+   "registration form",
+   "place",
+   "program:legislation/layout_positions",
+   0,
+   1
+  ],
+  [
+   "registration form",
+   "place",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "registration form",
+   "place",
+   "program:policy document/layout_positions",
+   0,
+   3
+  ],
+  [
+   "registration form",
+   "place",
+   "program:promotional flyer/layout_top",
+   0,
+   1
+  ],
+  [
+   "registration form",
+   "place",
+   "program:registration form/layout_top",
+   4,
+   10
+  ],
+  [
+   "registration form",
+   "place",
+   "tagger",
+   9,
+   12
+  ],
+  [
+   "registration form",
+   "title",
+   "program:correspondence/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "registration form",
+   "title",
+   "program:meeting agenda/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "registration form",
+   "title",
+   "program:meeting agenda/layout_header",
+   0,
+   1
+  ],
+  [
+   "registration form",
+   "title",
+   "program:meeting agenda/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "registration form",
+   "title",
+   "program:policy document/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "registration form",
+   "title",
+   "program:product catalog/layout_positions",
+   1,
+   3
+  ],
+  [
+   "registration form",
+   "title",
+   "program:promotional flyer/layout_top",
+   1,
+   3
+  ],
+  [
+   "registration form",
+   "title",
+   "program:registration form/label_lines",
+   10,
+   26
+  ],
+  [
+   "registration form",
+   "title",
+   "program:registration form/layout_top",
+   12,
+   29
+  ],
+  [
+   "registration form",
+   "title",
+   "tagger",
+   18,
+   23
+  ],
+  [
+   "research article",
+   "authors",
+   "program:educational worksheet/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "authors",
+   "program:news article/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "authors",
+   "program:news article/sentence_patterns",
+   0,
+   11
+  ],
+  [
+   "research article",
+   "authors",
+   "program:news article/structural_markers",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "authors",
+   "program:newsletter/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "authors",
+   "program:policy document/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "authors",
+   "program:research article/header_layout",
+   2,
+   88
+  ],
+  [
+   "research article",
+   "authors",
+   "program:technical manual/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "authors",
+   "tagger",
+   44,
+   85
+  ],
+  [
+   "research article",
+   "date",
+   "program:news article/labelled_lines",
+   2,
+   12
+  ],
+  [
+   "research article",
+   "date",
+   "program:news article/structural_markers",
+   0,
+   6
+  ],
+  [
+   "research article",
+   "date",
+   "program:newsletter/labelled_lines",
+   2,
+   5
+  ],
+  [
+   "research article",
+   "date",
+   "program:promotional flyer/sentence_patterns",
+   2,
+   2
+  ],
+  [
+   "research article",
+   "date",
+   "program:research article/header_layout",
+   6,
+   11
+  ],
+  [
+   "research article",
+   "date",
+   "program:research article/labelled_lines",
+   3,
+   8
+  ],
+  [
+   "research article",
+   "date",
+   "program:seo scrape/layout_footer",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "date",
+   "program:technical manual/layout_top",
+   0,
+   2
+  ],
+  [
+   "research article",
+   "date",
+   "tagger",
+   29,
+   36
+  ],
+  [
+   "research article",
+   "identifier",
+   "program:news article/structural_markers",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "identifier",
+   "program:newsletter/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "identifier",
+   "program:research article/header_layout",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "identifier",
+   "program:research article/labelled_lines",
+   4,
+   14
+  ],
+  [
+   "research article",
+   "identifier",
+   "program:seo scrape/header_title",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "identifier",
+   "program:seo scrape/layout_footer",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "identifier",
+   "tagger",
+   14,
+   31
+  ],
+  [
+   "research article",
+   "issuer",
+   "program:correspondence/layout_positions",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "issuer",
+   "program:educational worksheet/layout_top",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "issuer",
+   "program:promotional flyer/layout_top",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "issuer",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "issuer",
+   "program:research article/header_layout",
+   7,
+   31
+  ],
+  [
+   "research article",
+   "issuer",
+   "program:research article/labelled_lines",
+   1,
+   4
+  ],
+  [
+   "research article",
+   "issuer",
+   "program:research article/sentence_phrases",
+   8,
+   83
+  ],
+  [
+   "research article",
+   "issuer",
+   "program:technical manual/layout_top",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "issuer",
+   "tagger",
+   25,
+   49
+  ],
+  [
+   "research article",
+   "place",
+   "program:educational worksheet/layout_top",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "place",
+   "program:policy document/layout_positions",
+   0,
+   3
+  ],
+  [
+   "research article",
+   "place",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "place",
+   "program:research article/header_layout",
+   6,
+   101
+  ],
+  [
+   "research article",
+   "place",
+   "program:research article/sentence_phrases",
+   6,
+   101
+  ],
+  [
+   "research article",
+   "place",
+   "tagger",
+   5,
+   25
+  ],
+  [
+   "research article",
+   "title",
+   "program:news article/sentence_patterns",
+   3,
+   11
+  ],
+  [
+   "research article",
+   "title",
+   "program:news article/structural_markers",
+   3,
+   11
+  ],
+  [
+   "research article",
+   "title",
+   "program:policy document/labelled_lines",
+   0,
+   2
+  ],
+  [
+   "research article",
+   "title",
+   "program:promotional flyer/layout_top",
+   1,
+   3
+  ],
+  [
+   "research article",
+   "title",
+   "program:seo scrape/header_title",
+   1,
+   1
+  ],
+  [
+   "research article",
+   "title",
+   "program:seo scrape/layout_footer",
+   0,
+   1
+  ],
+  [
+   "research article",
+   "title",
+   "tagger",
+   88,
+   109
+  ],
+  [
+   "seo scrape",
+   "authors",
+   "program:educational worksheet/labelled_lines",
+   0,
+   3
+  ],
+  [
+   "seo scrape",
+   "authors",
+   "program:news article/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "seo scrape",
+   "authors",
+   "program:news article/sentence_patterns",
+   0,
+   3
+  ],
+  [
+   "seo scrape",
+   "authors",
+   "program:seo scrape/body_patterns",
+   1,
+   9
+  ],
+  [
+   "seo scrape",
+   "authors",
+   "program:seo scrape/header_title",
+   0,
+   6
+  ],
+  [
+   "seo scrape",
+   "authors",
+   "program:seo scrape/layout_footer",
+   0,
+   5
+  ],
+  [
+   "seo scrape",
+   "authors",
+   "tagger",
+   0,
+   2
+  ],
+  [
+   "seo scrape",
+   "date",
+   "program:news article/labelled_lines",
+   0,
+   4
+  ],
+  [
+   "seo scrape",
+   "date",
+   "program:news article/structural_markers",
+   0,
+   1
+  ],
+  [
+   "seo scrape",
+   "date",
+   "program:seo scrape/header_title",
+   1,
+   6
+  ],
+  [
+   "seo scrape",
+   "date",
+   "program:seo scrape/layout_footer",
+   0,
+   6
+  ],
+  [
+   "seo scrape",
+   "date",
+   "program:technical manual/layout_top",
+   0,
+   1
+  ],
+  [
+   "seo scrape",
+   "date",
+   "tagger",
+   0,
+   2
+  ],
+  [
+   "seo scrape",
+   "identifier",
+   "program:seo scrape/body_patterns",
+   0,
+   4
+  ],
+  [
+   "seo scrape",
+   "identifier",
+   "program:seo scrape/header_title",
+   1,
+   6
+  ],
+  [
+   "seo scrape",
+   "identifier",
+   "program:seo scrape/layout_footer",
+   1,
+   6
+  ],
+  [
+   "seo scrape",
+   "issuer",
+   "program:educational worksheet/layout_top",
+   0,
+   2
+  ],
+  [
+   "seo scrape",
+   "issuer",
+   "program:seo scrape/header_title",
+   1,
+   7
+  ],
+  [
+   "seo scrape",
+   "issuer",
+   "program:seo scrape/layout_footer",
+   1,
+   8
+  ],
+  [
+   "seo scrape",
+   "issuer",
+   "program:technical manual/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "seo scrape",
+   "issuer",
+   "tagger",
+   1,
+   1
+  ],
+  [
+   "seo scrape",
+   "place",
+   "program:educational worksheet/layout_top",
+   0,
+   2
+  ],
+  [
+   "seo scrape",
+   "place",
+   "tagger",
+   0,
+   1
+  ],
+  [
+   "seo scrape",
+   "title",
+   "program:news article/sentence_patterns",
+   2,
+   3
+  ],
+  [
+   "seo scrape",
+   "title",
+   "program:news article/structural_markers",
+   2,
+   3
+  ],
+  [
+   "seo scrape",
+   "title",
+   "program:product catalog/layout_positions",
+   1,
+   1
+  ],
+  [
+   "seo scrape",
+   "title",
+   "program:promotional flyer/layout_top",
+   1,
+   1
+  ],
+  [
+   "seo scrape",
+   "title",
+   "program:seo scrape/header_title",
+   13,
+   17
+  ],
+  [
+   "seo scrape",
+   "title",
+   "program:seo scrape/layout_footer",
+   12,
+   16
+  ],
+  [
+   "seo scrape",
+   "title",
+   "tagger",
+   13,
+   15
+  ],
+  [
+   "technical manual",
+   "authors",
+   "program:correspondence/layout_positions",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "authors",
+   "program:correspondence/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "authors",
+   "program:educational worksheet/labelled_lines",
+   0,
+   3
+  ],
+  [
+   "technical manual",
+   "authors",
+   "program:financial report/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "authors",
+   "program:policy document/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "authors",
+   "program:research article/header_layout",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "authors",
+   "program:seo scrape/body_patterns",
+   1,
+   1
+  ],
+  [
+   "technical manual",
+   "authors",
+   "program:technical manual/layout_top",
+   0,
+   2
+  ],
+  [
+   "technical manual",
+   "authors",
+   "program:technical manual/sentence_patterns",
+   0,
+   38
+  ],
+  [
+   "technical manual",
+   "authors",
+   "tagger",
+   3,
+   6
+  ],
+  [
+   "technical manual",
+   "date",
+   "program:correspondence/layout_positions",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "date",
+   "program:financial report/layout_header",
+   2,
+   2
+  ],
+  [
+   "technical manual",
+   "date",
+   "program:financial report/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "date",
+   "program:newsletter/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "technical manual",
+   "date",
+   "program:seo scrape/header_title",
+   1,
+   1
+  ],
+  [
+   "technical manual",
+   "date",
+   "program:technical manual/labelled_lines",
+   3,
+   6
+  ],
+  [
+   "technical manual",
+   "date",
+   "program:technical manual/layout_top",
+   9,
+   26
+  ],
+  [
+   "technical manual",
+   "date",
+   "tagger",
+   10,
+   11
+  ],
+  [
+   "technical manual",
+   "identifier",
+   "program:correspondence/labelled_lines",
+   1,
+   1
+  ],
+  [
+   "technical manual",
+   "identifier",
+   "program:correspondence/layout_positions",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "identifier",
+   "program:educational worksheet/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "identifier",
+   "program:legal filing/label_lines",
+   1,
+   1
+  ],
+  [
+   "technical manual",
+   "identifier",
+   "program:registration form/label_lines",
+   1,
+   1
+  ],
+  [
+   "technical manual",
+   "identifier",
+   "program:seo scrape/header_title",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "identifier",
+   "program:seo scrape/layout_footer",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "identifier",
+   "program:technical manual/layout_top",
+   0,
+   5
+  ],
+  [
+   "technical manual",
+   "identifier",
+   "program:technical manual/sentence_patterns",
+   0,
+   5
+  ],
+  [
+   "technical manual",
+   "identifier",
+   "tagger",
+   6,
+   15
+  ],
+  [
+   "technical manual",
+   "issuer",
+   "program:correspondence/layout_positions",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "issuer",
+   "program:educational worksheet/layout_top",
+   0,
+   3
+  ],
+  [
+   "technical manual",
+   "issuer",
+   "program:financial report/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "issuer",
+   "program:product catalog/layout_positions",
+   0,
+   5
+  ],
+  [
+   "technical manual",
+   "issuer",
+   "program:promotional flyer/layout_top",
+   1,
+   2
+  ],
+  [
+   "technical manual",
+   "issuer",
+   "program:registration form/layout_top",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "issuer",
+   "program:research article/header_layout",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "issuer",
+   "program:research article/sentence_phrases",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "issuer",
+   "program:technical manual/labelled_lines",
+   0,
+   2
+  ],
+  [
+   "technical manual",
+   "issuer",
+   "program:technical manual/layout_top",
+   4,
+   14
+  ],
+  [
+   "technical manual",
+   "issuer",
+   "program:technical manual/sentence_patterns",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "issuer",
+   "tagger",
+   9,
+   22
+  ],
+  [
+   "technical manual",
+   "place",
+   "program:educational worksheet/layout_top",
+   0,
+   3
+  ],
+  [
+   "technical manual",
+   "place",
+   "program:financial report/layout_header",
+   1,
+   1
+  ],
+  [
+   "technical manual",
+   "place",
+   "program:financial report/sentence_patterns",
+   1,
+   1
+  ],
+  [
+   "technical manual",
+   "place",
+   "program:policy document/layout_positions",
+   0,
+   6
+  ],
+  [
+   "technical manual",
+   "place",
+   "program:promotional flyer/sentence_patterns",
+   0,
+   2
+  ],
+  [
+   "technical manual",
+   "place",
+   "program:research article/header_layout",
+   0,
+   2
+  ],
+  [
+   "technical manual",
+   "place",
+   "program:research article/sentence_phrases",
+   0,
+   2
+  ],
+  [
+   "technical manual",
+   "place",
+   "program:technical manual/labelled_lines",
+   2,
+   4
+  ],
+  [
+   "technical manual",
+   "place",
+   "program:technical manual/layout_top",
+   3,
+   19
+  ],
+  [
+   "technical manual",
+   "place",
+   "program:technical manual/sentence_patterns",
+   2,
+   3
+  ],
+  [
+   "technical manual",
+   "place",
+   "tagger",
+   3,
+   9
+  ],
+  [
+   "technical manual",
+   "title",
+   "program:correspondence/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "title",
+   "program:financial report/labelled_lines",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "title",
+   "program:financial report/layout_header",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "title",
+   "program:legal filing/label_lines",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "title",
+   "program:policy document/labelled_lines",
+   0,
+   3
+  ],
+  [
+   "technical manual",
+   "title",
+   "program:product catalog/layout_positions",
+   3,
+   5
+  ],
+  [
+   "technical manual",
+   "title",
+   "program:promotional flyer/layout_top",
+   3,
+   4
+  ],
+  [
+   "technical manual",
+   "title",
+   "program:registration form/label_lines",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "title",
+   "program:registration form/layout_top",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "title",
+   "program:seo scrape/header_title",
+   1,
+   1
+  ],
+  [
+   "technical manual",
+   "title",
+   "program:seo scrape/layout_footer",
+   0,
+   1
+  ],
+  [
+   "technical manual",
+   "title",
+   "tagger",
+   23,
+   41
+  ]
+ ],
+ "calib": {
+  "title": {
+   "mean": [
+    0.5212314024390243,
+    0.02112515243902439,
+    1.3628048780487805,
+    1.3170731707317074,
+    0.6939123022574477
+   ],
+   "scale": [
+    0.661010011493302,
+    0.15635169809903696,
+    0.7024048835707265,
+    0.535406132158908,
+    0.24006589100737688
+   ],
+   "w": [
+    1.228464734399558,
+    0.021024189849927044,
+    0.34261476710996047,
+    -0.34687531643373776,
+    0.12540334462051583
+   ],
+   "b": 0.3436380013458896
+  },
+  "authors": {
+   "mean": [
+    0.019843680709534378,
+    0.0,
+    1.06430155210643,
+    1.558758314855876,
+    0.6866215308198907
+   ],
+   "scale": [
+    0.07079476300501138,
+    1.0,
+    0.2710546658968726,
+    0.74332641327071,
+    0.23974838500836712
+   ],
+   "w": [
+    1.8054600739313993,
+    0.0,
+    0.29905498889620075,
+    -0.17803899744510007,
+    0.38876742469314257
+   ],
+   "b": -1.6581549708042629
+  },
+  "date": {
+   "mean": [
+    1.0118176470588234,
+    0.02886446078431373,
+    1.463235294117647,
+    1.2254901960784315,
+    0.6704812548762443
+   ],
+   "scale": [
+    1.2164978673862323,
+    0.1706665334042357,
+    0.7850448491805498,
+    0.4729312586349938,
+    0.24334268458335995
+   ],
+   "w": [
+    2.455248374372521,
+    -0.18348497164908173,
+    -0.02629906369983183,
+    -0.04668088981917182,
+    0.07438713978298453
+   ],
+   "b": 1.1564985339983653
+  },
+  "issuer": {
+   "mean": [
+    0.18789022869022867,
+    0.004764656964656965,
+    1.1642411642411643,
+    1.4012474012474012,
+    0.7003827201911169
+   ],
+   "scale": [
+    0.427708019064268,
+    0.046817259623849215,
+    0.44680652029702345,
+    0.6817478630489688,
+    0.24468296874071055
+   ],
+   "w": [
+    1.2940660454773605,
+    -0.34002177927851074,
+    0.4491484775071874,
+    0.07024715580056048,
+    0.013243409288225531
+   ],
+   "b": -0.39463164673636547
+  },
+  "identifier": {
+   "mean": [
+    0.07490088105726873,
+    0.0,
+    1.158590308370044,
+    1.1894273127753303,
+    0.6740074695994676
+   ],
+   "scale": [
+    0.38437585050125456,
+    1.0,
+    0.5067419857109579,
+    0.4029332185825249,
+    0.24115057607567839
+   ],
+   "w": [
+    1.1278913187236956,
+    0.0,
+    0.2896548360491932,
+    0.13142945062711045,
+    0.259374822567217
+   ],
+   "b": -1.288641259410231
+  },
+  "place": {
+   "mean": [
+    0.10090270935960591,
+    0.0020214285714285716,
+    1.3817733990147782,
+    1.3349753694581281,
+    0.7056631251362157
+   ],
+   "scale": [
+    0.27824979734354416,
+    0.028795840882779894,
+    0.5826411817590235,
+    0.6207482965495769,
+    0.24254545583578221
+   ],
+   "w": [
+    1.3151463098258667,
+    0.1335599169417868,
+    -0.17309579159851515,
+    0.023216709597585622,
+    0.10871971771503812
+   ],
+   "b": -1.6002212783489942
+  }
+ },
+ "label_precision": {
+  "right": 255,
+  "agreeing": 265,
+  "rate": 0.9623,
+  "lower": 0.9368,
+  "by_field": {
+   "title": {
+    "right": 92,
+    "agreeing": 96
+   },
+   "authors": {
+    "right": 25,
+    "agreeing": 26
+   },
+   "date": {
+    "right": 62,
+    "agreeing": 63
+   },
+   "issuer": {
+    "right": 47,
+    "agreeing": 48
+   },
+   "identifier": {
+    "right": 15,
+    "agreeing": 15
+   },
+   "place": {
+    "right": 14,
+    "agreeing": 17
+   }
+  }
+ },
+ "thresholds": {
+  "title": {
+   "threshold": null,
+   "accepted": 0,
+   "agreement": null,
+   "lower": null,
+   "need": 0.9607,
+   "start": 121,
+   "tested": 1
+  },
+  "authors": {
+   "threshold": null,
+   "accepted": 0,
+   "agreement": null,
+   "lower": null,
+   "need": 0.9607,
+   "start": 121,
+   "tested": 1
+  },
+  "date": {
+   "threshold": null,
+   "accepted": 0,
+   "agreement": null,
+   "lower": null,
+   "need": 0.9607,
+   "start": 121,
+   "tested": 1
+  },
+  "issuer": {
+   "threshold": null,
+   "accepted": 0,
+   "agreement": null,
+   "lower": null,
+   "need": 0.9607,
+   "start": 121,
+   "tested": 1
+  },
+  "identifier": {
+   "threshold": null,
+   "accepted": 0,
+   "agreement": null,
+   "lower": null,
+   "need": 0.9607,
+   "start": 121,
+   "tested": 1
+  },
+  "place": {
+   "threshold": null,
+   "accepted": 0,
+   "agreement": null,
+   "lower": null,
+   "need": 0.9607,
+   "start": 121,
+   "tested": 1
+  }
+ },
+ "threshold_values": {
+  "title": null,
+  "authors": null,
+  "date": null,
+  "issuer": null,
+  "identifier": null,
+  "place": null
+ },
+ "absence_label_precision": {
+  "right": 476,
+  "labelled_absent": 492,
+  "rate": 0.9675,
+  "lower": 0.951
+ },
+ "absences": {
+  "title": {
+   "absent": 37,
+   "empty": 79,
+   "lower": 0.3317,
+   "need": 0.9464,
+   "trusted": false
+  },
+  "authors": {
+   "absent": 261,
+   "empty": 304,
+   "lower": 0.8038,
+   "need": 0.9464,
+   "trusted": false
+  },
+  "date": {
+   "absent": 247,
+   "empty": 341,
+   "lower": 0.662,
+   "need": 0.9464,
+   "trusted": false
+  },
+  "issuer": {
+   "absent": 115,
+   "empty": 228,
+   "lower": 0.423,
+   "need": 0.9464,
+   "trusted": false
+  },
+  "identifier": {
+   "absent": 489,
+   "empty": 542,
+   "lower": 0.8673,
+   "need": 0.9464,
+   "trusted": false
+  },
+  "place": {
+   "absent": 248,
+   "empty": 345,
+   "lower": 0.6566,
+   "need": 0.9464,
+   "trusted": false
+  }
+ },
+ "absent_ok": {
+  "title": false,
+  "authors": false,
+  "date": false,
+  "issuer": false,
+  "identifier": false,
+  "place": false
+ }
+}

@@ -1,0 +1,61 @@
+[
+ {
+  "authors": {
+   "end": 224,
+   "quote": "Ms. OCASIO-CORTEZ introduced the following bill",
+   "reason": "",
+   "start": 177,
+   "status": "found",
+   "value": [
+    "Ms. Ocasio-Cortez"
+   ]
+  },
+  "date": {
+   "end": 175,
+   "quote": "A\nUGUST\n11, 2020",
+   "reason": "quote does not state the value",
+   "start": 157,
+   "status": "unresolved",
+   "value": "2020-08-11"
+  },
+  "identifier": {
+   "end": 37,
+   "quote": "H. R. 8019",
+   "reason": "",
+   "start": 27,
+   "status": "found",
+   "value": "H. R. 8019"
+  },
+  "issuer": {
+   "end": 155,
+   "quote": "IN THE HOUSE OF REPRESENTATIVES",
+   "reason": "",
+   "start": 124,
+   "status": "found",
+   "value": "House of Representatives"
+  },
+  "key": "004_00044/0107:813",
+  "kind": "legislation",
+  "place": {
+   "end": null,
+   "quote": null,
+   "reason": "",
+   "start": null,
+   "status": "not_stated",
+   "value": null
+  },
+  "settled": [
+   "title",
+   "date",
+   "issuer"
+  ],
+  "title": {
+   "end": 938,
+   "quote": "''Climate Equity Act of 2020''.",
+   "reason": "",
+   "start": 907,
+   "status": "found",
+   "value": "Climate Equity Act of 2020"
+  }
+ }
+]

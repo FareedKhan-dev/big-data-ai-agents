@@ -1,0 +1,210 @@
+{
+ "source": {
+  "dataset": "HuggingFaceFW/finepdfs",
+  "revision": "220bac3acbf07789502c621d2d33952f51ac7f86",
+  "commit_served": "220bac3acbf07789502c621d2d33952f51ac7f86",
+  "path": "data/eng_Latn/train/000_00000.parquet",
+  "file_sha256": "b7f3efcfe8f2a336e476e4ddeb3d930f0b21daceb13194f0e028214a9ae0f719",
+  "row_groups": [
+   194,
+   221
+  ],
+  "shards": [
+   "000_00000/0194",
+   "000_00000/0221"
+  ],
+  "license": "ODC-BY 1.0"
+ },
+ "excluded_from_pools": [
+  "000_00000/0194",
+  "000_00000/0221"
+ ],
+ "fetched_utc": "2026-12-16T17:37:07+00:00",
+ "requests": {
+  "counted": 1,
+  "ranged": 3,
+  "bytes": 35676661
+ },
+ "rows": [
+  {
+   "shard": "000_00000/0194",
+   "row_in_group": 0,
+   "rule": "table",
+   "id": "<urn:uuid:56d09d71-05ad-4eaa-b43f-a085477a13b6>",
+   "extractor": "rolmOCR",
+   "chars": 16580,
+   "text_sha256": "e283d259fd47cbf1f33c14182d166c54ebb17095fb52b104c920b674b8a8ca55"
+  },
+  {
+   "shard": "000_00000/0194",
+   "row_in_group": 1,
+   "rule": "table",
+   "id": "047e7a60-5b24-4689-add4-7c72ac632269",
+   "extractor": "rolmOCR",
+   "chars": 79011,
+   "text_sha256": "070ebee1b01225721351f07db50150ac6095c1e5eb2c924715fb25a928bc7206"
+  },
+  {
+   "shard": "000_00000/0194",
+   "row_in_group": 2,
+   "rule": "ocr",
+   "id": "<urn:uuid:94e71af4-eb9d-468f-b226-8bbe3d1604e0>",
+   "extractor": "rolmOCR",
+   "chars": 10478,
+   "text_sha256": "8bbcdcd279b0d5de601a883d987d0a90bc257b0f19f937f977d78b0820ee0b3b"
+  },
+  {
+   "shard": "000_00000/0194",
+   "row_in_group": 3,
+   "rule": "table",
+   "id": "978992f1-c3e2-4e42-9f4d-f2d0b5078358",
+   "extractor": "rolmOCR",
+   "chars": 100703,
+   "text_sha256": "6de694873abf93a962c67a3fde4b58140852c3625ba890872d77c8a610e4cc50"
+  },
+  {
+   "shard": "000_00000/0194",
+   "row_in_group": 4,
+   "rule": "ocr",
+   "id": "<urn:uuid:3f6be36a-5d00-45fe-a36a-0b8c60bf4a0b>",
+   "extractor": "rolmOCR",
+   "chars": 58693,
+   "text_sha256": "8a4abb015dc527885e9bd0439de8635c18b1ecd099bd489c0d0ce1e37d11e93f"
+  },
+  {
+   "shard": "000_00000/0194",
+   "row_in_group": 5,
+   "rule": "ocr",
+   "id": "34aefdb4-9a6f-4eb9-8079-ea5219fecda2",
+   "extractor": "rolmOCR",
+   "chars": 14071,
+   "text_sha256": "99f649f250a4ebb3458f7676beddc7ecbd4ba59598d8fcf4b0bcfc76e9b0376b"
+  },
+  {
+   "shard": "000_00000/0194",
+   "row_in_group": 6,
+   "rule": "truncated",
+   "id": "94bf2eec-aab3-4405-94e4-6c3ee2f3aab2",
+   "extractor": "rolmOCR",
+   "chars": 4986,
+   "text_sha256": "cefcbfa7a06a7346a06ece7130ae0326366bb66dc74d52ae581457a66bf26918"
+  },
+  {
+   "shard": "000_00000/0194",
+   "row_in_group": 7,
+   "rule": "truncated",
+   "id": "27b13ea3-3350-4f0c-b548-143769405b34",
+   "extractor": "rolmOCR",
+   "chars": 72998,
+   "text_sha256": "b1e0b9ecbf67c799004b200401f2535e9ae09bf83f599ea9a81136f559b17054"
+  },
+  {
+   "shard": "000_00000/0194",
+   "row_in_group": 9,
+   "rule": "us_gov",
+   "id": "b4dfe587-8ab0-423e-9b19-1eb8076f9ff6",
+   "extractor": "rolmOCR",
+   "chars": 81301,
+   "text_sha256": "998565b0a0fcf7f4f0a8dc7b7e71c0123be3bf0db67fa4d0573561ea4a9eddc2"
+  },
+  {
+   "shard": "000_00000/0194",
+   "row_in_group": 10,
+   "rule": "long",
+   "id": "81af5404-c4ef-4512-84d4-f06b569528eb",
+   "extractor": "rolmOCR",
+   "chars": 1369742,
+   "text_sha256": "d1ecd6a83b3e93ee982ae4043d98a66d82ce6ade2e39f78aab6bdb5e0e8086ff"
+  },
+  {
+   "shard": "000_00000/0194",
+   "row_in_group": 11,
+   "rule": "long",
+   "id": "7cbda173-247f-4bd4-b8f0-da0d9cbc1dee",
+   "extractor": "rolmOCR",
+   "chars": 475224,
+   "text_sha256": "9e7e9ed3fcad48b90f6020470d12f26e6f2254a76a9d0bbf52378993c34677a6"
+  },
+  {
+   "shard": "000_00000/0194",
+   "row_in_group": 14,
+   "rule": "us_gov",
+   "id": "d62a718e-43f9-4ba2-9796-53f6b7a2c1a2",
+   "extractor": "rolmOCR",
+   "chars": 76277,
+   "text_sha256": "a167d03531b0e27204f9de052b21be4707f699101b3208b1e0622e6eaa7c4f92"
+  },
+  {
+   "shard": "000_00000/0194",
+   "row_in_group": 18,
+   "rule": "short",
+   "id": "92af91a0-4982-424f-bb4f-0ab8d0398bf3",
+   "extractor": "rolmOCR",
+   "chars": 859,
+   "text_sha256": "82ae9f1403ec18a40c587289e1be59b1e8d25a62af4ba72ec0036080950d0ba2"
+  },
+  {
+   "shard": "000_00000/0194",
+   "row_in_group": 30,
+   "rule": "short",
+   "id": "1b08e073-289e-45ae-85bc-4a469faa2453",
+   "extractor": "rolmOCR",
+   "chars": 1058,
+   "text_sha256": "718a276373e9116856b61cad073bc33b3d43a188ee4f0679e5933737077c8573"
+  },
+  {
+   "shard": "000_00000/0194",
+   "row_in_group": 802,
+   "rule": "random",
+   "id": "<urn:uuid:7681e362-ff1a-4b6f-9edd-1429469ff8b6>",
+   "extractor": "rolmOCR",
+   "chars": 4619,
+   "text_sha256": "fb4a0f70fe62c9c163d98d569a31aaa303eef9c9637cd4d8c885f77281d6259d"
+  },
+  {
+   "shard": "000_00000/0221",
+   "row_in_group": 0,
+   "rule": "digital",
+   "id": "<urn:uuid:66e02c35-ef18-496a-a79e-a5d03dee4aa0>",
+   "extractor": "docling",
+   "chars": 78631,
+   "text_sha256": "235e9abe373f2e8eed7042da7727bc26ff9fd4e876f4d797a743736330db2692"
+  },
+  {
+   "shard": "000_00000/0221",
+   "row_in_group": 1,
+   "rule": "digital",
+   "id": "<urn:uuid:6d975964-f7e0-4b33-ab06-55457f24f76e>",
+   "extractor": "docling",
+   "chars": 1810,
+   "text_sha256": "05a19c2cc1211e06bdcc96b2f6d61332487f1d5ba0c0e59b8da959e53ade8e99"
+  },
+  {
+   "shard": "000_00000/0221",
+   "row_in_group": 2,
+   "rule": "digital",
+   "id": "<urn:uuid:ad88cfc3-336e-4744-a14d-22e990bf0372>",
+   "extractor": "docling",
+   "chars": 2756,
+   "text_sha256": "32093d58edf2e8d2117191911fbe5b15e365cfcd5341827d48ab0f29f25e0e96"
+  },
+  {
+   "shard": "000_00000/0221",
+   "row_in_group": 3,
+   "rule": "digital",
+   "id": "<urn:uuid:1eb44efc-29f8-4c5f-80ea-fa1fdc7676b1>",
+   "extractor": "docling",
+   "chars": 32840,
+   "text_sha256": "d73a6b590ffd5191fdf0e63f1e9b65752d507b35f100978f71c7557ed9c6b0d5"
+  },
+  {
+   "shard": "000_00000/0221",
+   "row_in_group": 747,
+   "rule": "random",
+   "id": "<urn:uuid:fe6c0584-2921-465a-b2bb-4e9296f79599>",
+   "extractor": "docling",
+   "chars": 8408,
+   "text_sha256": "0efddfb78c72c0a61032cb50137556406a9ea1217bf08643e51a3c9f3034a187"
+  }
+ ]
+}

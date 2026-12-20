@@ -1,0 +1,3484 @@
+{
+ "dataset": "HuggingFaceFW/finepdfs",
+ "revision": "220bac3acbf07789502c621d2d33952f51ac7f86",
+ "subset": "data/eng_Latn/train",
+ "source": "https://huggingface.co/api/datasets/HuggingFaceFW/finepdfs/tree/220bac3acbf07789502c621d2d33952f51ac7f86/data/eng_Latn/train",
+ "fetched_utc": "2026-12-16T17:32:22+00:00",
+ "pages": 1,
+ "files": [
+  {
+   "path": "data/eng_Latn/train/000_00000.parquet",
+   "size": 4833972460,
+   "sha256": "b7f3efcfe8f2a336e476e4ddeb3d930f0b21daceb13194f0e028214a9ae0f719",
+   "xet_hash": "733f2e383aade12f7d65901ce6039fb7be2c75ff152c27440cfdaee1792733cc"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00001.parquet",
+   "size": 4872262637,
+   "sha256": "fd099a2988e894c35cadec426192002295f90e557df20806e7bb75360a8b47d7",
+   "xet_hash": "3f23642ad522170671d2db29153a2a76c5d0a201af253d35db4d09d8590b2257"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00002.parquet",
+   "size": 4875219222,
+   "sha256": "4c1f8434cb072960924af1c0cf4ffcc383268dbb9998381e8806260ac5829e1a",
+   "xet_hash": "b34f124672416093d4b03a6580a5c737fe198351a3623ffc193be3b412c2b699"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00003.parquet",
+   "size": 4863939379,
+   "sha256": "c353cb4bab2a1f3dab0ea502a810f1726c44c54c61d5c58dcce94ba20699e882",
+   "xet_hash": "3297c78ebf903fcdaa817a4996c2f578903b271dcd8a242dffeb9d40c25b4893"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00004.parquet",
+   "size": 4840384527,
+   "sha256": "2579ce1ba926705e9c9e5487d41dcb93884e594c7fbc94f3dcea111857a8d064",
+   "xet_hash": "41992745057a069183d58e62eb52da965f6588ec2cb7a73cec1d31e363fa8dcf"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00005.parquet",
+   "size": 4841165152,
+   "sha256": "74c1b13d0f7e9f32ad171cc8fbe5b9332d04b23f2813707e21bb984bdce61275",
+   "xet_hash": "5015fb8934e0c58da1ad2b0131ba226e56487b9bac347295d9740638615922ea"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00006.parquet",
+   "size": 4858672768,
+   "sha256": "a0a137855463cc358962bf44c3ff5fe3be5d6ac53a912b54e215680959ec85fc",
+   "xet_hash": "13c5a586b4f460c3ed8a147484f207c1ba385b41fdb9a810eb0b1a74251cfe88"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00007.parquet",
+   "size": 4852057475,
+   "sha256": "c33899475eba227e1980944013b42e52cd84495e1f40bb65f6c99d58a1a1cf4c",
+   "xet_hash": "504ced08e3b672d792500d4d012ab59debea68f6d066a047bbf469ee4ad10d70"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00008.parquet",
+   "size": 4856834144,
+   "sha256": "eb268cc69620595486be132abb054887abc12ab19157dc9aa3fbf7dd431788ea",
+   "xet_hash": "3cb82cb8aba5c9adae4b400c1d0c68d0477922520946c916206abb273d8db6c4"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00009.parquet",
+   "size": 4834964781,
+   "sha256": "423c2c66db8fba2de0809f75b32232d3100b35549b26aacae514a46ed27bf0ed",
+   "xet_hash": "5c2f1458dce047731488569e675bd954cc0f818da97e7062fd4f9e7d5f7af180"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00010.parquet",
+   "size": 4836299654,
+   "sha256": "1d54259de3f0823ee18d8b2583e6d605ce2fc418017c739da774f37524110127",
+   "xet_hash": "ee276e708ea959fde325ef41dc9a279013b6dce02ddc1ef999d70f0bf9b9fbb8"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00011.parquet",
+   "size": 4836224453,
+   "sha256": "cf59fdfd52185f33c4d7be79e475dde84d3bb279edce28328da97d62ddb31aec",
+   "xet_hash": "14c71c3859b082de5724654a717cc44c8ecfc020e2d8797d894579b57f5ce7d4"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00012.parquet",
+   "size": 4860778623,
+   "sha256": "934e2b7bf2e8b19f136908ee2ea74875f600a8310edb7259dd9f4adea6151971",
+   "xet_hash": "750161755a81e3fe6a0fa53f3ccaff0dafd3ac75f5f3dd7b14296e1e064a9d08"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00013.parquet",
+   "size": 4861053373,
+   "sha256": "3f302239576407fc875c952a2b4946913f4e2d2f23609b84d663b53f93362a76",
+   "xet_hash": "d70f30e68b356dcd0e9413f1f89c334bc60a5e4c2b5b8c5ab40904a1e182a6d3"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00014.parquet",
+   "size": 4875760901,
+   "sha256": "b319fa3c3737ac30e30c433c8d3d9cbbb8d1c28e21222d5405ad57cf3c2a3ede",
+   "xet_hash": "6d35380728e43dfcc8fec9c99f549e5195aa46ab885465bd158d620f00430dab"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00015.parquet",
+   "size": 4855867494,
+   "sha256": "4f9bd38e935ce824a09ee80d44624026f4316bab19a5bdf5e2c8b6039deeff77",
+   "xet_hash": "bd736d1f584bfd9fdd4e1446f130ef429270577a44c456830ec8c94cd6895e93"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00016.parquet",
+   "size": 4852061808,
+   "sha256": "6514972ebc3964fcb668ed92fedb02e6de3b42b814ae8740dbc58c81faf452e0",
+   "xet_hash": "7c8c747da413c558bf0d08eb53ee7e3520535994e9a671032457145019d36785"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00017.parquet",
+   "size": 4852563440,
+   "sha256": "422b7ef6258c6c1627a6875c2cb7eec5c92b2be8d71ed633b4e1ab0577824241",
+   "xet_hash": "5d7ee99afb574ace50dbf27c7328d0931be1a495faf0ce1e680e102a1e62f58e"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00018.parquet",
+   "size": 4835251013,
+   "sha256": "5cbc597c1ff22cccec0ef346520e4cde41adb9a0c44e6118b62ba7dc8bd16e01",
+   "xet_hash": "944e8669effc236cb85c6b69b2ca39d348f0abb378c04044c17b5bb18eb1c8d3"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00019.parquet",
+   "size": 4834104067,
+   "sha256": "530de2c6e14f9fb1bf07419f794b8866998273d56546af8f80c2cb66d3c53084",
+   "xet_hash": "5bf10a73c981fa84466445698899c463778ff259e9ac5984ef4e75873a5c9914"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00020.parquet",
+   "size": 4860340708,
+   "sha256": "2ed1d5b5ec57d09053fd115805e39cec2ba854e86fec446187b137fd8cb87aaf",
+   "xet_hash": "ec15f0c53eb64921ac1bed3e3646e6124418aead7edcaf1c6294d74c0674a465"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00021.parquet",
+   "size": 4835298608,
+   "sha256": "c322974e88febada6b6144129786445f844192047330914d6ccf3c296f396f88",
+   "xet_hash": "846211d80c13de7c257f1f9e49a6cf6959e6a647d25bda36273c04f539c4d123"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00022.parquet",
+   "size": 4833907675,
+   "sha256": "7a213e25d9f072deab17d6fa5724fb4aae6fd7ef0fea4052f3a95542b819505b",
+   "xet_hash": "b82a37197ef8d83b9d0858bf61c1ac3f398c5f976ec46127598b01ceff191923"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00023.parquet",
+   "size": 4852968898,
+   "sha256": "9ede2ac880b4872a91ace8d803a9e8ac54015b504dad448c726199e6bbfb2bd9",
+   "xet_hash": "1a605927e34a3f5bda8459daa6f7d65f623228bab1ca54b4ad2a0c9442a9606a"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00024.parquet",
+   "size": 4840429149,
+   "sha256": "e444d09346c4d5a6d6bc138c3be1b732b39199ce7a4149d3506b8c71a5133c27",
+   "xet_hash": "574bd5d5c0366631c84f1e6993011477cb35a1734084501a1d79dab3acfb5781"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00025.parquet",
+   "size": 4842081951,
+   "sha256": "fe0dfa41dbb5d4fee8e990816e1edab5aa80f651fdc8a1056f9b86ffe49d7d28",
+   "xet_hash": "3bdc61b6ef8adf86eae58eee1dbcd7b0622deecb4d623767141a801941747d79"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00026.parquet",
+   "size": 4842569253,
+   "sha256": "dd5b1dd082b7e9cbf84e7cc07aefda2d8becbd8e37ffa8acd2d72cd9302c6ea5",
+   "xet_hash": "79c3bdf8f37495e94194cd52a7823f0f68147cb120207bcc03c209d1ecc9df97"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00027.parquet",
+   "size": 4892129777,
+   "sha256": "e09e73f0fe29ee226b4b10cbfce54770d98cd0ebb73fcdce47fd455c8e38e2a4",
+   "xet_hash": "5374618a69ec7ed1b532097222d9c45f0c0b0afd2f4c20f82be73f7bbf8b81ec"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00028.parquet",
+   "size": 4897604903,
+   "sha256": "7537ba9fd9c2ad8112140f4fced3456a36ad2d7faaa095799494f6ac724583ce",
+   "xet_hash": "f09f1f61ceeb08648d698ec129353240b9e44bf6463915bce5b33ef5275fa1e2"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00029.parquet",
+   "size": 4839271311,
+   "sha256": "9a6b53b5feb3e936d819e083692be51f8e279a39b74bfede9bf199da52e5457f",
+   "xet_hash": "1d9c8138a618f4c869e10f037025d37c73f51635d73e8a8050aae4b6c917d1cb"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00030.parquet",
+   "size": 4846871060,
+   "sha256": "2267d6b8add327e1d7400ccd44189cbae66c414420d5a9af9d4830b3931f8b9c",
+   "xet_hash": "fe5a67b881313dfe1caacdecebafa46f4b017912c929205d6943103124828079"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00031.parquet",
+   "size": 4841584167,
+   "sha256": "73fe16999ccd654eae952110659b0eb977b25f72e3b84a0cee44900f1622c484",
+   "xet_hash": "82672f40106764a30906428f70c30c4b362e612ff464ba47f15ee00cd01c7426"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00032.parquet",
+   "size": 4854816351,
+   "sha256": "83a04748cf785de766dfda8a67b0053bc8a723f8bb44b08f4ca1696ee217bd68",
+   "xet_hash": "53323968c122518eee8a0ae14d9f274c98bd6e55250c36563854af841bbc1776"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00033.parquet",
+   "size": 4857773342,
+   "sha256": "6f13cd49994039be59ce37d8ca341c7903d2d9c526b27028e6eb316e48971665",
+   "xet_hash": "ce64cad2f04aac4cb183e5b54c7c8683457ec16a78b500b949a8a581006965a1"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00034.parquet",
+   "size": 4864887988,
+   "sha256": "fd02930c8a6ad8556e82888f2877680453318b8228518f27c7f01cbfd29e5ddb",
+   "xet_hash": "33ce6c55e1dc9319f5f9aa8c13870e63c6680b10c57a38283de211fc9505fdc4"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00035.parquet",
+   "size": 4876546591,
+   "sha256": "707f260dd656aca70058c11b41be71f67db695318b8ace59afecffa3dd238404",
+   "xet_hash": "076186b443920a96154d3efea3baca08fa545c6893d1d3ff91d12992a6eca48b"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00036.parquet",
+   "size": 4841096186,
+   "sha256": "a2baf6f065ee48af54db5bce8b470a1217cc6528957242a6f147b91343602335",
+   "xet_hash": "5afdc927d06b0b0aeaeb78746b2fd0bf928db2cd168812de02e333a43b826cb1"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00037.parquet",
+   "size": 4839623075,
+   "sha256": "c239060398b67b4e583913f1ccabd097715cc360950a0d7d53d913008e4e18d5",
+   "xet_hash": "b5747944aa142606545502077fa1d556865a523835fa3d33809d4f6d593a4b63"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00038.parquet",
+   "size": 4836383513,
+   "sha256": "aa52a5e972185ae035769804ee347bb711686fb47e3058d005873a2e90b92003",
+   "xet_hash": "b6cdbeb9baf2152d8e4bad5ec8a3bf9d75eaf27c9778ed4d9b28fa57052bf759"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00039.parquet",
+   "size": 4836519271,
+   "sha256": "1bb26fc618f3eb06a52170e96213641704713111e1780893b94c1c69583de5a2",
+   "xet_hash": "53d938d9c1ea599ffec54ae0a8bcdf2f32c68701b349f48fed1b385ff8e20524"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00040.parquet",
+   "size": 4864635275,
+   "sha256": "19b8947ea5a9501c55ab7264e3ce9a8c87fe85cb66e95b8bfd4ff186bfc5fdee",
+   "xet_hash": "90b2eae89e9708c20cb7ced5f620b701a6671e4b37e57104477f9d370fec99b9"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00041.parquet",
+   "size": 4837324375,
+   "sha256": "c92567877812f7f69719bb1812eebecb806735942102c7d719301ea09221447a",
+   "xet_hash": "8c612729701b3b335f75975f0cd5b88e57e6277c724d1b74d6e39256c651004c"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00042.parquet",
+   "size": 4842576131,
+   "sha256": "470404309a3255fa22f3f163936e0d27fa90c17d3febd046aff2dd039993fd12",
+   "xet_hash": "9f8bf3310875bde20c80b8390d5840fd41635cd0be908f95b72b339c65514d50"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00043.parquet",
+   "size": 4840211402,
+   "sha256": "7c01c9223e7ee236365eb0261d7bd6cf24ee4ce9fab2ada4c285cbf63138cd67",
+   "xet_hash": "78276a825affe0e663495a54fe4efe9794114b76e40a4ab42a296ee66fc5900a"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00044.parquet",
+   "size": 4857595785,
+   "sha256": "eccb8e88652a956c97f8ceff5569f31e7aa3707db952f8c5afda9c7a5769856f",
+   "xet_hash": "63ea8f580d9b5606295a84cb37bedcfaeba07593656aee73b32bccf8728241d8"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00045.parquet",
+   "size": 4837573675,
+   "sha256": "c6ed0a9a6fe2ddfb303b0c41605cfdec3abc58cbe8d1927ae964f211d69065b6",
+   "xet_hash": "bd2e8ca25a9e32da270047594aea4c4139ca2da152c09df9139a108ccb6691fb"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00046.parquet",
+   "size": 4863179968,
+   "sha256": "21c41c47567b3b827181557ffb0995b1ceda69b80b9aab6973ebdb81f55530ae",
+   "xet_hash": "b0218099e102304ce170ee0caa003e1ad6fd6d752f8b7cfff37c804567cf4103"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00047.parquet",
+   "size": 4844006236,
+   "sha256": "635ed3f2bc32344a6d629c1dc7c701f6038125ce5b2b4d9980dc76947f1b8249",
+   "xet_hash": "6b24eb45919cc5fa6776bfc6f2e838d0f29fab08f76f4dbbf0a2bd2f3b5b54c3"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00048.parquet",
+   "size": 4845281173,
+   "sha256": "1bca12087a4b56c9767e79a511342d79c4e8c95fd00e7238ba903a915e222060",
+   "xet_hash": "b5ffa32e84ca303495a97b088de8f1218ea5dc016b3f7561dec7c6130bda093c"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00049.parquet",
+   "size": 4868426029,
+   "sha256": "6bf8e8c7a0207d0b0629164b99c52ca18158d4dcfe1a19ddb664dc66e827cdfc",
+   "xet_hash": "4a420120429fe1955e36fe563fe02af0026111442d8c8f1529490ab3881ac701"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00050.parquet",
+   "size": 4879558542,
+   "sha256": "f13d8a2b41083f8ff84b719881f9450d4cc00c548f744e754c37559287eb092f",
+   "xet_hash": "3c902de8228ce911bb11bf1049873fa53ea93c88b6b35d73fcf4744d87c022b1"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00051.parquet",
+   "size": 4868164364,
+   "sha256": "1e8cd3bdc7b52ff6bd6a8f2e11047a7fcd9c61e17cb214035e68be9cad7f44c3",
+   "xet_hash": "3d5da864dcf1c70aa15c42c44642f1778e8592a613fa092a8dc6b0eb1625a09c"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00052.parquet",
+   "size": 4840174033,
+   "sha256": "a2d7f7ba0a7e824191ee6ba87d4fd8e3a51f7be27ba6a1dd2fdb42c1a73d3180",
+   "xet_hash": "0769ba4aa3119ccb7d7aaa276d84eee0cbb7b8d86fb10fd07133a152d1003625"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00053.parquet",
+   "size": 4853405529,
+   "sha256": "f148718c2ae135f73ff7f702ce34ad344d7793399ddd981c06fecb330d8e381e",
+   "xet_hash": "e919f1674761f6d20c38426758c6cff1ea78e215c24de8c93b51573397b68fc9"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00054.parquet",
+   "size": 4841840395,
+   "sha256": "d7c3d4d714235204ac2b923b184a66d5c16a7bf78768851a45f8bee5806ddb72",
+   "xet_hash": "d7243e3575e6ac73ec845fb334bdd1af0e42232fcf7f02c8bbd8a6baa60ac83e"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00055.parquet",
+   "size": 4834141873,
+   "sha256": "51bedb9049fbc48bd5ba8199446dbc21dcb813cc2830d85f33b92d012d09e7a8",
+   "xet_hash": "07b2b46c580a9bdaf6816cc8c5eb31ee7f3629ca47c8970b4398b5c0790490c2"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00056.parquet",
+   "size": 4835969497,
+   "sha256": "c63bcfc22e0112306e81c1b8dbc6be1920e9ff338e0f51947168f6b2066a677b",
+   "xet_hash": "0515ec135a86f45a9fe3e097c0bedb301eef3464da6ec24c8c453ba13c6a55e2"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00057.parquet",
+   "size": 4834622519,
+   "sha256": "4773761f4997a67ce2ccbbc5ae2ae5764a1c2aac3b3dc5c177537a9a23c11f18",
+   "xet_hash": "5ce9f65d89634982581f8e67a9a44f614ac6e269583502f361a4851d9a9010d0"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00058.parquet",
+   "size": 4881858437,
+   "sha256": "dc71579140136c9dac2e570756d7e40fea34af9c5e48b49b52ca368f39ca790e",
+   "xet_hash": "2d069e42942ac6eace74bb2e71735678be96bdf0d1d1481ffd8b905b769ad627"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00059.parquet",
+   "size": 4837561537,
+   "sha256": "e8a41b3f6e730785d55b053fffc90bc51eac761cef5d6031485c3baf5fb7b446",
+   "xet_hash": "3668e9454fdafa84d391259f75af04f97b3a7e924c8a101fceda903f3136d5ed"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00060.parquet",
+   "size": 4857038130,
+   "sha256": "ce7c9d2a41adc4cce5444e2bd61d3dabb9a713976710d20db230585720ffe432",
+   "xet_hash": "d7ba329cc4daf3552c25666149a94a9b6d017208fa227efeb63b92360d2295bf"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00061.parquet",
+   "size": 4838593793,
+   "sha256": "bc635a7d1741236f1773fb2a2b23c74cae0046eaf6e8fe0a92606b7cc0baeea8",
+   "xet_hash": "2d3119e2aafc559dd9fd7e87024945b394a6cfbc7e1d2bf4a487a0c8285f02e3"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00062.parquet",
+   "size": 4836390361,
+   "sha256": "9ec9b8af03898f4d2624c43c3f2f2b36e825c84391c918e73e3ce010452b617f",
+   "xet_hash": "dd4444b1b4c2a0e8fb93f48101283e07efe484d506ad61121caa82b89b7140e2"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00063.parquet",
+   "size": 4840705784,
+   "sha256": "bc25ee0abdf76178ec5e0044a645e987f7d5d71ce05f6b81101a271ccb90821d",
+   "xet_hash": "ba106127e489bfdb9f11a239457af1fef799e00d2a52aaae7778a87203c0c64e"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00064.parquet",
+   "size": 4860352274,
+   "sha256": "5dc5166d4fa8f039da5079f2c2e145b77204143e85045186444a70e0c38c894e",
+   "xet_hash": "6489a85b3ed94a5086689e648190393886dfa6b10a6f9ffb9058b1672993666f"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00065.parquet",
+   "size": 4843570021,
+   "sha256": "8d56bb2ccc8f6f51aac2d5bbfa3d38969e1ddfdf4ca8f0a5e0a8521a1c471949",
+   "xet_hash": "018fea79c1033526e87706a693fbe142d5ccf20df4c239667058883fa1ec0be7"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00066.parquet",
+   "size": 4868832408,
+   "sha256": "261a76721b367dd7cad5723f2da29dceb234cdfbb2e1a2f0a51b84ce79ef18e9",
+   "xet_hash": "b9dde03a28eb0ba737f36fe8146266bf4db77252ef63a918a54bb6c6df257973"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00067.parquet",
+   "size": 4865728564,
+   "sha256": "06c612346432f796d7e448adfefb78f3fc258e6151d43d21354cabb216a88954",
+   "xet_hash": "6729f17192943cc49a9a93673883b69e25696ca22be452428fef087c6b9271e5"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00068.parquet",
+   "size": 4869145736,
+   "sha256": "504ea891c175d1c5715f11bedd929454ab43fb7be04d2cda358c43a11774d0af",
+   "xet_hash": "3a85f3211e6e5053c8e1a2c1c8b10a37153385c673c58fc2f0ee2b5f2a53225d"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00069.parquet",
+   "size": 4841255760,
+   "sha256": "986d24eb97c0bf39683528b05dc744536a6de2a4b826cf5824aec3b4fb030702",
+   "xet_hash": "ba8bc985dcf043984fc854c2900537e192d31c581b470b4138f5cf58dcaeba2f"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00070.parquet",
+   "size": 4869037380,
+   "sha256": "753bd0510920cb0760ce80cbec82a8bf76752a48ba9d0f94e47c0eaa661aa92c",
+   "xet_hash": "504c91c6e2f4a2dbd339cd1cb1116873e7a3890c241eb1869099ea2e5c6e3f48"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00071.parquet",
+   "size": 4834225478,
+   "sha256": "00cfce29f318fcf151ba4c967452b1dedf933601cea944275ab95f5222080f55",
+   "xet_hash": "5cf81372b47868c7a67d0c7d9a0640aa7bf5c2fc60e163a7eaaf7f350c545c78"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00072.parquet",
+   "size": 4845373585,
+   "sha256": "6e9578ed85e7bb7be1b9f1047e9bdc27a7e6c9c56fc9193a993bba63d6d862a0",
+   "xet_hash": "465b92a560a9b8961b807b02b4e56ab148985591f55109f5513fbbda6d26f6bc"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00073.parquet",
+   "size": 4836373574,
+   "sha256": "0540d2766fe7840261e21457b6931763261a5cf87b2076ccd079816052170b8c",
+   "xet_hash": "62f99ad7022e34b7314e0657c63dde9c3cc146f56cd775c21ea01e774fabea25"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00074.parquet",
+   "size": 4836525038,
+   "sha256": "0c6a49bcbce71c2fee72ae03ae62abf8fab70e57477a4dd770384302934b74fc",
+   "xet_hash": "994d999b3641d91a1652a2b5616d69e5b8a599c39ed53cc2e4f21887b14caf0e"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00075.parquet",
+   "size": 4843939486,
+   "sha256": "3b26c5030ddeb21dee23bcbbb4dd1551a0c352807bc87fa6a1ae2bd7b3b3a5bd",
+   "xet_hash": "7d8a096f5ffebd0737d125f1b1633d7ba553ee626cbb48ac790715b58625ada3"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00076.parquet",
+   "size": 4841666468,
+   "sha256": "2e62294513bf1f7e8e0aebd423fef50a30c43e05288b21e122186d1e3657f1af",
+   "xet_hash": "89fdc163cac4039bd878487a2610c4fdfd82763579e04a725ace1037a9587250"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00077.parquet",
+   "size": 4854988697,
+   "sha256": "3966f435b57a385bd1b01f8a571b06d1e6efcf2189aefe4d5c623f0e98ff5f27",
+   "xet_hash": "42bfc77b2edb96f07b1cfce1ad8aa1df49d00fb81bcc4c10557db89cbe6799f8"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00078.parquet",
+   "size": 4833915632,
+   "sha256": "e142e5383ab8b0cf8d0074c5ec5b4d502289518d82ebe1a3f4feef613d23b292",
+   "xet_hash": "85d3a792cee2f87aa52325a5d8f39ff32b59585c6b60cff85fbbf419de73e1fa"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00079.parquet",
+   "size": 4845014257,
+   "sha256": "5ca70044f1e5f633f6b0fddc3bff9962cf02c5a7cdf7bc4040f1adc0175e4dbd",
+   "xet_hash": "fd55f388dd18f1789b7f97d63366bc81d64c42d7543d2ba543d184b058d504fe"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00080.parquet",
+   "size": 4843459682,
+   "sha256": "7ede8e072a6bb7c3387602bc7d03cf24cb914f129d033fea8198bb4645d6afcd",
+   "xet_hash": "e47eaf7167771a3a64fe4f511e09a2633527eabc6a0a66d37678afafbf49528a"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00081.parquet",
+   "size": 4863844431,
+   "sha256": "df7e01394350ed9bfd8c9709573fd6deafbbcda579536bba11fc53ab4b2ffabf",
+   "xet_hash": "abe200aa06b9dfc8413ddc51026ec0045345020c6684e0f660f08648619bc9ba"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00082.parquet",
+   "size": 4845482280,
+   "sha256": "88c5bfb97d809a1cdcb4166a4f42a081a0b3fcd115044c3f654540ef8db244aa",
+   "xet_hash": "c02d1e02ac257924a26ad29a4efcc4a1c165534d3c2c183a5d9690fb4436b3f2"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00083.parquet",
+   "size": 4872790265,
+   "sha256": "98a20e202bb9d21f3e511d07bbc7ff7a7f86209f3e831cc450cc7ead46c27d3a",
+   "xet_hash": "0f00e9ca5a131f8046e7dabbb6eed5cec9d8b5ac01134d7dc13644f9a1701e48"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00084.parquet",
+   "size": 4873287757,
+   "sha256": "369ea9447de129c92ff160ebe84d4bf31b75c5e37aac4e2626f88cd603985a38",
+   "xet_hash": "bd5b86ee7caa5bcc5dc76d90c815681cf5dfe6da886d367b34985fc8369df285"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00085.parquet",
+   "size": 4838126343,
+   "sha256": "a0d10e0456d62b3a1881ab7aea7ebcb72cd7c8a3263ee923a520d82124c895f9",
+   "xet_hash": "888dd9507fa43d341f157b30b758f901ab6553a815053336df4ebc3b62d86d9b"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00086.parquet",
+   "size": 4848928023,
+   "sha256": "ddeaee8a5c5e0e128a8e9f042319bf46abe469e3107be8729a2399d352933eb9",
+   "xet_hash": "60d4ad4be0dcf4abefc54441c66a7ddf7615ed1b3b8081bcc1d3c1a747f2c926"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00087.parquet",
+   "size": 4839377159,
+   "sha256": "11552082fce36803565b2544e0df344c33d36707ffb4865dce995ee17b5c5f8d",
+   "xet_hash": "c885b845db12e62c211afdfaf5381fd8a95cbc15610b7e19f8a8e51199819642"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00088.parquet",
+   "size": 4836756674,
+   "sha256": "3bfb787f8267881a651639bb994c87891ee42262a531f1489bab673aa5a8b28d",
+   "xet_hash": "3b945fdbc866a538afca8747c91bc2c78ab871838a07a8b667a727183a6134f8"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00089.parquet",
+   "size": 4835005951,
+   "sha256": "543422679a4ff986ba8f46b749ce22d2beaea2dc5827cb23a8b7bc3b433c7d9c",
+   "xet_hash": "6f8cde3d240c65533285e6e4c72c8d1924d9f84816ce40b543d478bd3c2ab8f9"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00090.parquet",
+   "size": 4856591424,
+   "sha256": "ecc2f418d64972e8bf5a2590f7982c0ce851715865557e611ea7a9f59fe3faaa",
+   "xet_hash": "57d747b666cd14fc82fdb9aa74e3ddeba779637f43f09099bd3644ae0a12c5de"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00091.parquet",
+   "size": 4856734659,
+   "sha256": "4ddbf5696bff920c3612c01fb6db2a2a8391e2283eb7fe54c8909557813a2be2",
+   "xet_hash": "c7f0033e9435d7d34c7706dc1e634a80d0b6fd6a8b315d8c488a99b10c763355"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00092.parquet",
+   "size": 4838001207,
+   "sha256": "ba978477ad861a1d084a3bbd4a7ab16dc29abdad797d6dd5fdb08db9ce102ee9",
+   "xet_hash": "5885ac83c8ec6c4055b4eb80ccb197ccdaaeeb52cf2f7708fc0d2551708c58db"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00093.parquet",
+   "size": 4852302851,
+   "sha256": "5e9e831927d53cd4c1dc137b6a7a12b58b040d88afb6a587dca0b700b26161bd",
+   "xet_hash": "07dd5d3c040ec25043d57e91ff3a1f614ee5fb3380157c77f581cc51c82a6954"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00094.parquet",
+   "size": 4835906165,
+   "sha256": "faadd60379fc8f6e1cb25638446ea55794c40a3157f1e03fbafdf6a25ce1965b",
+   "xet_hash": "a356a1d08209096b501e09bf8f953982529bd0b6a6f8aa877b2a50e3cf7f493a"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00095.parquet",
+   "size": 4834013264,
+   "sha256": "b9a963c519597ec66f68bfbd4839a73fc11d8adfba30e7253d1c454ada85859c",
+   "xet_hash": "70d6884264d68c2a6c69cbb447a059d423c34b7d91715b1204e3d23d16af3a59"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00096.parquet",
+   "size": 4839004414,
+   "sha256": "153c3f057235f8d9a10dc29ab31a77b1d23e1e52088a30a65d29eec2265ce476",
+   "xet_hash": "32165dafe0093dec67c440a95b6fac878037065dcf91dd8a96f39150b4c54fbe"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00097.parquet",
+   "size": 4839301766,
+   "sha256": "1a20a502842157a125aae465e3b30bfc87850cf1912d8d44b72489f1b20798a0",
+   "xet_hash": "43146ae900c4a23fe92239e15e40c542ece8acbda4fefab93ca5c265a1aa4adc"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00098.parquet",
+   "size": 4876389048,
+   "sha256": "3cc6a227851e3893d2b770f51c467e75c84c0a6f3a23bd6b5002a48bb325beaa",
+   "xet_hash": "de122f7acabedc2af981144740c74a51f02d7a9b6cc06f7d5009cefaed7e5e57"
+  },
+  {
+   "path": "data/eng_Latn/train/000_00099.parquet",
+   "size": 4838211386,
+   "sha256": "f3ec6219f63858860e0abe956c0f1c0f139a291bb2cc3e207f3a34b074003c78",
+   "xet_hash": "5e1157c3a6b5f3a0e3e2b07f84c1f45fdad1a0601fa859d34d9970f42d748cf8"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00000.parquet",
+   "size": 4850723773,
+   "sha256": "0036eb4ebfdc1af006500aa744cd20c9d323699b2e61e01ffe91db77c6bd9d79",
+   "xet_hash": "4a77fa5ecfae67d146ed523612b8357ae1e597d3f28b745c4c2c57bc03f7a80a"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00001.parquet",
+   "size": 4834977363,
+   "sha256": "2828018857d99f3e76bf0385acc32c3526896e76883d08eb9b96ad486ea5de5a",
+   "xet_hash": "172d330cd7da1280ef2e3c665d95a6c4af41a032c606ae79c4e43fb67df113a8"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00002.parquet",
+   "size": 4839939833,
+   "sha256": "09f7ea1ef2279b67951f782513b1e98f70c319dc49331067282a48c699b9fa80",
+   "xet_hash": "634bc4cda63832213397e75f4db86a65de26474cdef7132142b727eb8f1a07d9"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00003.parquet",
+   "size": 4834782936,
+   "sha256": "aedb6e102bb1fb13b85c5db893459c3d24e513300cd92091dadd6986154981f1",
+   "xet_hash": "caf9c5e0335346b20a1475dfb4eefcbe5288c166dc34bcf1f9ba9a1b31380002"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00004.parquet",
+   "size": 4867369017,
+   "sha256": "a9cc9f9a653ac92e4b60874b979aa9bfad0963e75455c306280de6a1044fd0ea",
+   "xet_hash": "1b8f1e4ea7bce8d48dd19ce9c5b12201502b3a8d4dfd594a7e4a9ad66a410e70"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00005.parquet",
+   "size": 4840790795,
+   "sha256": "d25274d26dd0daaac8d081344a636049bc98f8b1a035c4972d411f39f60c7c43",
+   "xet_hash": "08239779e7176b11756f2f8ef61929ed4a4530ac251f2a1e2d264b13803bc419"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00006.parquet",
+   "size": 4853563368,
+   "sha256": "8f6e35a6cf6c1046fa850eafa9b60900709f924f063f990d803e81794e55318c",
+   "xet_hash": "b468eee93ab96f3dc2cd4b4120dd71013f40e2242e892c307d63c5f10c4c8adb"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00007.parquet",
+   "size": 4858477994,
+   "sha256": "5ef3127c87d3eeb469a6e15ebee3e0951f302c0435ae1bedcf4a72a39a164756",
+   "xet_hash": "1bffd1cae4d2d5251a1e5bbb8d2ad932e65236b552f67b81aa6dec64d0923461"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00008.parquet",
+   "size": 4884640855,
+   "sha256": "d4a69b1e7d49f814d894767bf88381d3c87e81e7d008b05f985cbc3e53a9d4d8",
+   "xet_hash": "d0927134bea02a9dd99af11895a001ff9d0a781afeee81e718ce5e2c55d18d45"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00009.parquet",
+   "size": 4860300809,
+   "sha256": "a3349b679e0a48358201ed45d0364989037b11402b835e46d7ac907bfdc85788",
+   "xet_hash": "cba4d7d0fde9b9f13829479aaa69b3f9743c3a6849fc57f808fa1437a4f02184"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00010.parquet",
+   "size": 4838330644,
+   "sha256": "88a13db164ea4b22d74765aa2f3d4b515604e20a06f0f3137db669c15ac2d91e",
+   "xet_hash": "a814ffbbac19599b34b595ffa5b05dfa41334b32ae16a7cd5ba6841f20607196"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00011.parquet",
+   "size": 4834301793,
+   "sha256": "8295bb48a926e26c3ecb3df4cf739ea255e8997ebd140e2504c9fd47feddc6a1",
+   "xet_hash": "9dc41da41ccabef71403b4cdaba19a53ee5da52c468beb8f5b22dbf3db965429"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00012.parquet",
+   "size": 4862908764,
+   "sha256": "67ef63895e58381c49201ceed4f84a518c64d38f42ebfe1e0568633eb1f60ba4",
+   "xet_hash": "8924b291339fa5e483fdedeba53d3a0ace67313907970f12481cc009d0cf18ee"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00013.parquet",
+   "size": 4854328486,
+   "sha256": "3481a031c20f367d5b87b37aa94b654b7a93b80820f1334218004f4d8098d0bd",
+   "xet_hash": "3287060fc22c8cf5d8ebc21062d5d5f83ffda9937342b59f3f527078aa83f1ff"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00014.parquet",
+   "size": 4857396043,
+   "sha256": "5f0dc6f04d17b1a9cbe77d1da67683edfd4644bc2e08f21dab474d0006928a88",
+   "xet_hash": "aeef9df61893f9cadf562634ca4e29a3e9e88077245356afa5bb65d3e22714ae"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00015.parquet",
+   "size": 4844420795,
+   "sha256": "fd431990a0cca01c1a5f552e67f9d8505e4a211e1acf7f3a6052bc0fd38f5520",
+   "xet_hash": "b03b9ef6d61881fdb4bf0d93664abd0d09fba79622439aa3002b3b24d42547bb"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00016.parquet",
+   "size": 4848259870,
+   "sha256": "af27e1c4be02b0f49f71541ef3552bf3c980249b61ebb691164143dfbce13ad6",
+   "xet_hash": "eb9879b77d8129e8c45c25c8a9f9def326aa4e67f281ac65ebd90b956e635618"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00017.parquet",
+   "size": 4846663988,
+   "sha256": "1a7e129a9f66c30dc8599ceb33ca143af2ac5bfad8878dc421423b7b0432187c",
+   "xet_hash": "4679a440c5a3f05e1fc94393fae995cf0629634811709e05a011c2c019fce983"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00018.parquet",
+   "size": 4841541563,
+   "sha256": "1b76045911c5b320adaea2cccb07c0c581dede4cf17e1d0252f67a4cb67dcfed",
+   "xet_hash": "60301139b885c51a169efc610a01328f55e9a71a856ab8005b07b17e273aa52d"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00019.parquet",
+   "size": 4838373186,
+   "sha256": "dbbd8b9ec30c9ec44ef898271151186c467df522b46f2e4c4b6d11bd5b6b1b0a",
+   "xet_hash": "4d5775e122813cc0c0762e772263ba9ba40ffdd7b09d680cb31f06374324111b"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00020.parquet",
+   "size": 4848934436,
+   "sha256": "32a3754f198dfd75356c5b1bb9d50d7ba2267c7cbcb71c51ea99dc0df2c9fa8a",
+   "xet_hash": "cbf8b1dc5e71b8d57f535bdfafafda11d1ecbc7d4f4cdc26e9da1e07e656ca5f"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00021.parquet",
+   "size": 4870132650,
+   "sha256": "e470d18c84603d3512eb4b297280cc61c56f778536e15b393fc341f6e9af14a6",
+   "xet_hash": "9739fba644b84545d5365a1fa2d4e63e09fe31b2a48f6361286ff35ef631f9ea"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00022.parquet",
+   "size": 4846143187,
+   "sha256": "daf5618d3b574f49a6175c7b8bdaa42ccca7846e99a98b015ab44b0999cd5dcc",
+   "xet_hash": "ed4f67680e3ea9a09288dd1d94f45623225c5b8e2517f628bcab54b1de94971a"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00023.parquet",
+   "size": 4856899642,
+   "sha256": "16473071aa696a34bf6e47685e3cfe6b8b614d9f7053560d20d36293aea5da50",
+   "xet_hash": "c861e959af63494c8c8ab17b0e39211c3ea2ca48aafee386e056cce4aeeb6313"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00024.parquet",
+   "size": 4836042504,
+   "sha256": "2c918d480805d3eaa15f67222d0aa6952c728e1362496a6b5668c9f32f95a39a",
+   "xet_hash": "2f4a70dce0f43adb6c23cc944a64fd92ed2ae0e557524e060cca31ba11a8d331"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00025.parquet",
+   "size": 4861039962,
+   "sha256": "647823b3ee00f6bf769bd695093cf53c8f27027a45def6d610f96d21ad6dafeb",
+   "xet_hash": "5a61aa000703ee8429a1bf81913fd3ed2f58badf9e8d3c81b7d0531cdb008f33"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00026.parquet",
+   "size": 4845322900,
+   "sha256": "67deb02bde038368bb3fbc818338d2956e4858ac0cef10c3d722f8b0a6015dd1",
+   "xet_hash": "21f36ad071549e2c316b472f5b998cbeddb766bedbc9bac3fd1e62ed755bcec0"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00027.parquet",
+   "size": 4836665236,
+   "sha256": "64bf172f4dc6156e11e99785286a9d7513b4aa74764ef93945d35e8d9f12fec4",
+   "xet_hash": "dfb75463bf67f8459d57a65b6dede54c704793de912b590281656f0fa3f60d60"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00028.parquet",
+   "size": 4859776303,
+   "sha256": "1e04449ce914d147007768509789c8c702b4ca1dadb3c92352953d0559598d7a",
+   "xet_hash": "77cb575621c94734f7b76f464fc6b8bc0c9d8699c7fa3ec8871ab61d0bb438da"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00029.parquet",
+   "size": 4873744481,
+   "sha256": "beee612468b2dc6d82a538e16a43c20ad029270fd79a037eaee5680ab859e9d3",
+   "xet_hash": "9213f0d987542193ba22b2aaf237a13f06e13b5c2d190ddea61bdb1c60e2c037"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00030.parquet",
+   "size": 4839551026,
+   "sha256": "e910f1d1d736eb1d491aacbe4126b11712b406f981d3f449d1377edbb831eafd",
+   "xet_hash": "65cc17c3770270e76cd6ed442d5fcb7e358c461030b490ba974f6fe9479f5ac4"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00031.parquet",
+   "size": 4855079617,
+   "sha256": "0e3d636187b792b4f0f82b5c61fa9c513e6284fa2f2b3b22458d375a056d6f1b",
+   "xet_hash": "aca2b7559bd33b1748fceb3acfe2581d56166222ec8bbfa3d34ba188ba9e3986"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00032.parquet",
+   "size": 4847403052,
+   "sha256": "1ca6cd460391d2ef538f1c20f1e56a590b9a096ba1a37095d30a150197b7abda",
+   "xet_hash": "683cd75360b0eb2e4d6d31433c3bcd71914d6bda1495a0baf7aac6508e4d68b5"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00033.parquet",
+   "size": 4838676581,
+   "sha256": "23427232099d7142400f075c1a20853f1b7ae40517c4d7582a69632c84c79985",
+   "xet_hash": "6d050fe8d68b2c1e24e1139469b2a56a8aaff6318d2b251841584ffe2618bec6"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00034.parquet",
+   "size": 4836420677,
+   "sha256": "3963671a6e92d1dd1a657ab25ede3633ae3af17364585f0e1eef14e548f4156b",
+   "xet_hash": "ee06551ed53f7e6640685c3471c4f717ac175a61fad0dcc56c982c47d5803899"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00035.parquet",
+   "size": 4838472995,
+   "sha256": "b7155d8ccec68c19a565256a3176412e1cdbffd27935e5978c287d2b1ebdeb80",
+   "xet_hash": "a3eaa6a00ce9c0aab304b19608622149415e81546d531148011b01188fc5fef0"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00036.parquet",
+   "size": 4834475466,
+   "sha256": "b84822370bc6e8f3b6bc61cb916c2bf3e8b42220d180e83b4f5700fd27677642",
+   "xet_hash": "18e8be308ac8d3952c9922df1b8e9c7d89c045e1a6b1457c21f7b5d621e66421"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00037.parquet",
+   "size": 4841393910,
+   "sha256": "093444b087e8af8edfdeeecf23d5a0c97cbe2deb8a864b33125f5ae688a9fbcf",
+   "xet_hash": "1d929ebd43fd450a083c2bb7cd24e3aa9e79a6af9e975b1ca878d4b3e44e5a84"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00038.parquet",
+   "size": 4835044060,
+   "sha256": "0f453e1b3eba7f6a2d6503cc028a19178ec977465fa3a4e2e47b4a5e489e55ef",
+   "xet_hash": "a89cc2911fb0389ad73da08ede493dd56f046ec55f2433ae6fbd8ed34f95d836"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00039.parquet",
+   "size": 4854823816,
+   "sha256": "95642e3b2fb47b6c3a0254eb46dce4ff2ee3962f9de7c42e772a748dc2d46751",
+   "xet_hash": "6fb57f76d645a50242e1938fa4e0acc7b8ff2d05db1591583952d06a8fb2e2e7"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00040.parquet",
+   "size": 4836108374,
+   "sha256": "29c5484e52ebf0e032664cd8e4c85cfd664708468d6deed656aad9d9b3599171",
+   "xet_hash": "ce29499a0c7c6f24046789a10e873803751df582f92d92b687f19c2a36200ddc"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00041.parquet",
+   "size": 4865780064,
+   "sha256": "d21b087e202b472c5e96f996fcc27521dfff190f731939f2056c0104ff156efe",
+   "xet_hash": "7ca724c639dca8f209b680645ed3499a77539d7c8055a5041b71ab932c0f48ba"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00042.parquet",
+   "size": 4867394319,
+   "sha256": "e126ae07908d1009c61583427fea1d58f441db71329af67aa63569bca071f0e9",
+   "xet_hash": "5e71bec6d85cfba1e343ef062a88b417b6445af4942e80db612237a1e1cb9524"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00043.parquet",
+   "size": 4859266719,
+   "sha256": "51e1ea0d62d3e49c6d0548e1a134ae8d20d23d1443bcaf08ddfe61c7e2cc6476",
+   "xet_hash": "241b4469aad417aa107c0a2cdf72596162fc0de947fbeefe232c955e8d9ad99b"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00044.parquet",
+   "size": 4855984118,
+   "sha256": "12be4e33c4e1a1e7c47fb29701433831b6e6f964be42fd0c7cb0f55fe318c861",
+   "xet_hash": "b3f7d7720576566cfeb7cc7de494102132223d5b40ba3b60e39ff778207b2e70"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00045.parquet",
+   "size": 4865587465,
+   "sha256": "ded99713020d0c3b1bac55d545ddab4ab1dc95c5eb44d046e3b99dd6a5d4eb69",
+   "xet_hash": "6ed44a69d611a82b5cbdb9a8a50df2989bb993a5bd058ab3f078f44513bb1bcb"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00046.parquet",
+   "size": 4867848528,
+   "sha256": "d50a3164ed1ece78fef213f21ad3cb30d3b84c48fd7b73043e1ceb070a216af7",
+   "xet_hash": "e383c0e812a0592d5d2054a1bd63c0577d0148e9f303bbf72fb6345de5962343"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00047.parquet",
+   "size": 4856677594,
+   "sha256": "7a10900caa0feef479233cfb877f70c3a6dd85d70a81e517bf4595ae5a50b14d",
+   "xet_hash": "c81b198a93a7e69049649b02fb32efc15d45545720913f461d2ec1177db1cdbf"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00048.parquet",
+   "size": 4833929698,
+   "sha256": "13fe1254c819cc55b01907d1ae989e700191609d9f7d7157fe4a504dedb7891c",
+   "xet_hash": "fc1dfef78194679ae719033eab33511411b562424eb617dee6a315f15419aa93"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00049.parquet",
+   "size": 4836881061,
+   "sha256": "1ce08049019a794dfab22a558f8c35a81fa4b908426aaa687a222366044b2509",
+   "xet_hash": "1db6631bc67dfb59014999a8678f74c34971dc765f2889ae69795df8bf23b74e"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00050.parquet",
+   "size": 4840591808,
+   "sha256": "8089534757e2b4e498199a979258feb32d40f95503043dde53e0578c06108ee9",
+   "xet_hash": "4c5e25425631aadbd655bee1a68b92594f8a8d98e96bc10e38460e2d3467354d"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00051.parquet",
+   "size": 4875694583,
+   "sha256": "4558b329bd5f3d9cc9c7ed7bc8b483e2ea908881df9f4da9b982f123d920d9fa",
+   "xet_hash": "ea2a65fdb6f5745d2ecf13c61a1b6fe0292051a0e9e82973a34dfc25d4477d4f"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00052.parquet",
+   "size": 4837621550,
+   "sha256": "b0e0d109e1588ed68095d17a6e2341a3421a5af17fe789415204c1d3c28f9f70",
+   "xet_hash": "9cd2b8467d54bccee31835f6bc83f3e0e192e2fb157de7d7fd345543718df7b0"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00053.parquet",
+   "size": 4852551373,
+   "sha256": "498910255b936b6c4aa640e5f642c92e6d918e0d342758beaec804c7092de409",
+   "xet_hash": "9ad558da5a0918c7205bf686a24c8f60ef4fb8a193fa3cca52c0ee0b12c76aa2"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00054.parquet",
+   "size": 4847090705,
+   "sha256": "aa0383f3869268da33e43e65329d2a8ea5a74a6ec7edf8b2568b51bf38690fb4",
+   "xet_hash": "abb8d00c9e84bf11970efc0bc34e5f3a296350dc95a722367fd537ebb9f0f5ca"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00055.parquet",
+   "size": 4838345662,
+   "sha256": "f023c19692bf35fc43313cf7b3c2ac87d10ac7448d8ee7fc0d9087cd4bb5dc81",
+   "xet_hash": "2b048e0c6185b9642c566d20fec79d9bdeab7267ebfbfa116bc37d019487512b"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00056.parquet",
+   "size": 4838523052,
+   "sha256": "4be5550e57ac76efd99b6afb97dea6558cba580dfcda7945cc499acd9cd12291",
+   "xet_hash": "1c5d7276232eb12b5bbb1fca59e81543e62a1ab8d19fd29073e4f24b5a93d83d"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00057.parquet",
+   "size": 4856678654,
+   "sha256": "0f0149f9c80ae56d8cfeae1b179991b41510172f6e4076945e1dd4006caab5ff",
+   "xet_hash": "401deb51c7b15a4104e16d2110ec4aed07a41e0805be14ab2a7a11ecbc8b5750"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00058.parquet",
+   "size": 4837475057,
+   "sha256": "ae6453637dd089f065dc6f82dcd3a272ad60a6fe5d85b8423bdf37de35cf6820",
+   "xet_hash": "31f93628b51e6b37f497696f8332f0f730522321647aeb07889afc981ece0365"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00059.parquet",
+   "size": 4878191892,
+   "sha256": "3b59c4e23a39af81399b25320468b4d749b280fe62e470c64260235762b52c29",
+   "xet_hash": "8685d4fd54e07f3043102ea963815d9ac0fe43bb82edb566d41864d50618e537"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00060.parquet",
+   "size": 4835781913,
+   "sha256": "1cab60e79a463ea162f9d088e66433177874192fd32efa098c136ec1b038500c",
+   "xet_hash": "159d1f5dbc4bca831ab5f2d85d63c56cb8e62aae4d9f17aad69bceb0d5c93d07"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00061.parquet",
+   "size": 4835698216,
+   "sha256": "a52c95e37303cdb93dc90300b1020fa0c4ed235f8915d28f6f41312c9ed33391",
+   "xet_hash": "b1c77a7f606d7262f8eb7f1da8f729542918d5e96740f440bbaf6128cfe9ad52"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00062.parquet",
+   "size": 4836234225,
+   "sha256": "8aa3e855d5b203dd58ba7f2cc39482942f724ee1457dda628b7690babea6a3d9",
+   "xet_hash": "6d211de174a0aa17d25fd9544a2515f3aa6dcff68c6f65c305b11267060c39c8"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00063.parquet",
+   "size": 4839625382,
+   "sha256": "852a877c254a01d2a380a7e7899c6adf0a66c5a226a5c3fbe4687714d6dbdb24",
+   "xet_hash": "2fb27f13a4052a773642f5ee69174f70d5f7216a8b1c348c67864e7742bb7a71"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00064.parquet",
+   "size": 4839589898,
+   "sha256": "e725b372ca4ff374bde19f9e2399f1e4cc765f66d41a049460f7bfbd94df3932",
+   "xet_hash": "3745651e4a5955cd9d8761ea94a7573cb4c6da90b24ba1ef135e026521ac644e"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00065.parquet",
+   "size": 4836310626,
+   "sha256": "f982d9dc2717d019a967e781830d78db12813c9e5121712e4f7a3f5327798b70",
+   "xet_hash": "1d1304008f487080afc42d3959687e3c033cffae050fde1bff6005da368ea83c"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00066.parquet",
+   "size": 4860422258,
+   "sha256": "e56007a6b67581454687b9de452ab3ccf347aec57758719f97f7aa9e66b97e61",
+   "xet_hash": "7f6ac114d20b6c432fca3b04be789de279480b2a7ec957556041ebdbe5c1337c"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00067.parquet",
+   "size": 4841280294,
+   "sha256": "3531e981808e743abcb238cc668d9e5b00f02eac2a4fce29d132bee11cbba4f4",
+   "xet_hash": "52e46f77d5ec256769b0a67787a9851c9498a0d198eeacfa9f74d02cd0a1a03e"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00068.parquet",
+   "size": 4839669744,
+   "sha256": "048de5c5843c86543e4f37f8b12d81fae7331e3234b11899051e2af0bdd89e9b",
+   "xet_hash": "20457153766a621b173998eb6681891a14e8bb827a3fa8daa8e01209cc8b012c"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00069.parquet",
+   "size": 4836506314,
+   "sha256": "d677bdc4f1fe108a0a3f7f9239ed052df2a544e1acbbc6d9035ebd76ed25d740",
+   "xet_hash": "9ff252e0e1dad398962af0009f45b10a3c8f6b0ba27e5f94fce939bc7baea070"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00070.parquet",
+   "size": 4839829878,
+   "sha256": "5081fb0b7c2dac7a6e3eaf1433acec749d1aaf00da7b70fd1d1dcfea9c62c74e",
+   "xet_hash": "ae6aa2055eba2c064d265e7ce8b030e65e7e8647873cf52bcfb7502e17c1c613"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00071.parquet",
+   "size": 4838177058,
+   "sha256": "d4c794158016eab63426ef550dcc5d32ff950ab97bd2c5507e0baf7eb0b0e10c",
+   "xet_hash": "2c36e91ef1f0b3adfccee27eec84777c7f5a6ab71c3ffcf0820d212e14b155f7"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00072.parquet",
+   "size": 4836646979,
+   "sha256": "4ff91a1255633fcac7981b98d5b8c20c2b3a543b7a8a4f75d315adf4b965570f",
+   "xet_hash": "0df1aba6a00619ca8f384d8d30302dc44a171c8c7addaa1e1f12330619b01aaa"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00073.parquet",
+   "size": 4835070852,
+   "sha256": "e1bccf52e7bf2e40767e9ae292fa4adf263018f60d9a2727096a19a23b43b064",
+   "xet_hash": "6e6af85aec8ac5bb352b8382a6e624ba7b43ad812749203d3ff277f1cb512f08"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00074.parquet",
+   "size": 4837036755,
+   "sha256": "ddbae37c7150667207a3c48ef8f0346905289683d9f096ecfc328ceaf49f91c7",
+   "xet_hash": "caf712a7546dfd02f0b156113fc6e4d65e1b8cd50cc3f3c91dd687fbaa6776ae"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00075.parquet",
+   "size": 4841287292,
+   "sha256": "b71f2d7332f5eb2ec7da4a2dfa5f4c9c63f62ff49ed42965ad06476fdcfaf7a2",
+   "xet_hash": "7a8b6fb4f7be8a1612c1e4da2a683c845ab0fa1530288f73413396e8e5033563"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00076.parquet",
+   "size": 4834778242,
+   "sha256": "f0496b86c33ab6dc857aff3c48cefd76789a3aa95c153ae28ad8f61f779867ab",
+   "xet_hash": "848ce69992fa8876c00f1cdfdf01aa2372d1ae168f393c9e64c253e11d778e3e"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00077.parquet",
+   "size": 4834921723,
+   "sha256": "5114fde973f7c73c362d83e92fb28de4562dd4b7a8406a5f5de1b04394c2d8a1",
+   "xet_hash": "6693fa47ddc2b5f085e36bb8e72bad5da0cb31d72054ee9c2678c181ad0f8547"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00078.parquet",
+   "size": 4836021569,
+   "sha256": "e3c64cd21e3a5aec708157f601d4278743539a2cda65f2e13e41c34c7d520cbb",
+   "xet_hash": "6359bbee18646e126c826ea8619c96f3afd119f2b0260a46fc4a3de305158b2a"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00079.parquet",
+   "size": 4834812227,
+   "sha256": "52df2d8d370ca0ab6dbee33224ead7697741752e0d3202c9a4982902670a4a6e",
+   "xet_hash": "4637b4cf6d671a10c599e3970aae3e9c11cb1251e7704435fb69f8c3f6995475"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00080.parquet",
+   "size": 4839078207,
+   "sha256": "8a0a70249289d6fabe3f5e6d730e1b7e6ada636c0d337c23dcce1e0627c8dfdf",
+   "xet_hash": "93abd39ea084f4db1bfbd4dff3a16ef73d91342c0c2e773c374fe5ceda53c9a5"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00081.parquet",
+   "size": 4851477280,
+   "sha256": "db76b5044998b32c3eb9c3024bba6644939663662abeb4a1c9317b854c4211cd",
+   "xet_hash": "77824bba2010bd92cc5b16316a9f2e44237aed93b88dae712539092066cf4e52"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00082.parquet",
+   "size": 4836759099,
+   "sha256": "84d7932cf32567dcfb391ddb5cb27a4c02471e8d0bda3bc2b3f86e5318d60c71",
+   "xet_hash": "303f38fc9f90aaeb7514e20926bd29be36eb72d13923e9dcb7f7a3a4e01070d2"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00083.parquet",
+   "size": 4838901019,
+   "sha256": "07fccbc40d2f31d6193f59ae7e401a414cc89f427daa9d01cc3c9a71ed81e382",
+   "xet_hash": "e74f69035e77a61d4dc13f797412a8262c8afa8dafb368ebbe8ded20d49188ed"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00084.parquet",
+   "size": 4838609115,
+   "sha256": "3d77829c998772d8e3636b2aad011542e7b0e419bb920c50d67c75af5a4dc620",
+   "xet_hash": "831a73cff7958c4e2449613acd3efcf8ff324e28cd14e65ddcc5f130f0520109"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00085.parquet",
+   "size": 4841532262,
+   "sha256": "3254efd043cc1082c785e48ad17e1c0daf52408fd9c94b81ad58c860f7280c78",
+   "xet_hash": "51a8fdb44bbee0bc3efd5ae48d3689d295999e30bd59f9c044482468503050f2"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00086.parquet",
+   "size": 4836533103,
+   "sha256": "15e31a47e9c8ecb1b978c75dc434d163f908c0c79d4a3b08f07f29cf41738c32",
+   "xet_hash": "a46661a0109cba574375a4319d83fd3c8a20054177280548cce6fbcf37fd10e7"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00087.parquet",
+   "size": 4843596686,
+   "sha256": "939a210948113dced0ea35f0700267f2f24ef2f200b49728f722cd097a74545d",
+   "xet_hash": "edcb921e39f23230291bdd26b0fb2fac7e55abdca1a0ba434b200730bba902a6"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00088.parquet",
+   "size": 4839364703,
+   "sha256": "7465847fb75626c7d15c3b16d369c157b2f3b3b53299139acee7674f081586a1",
+   "xet_hash": "400fe90b47c77fbbdc1311059c44caea28d6048a172abd6632ea591537bd2c0a"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00089.parquet",
+   "size": 4837387985,
+   "sha256": "4f600c1698d2812d74f03f8330677d6819ba914092d92b15897320161c0490f2",
+   "xet_hash": "9774bfa0cf2d2f2f58048bbcb7cbb67a46ffc8b53f4c900dbef1968a5dfa11c2"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00090.parquet",
+   "size": 4835843743,
+   "sha256": "3da9d5f1093da4f83ff777a4979056bbdbd433fa6e2aa56be4bbfe70522d1c7e",
+   "xet_hash": "ae5a91c406e9ad33a8c6c11cf8540593b20cef73cde7eb56720b409cc1974d23"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00091.parquet",
+   "size": 4834218064,
+   "sha256": "4b6105d8d7c1e3e92fba2923d5d00847c39519498f3b2cb42c6c1d76beeedd8e",
+   "xet_hash": "6f618b321fbc560668e32dadb25b3c4ae150f7ce77cd259051156fb57f0bf445"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00092.parquet",
+   "size": 4837709588,
+   "sha256": "ebad5ede08936497590b5c2159a11ed9dbb6e122f7df1e1e5a8d3a6327e0ba93",
+   "xet_hash": "1bf2e7df1fc131243a33c54dbdfc529174a4944f1ea6708b6cad5318dff01118"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00093.parquet",
+   "size": 4851746139,
+   "sha256": "9f393ea7d8c178328fe56d8b4e5da7022171cfe08f8bc677bd6e1a5c4f604783",
+   "xet_hash": "dfc208b07ea1c52a6d6ab7585e1b4e56105f2c8434a06cee6f7f28cff327427e"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00094.parquet",
+   "size": 4836890869,
+   "sha256": "e0aedabc73e7abc966dee63db4f7a77f668bf1a15b9ba9ed3e188ad402438e9f",
+   "xet_hash": "bb1f2d4228c0301a52e9c54414d1af260e9c83a05424bc98c438582f439091cf"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00095.parquet",
+   "size": 4836291551,
+   "sha256": "a2484ede898ca8d3a816dae819a52368cdb650d17bd005a3376023426c6addcc",
+   "xet_hash": "911f53df15e33185e8dd7b82563b4a494ac416800e2a2610b1c04dc281613852"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00096.parquet",
+   "size": 4834927965,
+   "sha256": "401564c0b829d2c9bd35740beb51122ede012710eebfa7531da42ce6f72b70cd",
+   "xet_hash": "14aecece00a630b205ce53336e3af37779b21db72937235a03569e090597c7b6"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00097.parquet",
+   "size": 4834717974,
+   "sha256": "9f2a567f30769204475e04184efee254c198f6d84e8a0b7237ee421133d84a1d",
+   "xet_hash": "42b292f18322c41777c1448d5e8059dd68ac52f1e39b8d4b5a90b2d3eb63c698"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00098.parquet",
+   "size": 4842779458,
+   "sha256": "d0830cfed7b332da0ef073e49db1e34184ea264c2f3564f80d0ca4395dd7602d",
+   "xet_hash": "5aadef94f53deaaf599b90040ea56a5630a38c344dda76cfe97765ff2ffd4a44"
+  },
+  {
+   "path": "data/eng_Latn/train/001_00099.parquet",
+   "size": 4838352516,
+   "sha256": "4d0fc9671575d6dc3f72857fab851b368d183718c5bcf5f58cdf63ac5a2ad0ab",
+   "xet_hash": "9934c70d9e2b932fe7d8d9c3f00ccf0aef3bbbc7eaac3a71c0d8fd1f7e818614"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00000.parquet",
+   "size": 4837914618,
+   "sha256": "4f81423ae209e3459796f9d4d3ff1eadb4944b6a3688b9df6f056f179b951841",
+   "xet_hash": "67a29c0f8de7fa9cf1bd90e928c33fa109ce0d47b2f4c70f5ca9f48f0eb3cb66"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00001.parquet",
+   "size": 4834509405,
+   "sha256": "fa3855ed7bba97d05a920e968653a9efad46f85897e0c9b52a4cea633bd1d6c1",
+   "xet_hash": "8c84739b405dbf729bda9aab419af051b8b582ef97ebc0ca0ddcf92a519ed12f"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00002.parquet",
+   "size": 4834663558,
+   "sha256": "107b1de26a5266414e1c2a60323aa35832538ec28ffbf7a8a299d58b6c56f651",
+   "xet_hash": "9374eee12a7fecdcbbd5743928428903fc19b3a322e30aa4beb753a80d510ecc"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00003.parquet",
+   "size": 4833981059,
+   "sha256": "28d4089a6e05aed36c622f38d64ae3d028f218a70f06f7a4e2ae94667eb88645",
+   "xet_hash": "01aa92e7dfe44fd522a1b9daa9d731e7285123be99fc9e007243dbb3ea26ca22"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00004.parquet",
+   "size": 4848765659,
+   "sha256": "82ef982221f54f4728752ec1ec038ec7c96a9dcc8545b2060b9ee0741c93b99c",
+   "xet_hash": "0fb6b5ffa5c6e28c125e3d9d8ec5e527028bca79bd9eb5a846f22a95318526e4"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00005.parquet",
+   "size": 4866328718,
+   "sha256": "55e6a99ca5631bf80c7390790b2c96f76d4356b84fe08e98f5196b0215773aa0",
+   "xet_hash": "447a170a0c7cc7b2352276f86b198b60a96f60be7c5ac8f6d979b19daabcb901"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00006.parquet",
+   "size": 4837780760,
+   "sha256": "0a7b629b1fbec587c8a95ddfc300dfc905c73664cfc214cee81ab799f0adb2a0",
+   "xet_hash": "e494cbe096eb9eb4f740cfbc2603c6841f5eb6a09861e800e78b72c2695207df"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00007.parquet",
+   "size": 4834781663,
+   "sha256": "b3615cac5da085800f4bb39a140d3cce6970abfe1acbad6dc34dbd29db63a49c",
+   "xet_hash": "406e2c67691a6528c27f8fff0abf72db4008467b439f8a11b8f0b78ca01f6088"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00008.parquet",
+   "size": 4840671544,
+   "sha256": "e38fb0071b3fbb8d8cbaa547bdc7f69378cddd9fb35fd88d40771e1d4fa0cbf3",
+   "xet_hash": "ca176f4834ae35827dca1bf16580fd00692a7b2ad29b37717740c3909cd80f4a"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00009.parquet",
+   "size": 4837511754,
+   "sha256": "b385fe9efec3d57f640868686583ddeca9c76caa445dc9086a58a69bacf6c3b3",
+   "xet_hash": "4260f42b5ac1d0e863a0a0a630716bbcaef1a8add1dcc49c6754dd6d34af6fab"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00010.parquet",
+   "size": 4834243264,
+   "sha256": "85d9730af09d59ab6cc9e03c0f4337f1693e7ac63e7cf31bff69e44114f5d8f4",
+   "xet_hash": "1b1ac5889cc86e1b8880c5e5b0a63cbabc096ca0b357750eff0375ffe621ddd3"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00011.parquet",
+   "size": 4837205361,
+   "sha256": "cc41b852ef928cd39bd154747cbff855c8f444d9f25bf5627674d0a2f1daf2ec",
+   "xet_hash": "7204c3bc1f0d20ded1a6598bd3d6cf55c4a5d802a93f936a6b66cc8922bb93d8"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00012.parquet",
+   "size": 4837210922,
+   "sha256": "19ea7a30e6e5b688d6fddbbe73e721f9a05b675010fd10cf30eab631870eab8d",
+   "xet_hash": "6a821446c413704192b604321bb5fa35f05baee73072e5d00838f086959a6ee9"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00013.parquet",
+   "size": 4838250310,
+   "sha256": "7608ccb0a7fbcf924df89b1810a6da6e8c3a99aecd1fee9c652360e8d81167a1",
+   "xet_hash": "1823125dd32b6a29ecfb1e4fc4593c6de07e86d01dd27a70ff3ed796dbc65c87"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00014.parquet",
+   "size": 4838017027,
+   "sha256": "ed626bd59baecf92361010418ddd97ab91ad4bd703b1a542788634f3f0dc1d47",
+   "xet_hash": "99e80e712f3797a5f04ee6b8832d327bcd0258922cf1ba88583bd9a71f107182"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00015.parquet",
+   "size": 4837174312,
+   "sha256": "c9f057a4b97aad55bf805c2ac2cf7492d8baa4ff97ecfa5d3e2cc951cd83f589",
+   "xet_hash": "977277ac01e2318592201ff852c9caf1eaf013d7b8dcf318bcb7e748125c833a"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00016.parquet",
+   "size": 4838981422,
+   "sha256": "1a2a1765730ef07bbec28f43d0b20fe98f3276ae4cf8505df3a4fa2b14e69d66",
+   "xet_hash": "12190d7629d9c204c841bd53c86f1a6edff20dadebf32b6ca9da6dd1c1d9296d"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00017.parquet",
+   "size": 4839522357,
+   "sha256": "91ffbc64e00d92c8ee3a02202a0174113f1f2ea0aab1a61308172f156f1a6e5b",
+   "xet_hash": "f815fca1402b6de5af81fa71f4ca09c0287cce39971dec016a757f26bd9b119d"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00018.parquet",
+   "size": 4839628528,
+   "sha256": "1ddb032c00c8ab45a91b263d5e5910e41d51d847e3c7c7b8deafc3ada8385058",
+   "xet_hash": "773bd4ba923b273113c35c9d90e022358568af32f92210f0617ab82a6ce44f17"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00019.parquet",
+   "size": 4839353692,
+   "sha256": "8dcad530ff99f85735e5594458e760dccc35865d8f72c78828372a8c8e60525c",
+   "xet_hash": "dbc5b6bcb32a6fad6c00bca230c81a0ccb12c8c5842a48c899c870f5da2e094a"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00020.parquet",
+   "size": 4835689679,
+   "sha256": "7d75d42d7f78da493a882fa2bb5d7055e2068cc4652958e247d02eefb3c6eaea",
+   "xet_hash": "43a95ec418a765c664b1f1d93dd9e2e33d7b7d2439677a99c8a19b6ab5704122"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00021.parquet",
+   "size": 4839912071,
+   "sha256": "97c2ca0e14b6f927afc02fafbfffcedb7dc844452c3fb6812a34f24456458352",
+   "xet_hash": "cca78ee2d030429d68e059888a593e740d78b516f7fdcbdba492f97146cc4a99"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00022.parquet",
+   "size": 4834599254,
+   "sha256": "cf2224a39ae4e6e1f97f3eee03612d85d92f59e0460a4154193692b9d7c4482f",
+   "xet_hash": "adb834eed7c50509593cd6388583c9b47b5747843403cde5df614d878e50f824"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00023.parquet",
+   "size": 4848068092,
+   "sha256": "5832be0d0312d3f08a9e56764d5107d5a02c64a81f28c6540e4c0760fa6b326e",
+   "xet_hash": "3ddd5398147de0c8d754013fee4646bf93c029f389276be0f60fdbb3b5f6b8d6"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00024.parquet",
+   "size": 4841217248,
+   "sha256": "f02d0dc1886c47f19c49f32f33eb1a873fa565193c9bc678ebc99ca4cadf2489",
+   "xet_hash": "312acd69cd06776a73bfbebbb1aedd87e9cd48c5a517922c60b082de792c6106"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00025.parquet",
+   "size": 4858471012,
+   "sha256": "4f7ddd2b20c5db2b1c2f2cbb3bd8d20c5024ba6a578a7296475506923b879782",
+   "xet_hash": "93f61b17c5fd2f6e5cc0424bcec247f30204da6ed7547fa64c07715d7a61c3d0"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00026.parquet",
+   "size": 4859028026,
+   "sha256": "14d2fc84a60168c73f90d24c4cfb3108560d12597c5c76438ddd808dcbb2b78b",
+   "xet_hash": "e4c24d57681bbc65a36d5fe06161e4341af05ddfebdb89b49fc589031f42bfd9"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00027.parquet",
+   "size": 4836617266,
+   "sha256": "de65b11c249164939cdc90c56d05b8a2d92f8cc8d79562f99faa6fb01ccd466c",
+   "xet_hash": "bea00f894db3ced1e0346a26c1147218aadce24df5498bb41dd22489865e64d7"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00028.parquet",
+   "size": 4838875018,
+   "sha256": "d215f8ff6ddfe890d13796f09fded93ea2ffdc9fa57cc84e7764d62e04e5a77e",
+   "xet_hash": "099297ba772a5addb2bb308a282611b3974fe938edc3e63462dd4dfc74fe5e31"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00029.parquet",
+   "size": 4842866023,
+   "sha256": "882762c1bd474f40f45a25e739e2c8592b122ad9f4dc67b99855263645732857",
+   "xet_hash": "59646677a780eda15e8c9d5313dc247ae5db4c7b926eb27dabff65fba4e1fbf2"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00030.parquet",
+   "size": 4835239467,
+   "sha256": "41831732700441c085e0051735b92803db912a04ec1f132859aab185bc327a36",
+   "xet_hash": "851aba6a98bf4efa977749ce2d10fc3b6b83d384301c235dceae6a95a95a9385"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00031.parquet",
+   "size": 4866042152,
+   "sha256": "5fd4f43fcd2d4d976186544f3dc03803c4b1a1ff00a7a37071f0d4654e74555d",
+   "xet_hash": "f925c3e35417fd8ce06e3ddeda8878c8867f00bd4454535133b4d672c671b28a"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00032.parquet",
+   "size": 4867917661,
+   "sha256": "6001ee956feb726855e21d5adfd0db7f591001bea8eb1a742cbedb848a3b80a8",
+   "xet_hash": "20f434bd7c58dd119c52071a29583e41a9dfb8fe0f9ec64645e4e053b09b5e84"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00033.parquet",
+   "size": 4848810897,
+   "sha256": "e996ae9228fb2743ff01b0af32f8c8437ae5219f9ff86414520f42bb4402079b",
+   "xet_hash": "66da6a1652b040f97bf35982c0331efea594e6af2889e7761fe0c774faef5b90"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00034.parquet",
+   "size": 4843245322,
+   "sha256": "e7e863c4bc0280186a2f2058eccf091111722911524f4027514547ad209c2954",
+   "xet_hash": "1b1a79c0002c77df49d9377bde10f26f4684eac5647d7e850b84d9727975ec8c"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00035.parquet",
+   "size": 4840867407,
+   "sha256": "ab4a55faf453a03b9ba48882689d2fb39f37062d2d066aeac401560c2a1a0cd8",
+   "xet_hash": "b9a30110cc7ceb1f290f87aa821bcab7d637d92a3054f4c690ae614de9c5e1d1"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00036.parquet",
+   "size": 4848407633,
+   "sha256": "cf4213171c022d22096f959807b1b4397042a5a32a6d5270ee8dfbfe801dc04f",
+   "xet_hash": "76f8dbc56e39af2da7e1a549ea23bf7a9f905b70d8491c68b7f811957d26b765"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00037.parquet",
+   "size": 4838491814,
+   "sha256": "eed6c19bfeef95ab0c2d4a70aae26492665bf80cd6e523bb8ec554feb537010e",
+   "xet_hash": "ebbf6adcffca569e13f7e07ffe7aa43bfb52b676fcbb00efadbc948c9b5a038e"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00038.parquet",
+   "size": 4840358865,
+   "sha256": "3b6f784d475739405ef481a8560e507f6925c9e854d6fcfd7e4a1086896a4cce",
+   "xet_hash": "8ec87becf3565ecec363275c946795978c65dc56a747f52d48ef5288387a8263"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00039.parquet",
+   "size": 4844718787,
+   "sha256": "b1617f95bf67ada23634061e8be9844b3499c5bdd452356ab772df0f190511dc",
+   "xet_hash": "cf191eeb3557488c231c545e8cde1dce75dab43231aa816624e3383cfa6cd009"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00040.parquet",
+   "size": 4847999682,
+   "sha256": "0b8dd545d02ea850248de25d67bee68ec5f52c4dbd45a80e7795640cb23300c9",
+   "xet_hash": "5b1b7b03527e742a9c20fd9f327a673473497a92f8c103dff61fbe38b12e53a6"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00041.parquet",
+   "size": 4843127023,
+   "sha256": "4371eddd0b49f70c2f536191303c72814576647282fc0bc276ab8b8a83d8a5dd",
+   "xet_hash": "4b0879198cce3a50f43a7287804608c47131d8258bc0618cefae4d8fb4ed9253"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00042.parquet",
+   "size": 4836402486,
+   "sha256": "458f5ac337117d0cda86f53b3df7b0431a8514b7f47966dd6f68bcc84d5e31e9",
+   "xet_hash": "23385bd861362f0d5cd4cb05e19f44bec6ee07e28f696fea475e4c2935246512"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00043.parquet",
+   "size": 4857305109,
+   "sha256": "927e5052b7c82755a9c62844c67c06738a23a78ccbfc7d9a23b7367a45048812",
+   "xet_hash": "eceb2a440af79fe9e7f37ff738660af8187cfb1223af78cdf7985de0783b3f2e"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00044.parquet",
+   "size": 4833797295,
+   "sha256": "970f51f8ecb43ef68dc56a43a539153d72311994f4f4634812da03dcfc3f6807",
+   "xet_hash": "7de933e02c0a14717637eed54912e70a14d44a536187804e468335e0f163a626"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00045.parquet",
+   "size": 4846656364,
+   "sha256": "2dc3088adb1fbc0139bfa34203460fca15fb1838b6ddde65cf6671e7b90e8c62",
+   "xet_hash": "c7aa9ab321cafb2f7ed27751be9011445d31ffbfcacfadd900f1ffd607bfd6e0"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00046.parquet",
+   "size": 4849435262,
+   "sha256": "a1a8f8cdc08191fff2b7e6986c6518ef99cbd656f1d0b9b3a97d8edc4d4cc148",
+   "xet_hash": "bcf3efb13da54e0d36d06ae9c80de53e63408d9926eafb355dac4de2b99d1682"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00047.parquet",
+   "size": 4838958515,
+   "sha256": "eead1ba96184fe73799797d5eeeebb9283df4d24525af3361d32b14f24965c97",
+   "xet_hash": "2c1fda889f6e97908773540f0357876182359bbada9b78b40cfc63782adafa2c"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00048.parquet",
+   "size": 4835975583,
+   "sha256": "d8762fcf42cd8fea4bc4357d36e7ae56f30223e2c7a2819d8c54ec73bf978fc6",
+   "xet_hash": "ef47dde84eecdcc183fc375882aa4ce8b2fb650d6495a56fff23bd4f68dd4606"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00049.parquet",
+   "size": 4836472398,
+   "sha256": "ab1d1ede6a476f775b90f2c12a78904cfcc2dd13d3168b5d13a90b20f54bb713",
+   "xet_hash": "8bc6edda4a1257ba3b737b90d72532904c11226efaa2909099e0f7dfe9268979"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00050.parquet",
+   "size": 4848078118,
+   "sha256": "57ae7fba1130f2b67a8191faa71ca65af66c28f3f5525fadbffc24122ff1aa5a",
+   "xet_hash": "42e2855b28789041fce8ea624c285ef8dcc9653b5b2e2d1293c49bad68243421"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00051.parquet",
+   "size": 4862532841,
+   "sha256": "ebcd4e20f835ecdc22d1390cc710b5e108819fb03689ae15d6f89e2f6e65762e",
+   "xet_hash": "3ee1cfa573f798060341cebb951bd56aa3c9338abb7e83484f14a4d717bf14c4"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00052.parquet",
+   "size": 4836418450,
+   "sha256": "b5b0f7eb4c422c5086fe90114108da7d9766920a6c2878df0c818674c14e23dc",
+   "xet_hash": "2bc9b2d92703769ff954976c0c78b879040b194cf8933001cbebe60fb024265e"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00053.parquet",
+   "size": 4834351582,
+   "sha256": "aea26289d193f4d430d4e606882c20f706331c352a4dd72dff4772a4e5a118a3",
+   "xet_hash": "bb7ec6ae4f3fa4bb7413f14034b9ee96f9d0fc17adf1f1bf1bb3a92ec90ec57d"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00054.parquet",
+   "size": 4846150988,
+   "sha256": "56f451162f3e900791e707a0dff25d19416423aa23f3d6c1233d70749949160a",
+   "xet_hash": "b1f1c3f6d9690d2020d33b3008333c457eca9d61b0c9389759a52e98d3397d74"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00055.parquet",
+   "size": 4874493788,
+   "sha256": "d8bb69dd683899737f8a86cd7012c0e04c32d65a79e18c413edbf98e42e2c6cd",
+   "xet_hash": "3e1f0bb8c9a0526ea7b38e8458e7ec635f638bbd1fc17025452e5952158e66ab"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00056.parquet",
+   "size": 4856828777,
+   "sha256": "90e0b1ae402738aa3088938e85da6ae376c3946d503ad284f708d58e5d1844af",
+   "xet_hash": "b68bdb18ba966ccc0dcd5a3fa65b8a16729e9da21e737e7e3e341c1d11d8976e"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00057.parquet",
+   "size": 4843675326,
+   "sha256": "a9955c0db6a18d7076703cfb3f58456cd7b97bf620c7f94dc4b58169b31edb6c",
+   "xet_hash": "b485f593220f5ab99f6b736218aaedff756d779b2eb7344c66e3af1f58dd36ab"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00058.parquet",
+   "size": 4849259371,
+   "sha256": "d67844169c412e94ad0b8c308ad7d9416df09064177653fe30079a8494fe2bbd",
+   "xet_hash": "3a0756d05683661b0ceb32d3eac191e8d1903a23ba0a2a5392d98d434d94a1ba"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00059.parquet",
+   "size": 4844986567,
+   "sha256": "828fe2563e60e9962de00d60b510bc434a64a080d1c57d2d272717b98ee19dad",
+   "xet_hash": "800810b97acb604d7d01475bd27ac0a3e307201821a828e578faf46021fea368"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00060.parquet",
+   "size": 4835927217,
+   "sha256": "b456224c71382012a4fbcdfd0009f84a424bfa34a09058887c037445bdb8946a",
+   "xet_hash": "f6122b1ea1114c3343816b50a2525b3331aff3e97c0942329bef84a005eafe7c"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00061.parquet",
+   "size": 4839034974,
+   "sha256": "69acf9ef20230aa020151d451e541ec1977fe68acd90d84795854936b1f6c46d",
+   "xet_hash": "3ac743160fded7178aef6144ff2b054b018140ed214d6d655ce63c8e9bc7119d"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00062.parquet",
+   "size": 4835529817,
+   "sha256": "c64d9e70efe3fa4f2c2c154ff02924b1a6efe8f99d4bf4d2ff97a998157ee070",
+   "xet_hash": "71e1dedc733035fec3603acbf54c39ba2863560961a0423cd6d77d429a68fdcd"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00063.parquet",
+   "size": 4837651925,
+   "sha256": "a09ff71060ff4447af2961517b578c20554d45acd1845251b6e4506c6bb42d44",
+   "xet_hash": "a719e72fb4fbc8c238bbc1b0e4188d3baf1485c4d588d0522acfce686be9f0a9"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00064.parquet",
+   "size": 4835739499,
+   "sha256": "b8bd7c93ba0c38efd90acace87429fdc789dd964ebde6a8d6edf6cb99c71c3c7",
+   "xet_hash": "badcf40488a089a70dfd6a3f43275cc7deb3875e8d1ce7f4a27e390b5131d0e4"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00065.parquet",
+   "size": 4836866362,
+   "sha256": "f89949aa1a834c7e2abd216965b6ae189745dc5d6d3914c079d53b1db6cb2fb0",
+   "xet_hash": "27fe5fdaf53acb6c74761f78a2d9a4e28715ca810a9675e70d3cd751e3a8a850"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00066.parquet",
+   "size": 4837036363,
+   "sha256": "0e5f26f391d8471a1d4e577fc8a962e64969de22d58bda019511e8dc280c6bec",
+   "xet_hash": "a1431774d89e58980ff68d2da0058fc89131682058e19d3cf751ffaafb6e4492"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00067.parquet",
+   "size": 4837577573,
+   "sha256": "dc2ad3da368e9fb304d86a7ea8c4ce987a3eb72157611e7faf3fdf7fae594659",
+   "xet_hash": "81afa862feefcfd706bc42a7631c03d8a5cbf038852a78d5d3fe6af31ec89787"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00068.parquet",
+   "size": 4850220236,
+   "sha256": "b9f52ac3c4524f628e8f45d60574b6868ee90bd3acd3088ff72c8297affbdb0a",
+   "xet_hash": "366085d43079e957b174077e7cc52ff32a6e9f111b0f06a8480e4babad36111d"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00069.parquet",
+   "size": 4849775708,
+   "sha256": "7714a17bc1fb687661fbfdd0569c49c82680b02842850e34d9fe34c9d7e8c3d3",
+   "xet_hash": "01d3bace07624ef24a8e8935d0693ced83ccd3056c4606bac301f6c8e3be9708"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00070.parquet",
+   "size": 4838397700,
+   "sha256": "a4ccc6873c75941bfd96ca8cbbbe3aa84ae81ae85fd76182f264898c37fca181",
+   "xet_hash": "94be9408e33f9f50609c268ea116dea4f856bd6035dd08ce7b03fbd83450b3a9"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00071.parquet",
+   "size": 4840865856,
+   "sha256": "6ba42170ad1cb849d0e09bf3a07e794053100aceab6f2fcf107e3818b8970880",
+   "xet_hash": "ded845f95dcaa4a5fbbab3ac45922a579b41c37de133fc81b8575c44b47a46a3"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00072.parquet",
+   "size": 4845727940,
+   "sha256": "4a70717cf2f360d8fca4b69786af2c803e930b1364fb8cb9c3a4fefaf61c9599",
+   "xet_hash": "c02e038c1167ec69140bbcd7a5b31e842c41a849148b6da8b8bd2eef22839ff6"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00073.parquet",
+   "size": 4839863749,
+   "sha256": "688174a2ef5f7779fcfd25a0361b54126be6c6de5dc873d096ea6459bf839f82",
+   "xet_hash": "de86ecd69c17a98ea8c0e8a33611af7153f9427ff6be98576d34cf02ba6e22b7"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00074.parquet",
+   "size": 4836440580,
+   "sha256": "8df6df46d2733bacbdcbf46757bdf37fd2b6212a2c56a1d7bada3d689ebca239",
+   "xet_hash": "d170e254284d75b451b99ff4c9ff5c6b7975250b51807eabd16ce12f950f5604"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00075.parquet",
+   "size": 4856279879,
+   "sha256": "8a7cabc27de880c957ac172d089e14eef97ddde346654fa3b7609683f93ac7a3",
+   "xet_hash": "08b90e106298cacccf9648ecb9ea996565101bf3e275e4e59b43159d62d1bfda"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00076.parquet",
+   "size": 4833919333,
+   "sha256": "858a48955489c02cdaeb35468112e111c5645d0cd82344f0ac8b2b2cfbb90fe3",
+   "xet_hash": "b830bf7684887cf8cee69d0515aa6961c8f9102328e0024f8000dfbf4a139ba8"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00077.parquet",
+   "size": 4858702063,
+   "sha256": "25ca3a4c625fc9b8842102480855c4cde5cf0c9b92cb7d6a1675c7e8f180eaf4",
+   "xet_hash": "c202d71c16ff998d8a2d03c3bcdc0aee04c1379daa031f9ba419c37fd88ee5d3"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00078.parquet",
+   "size": 4838659380,
+   "sha256": "9bb97718fb72f1e72688845b47102e105972d97ec7571ad44d08f8ce307e20f4",
+   "xet_hash": "a43f44df9f24d9f67f4062d40efa34492f7a300f6dfe6c88b45e7e11c4fa3ade"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00079.parquet",
+   "size": 4866810296,
+   "sha256": "af091df8246140a8d38eb74822d53766b1733f9e98a584f7a6c93abf6a57a06b",
+   "xet_hash": "3477671b109d3f67720538dff77f4eb143740c4097be441219e88ad25915a276"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00080.parquet",
+   "size": 4834077846,
+   "sha256": "f0e0dc8f65f7441e4da2f22050bb45975a3b77c4f5f8bf9d75ee4919dd67ed7e",
+   "xet_hash": "ce14e41c959aa005d672eba38abfebc59b0f41a03bece4651df7bbc40e3e26c8"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00081.parquet",
+   "size": 4869836798,
+   "sha256": "44eef39bd6530950b4d56abb2b122c16c6aaabf65da136a5b90491aa9644e474",
+   "xet_hash": "c101564f63af71f1aa8c96453fc67c467e7889127816516758f01b5b6c486713"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00082.parquet",
+   "size": 4838449322,
+   "sha256": "0c9e49b37ada743cfdbdfdf93e706795b4406f57383ec45b6f26975f7e777fd0",
+   "xet_hash": "3bce4d925c4f585c278164f07703e014ea35296842289544fd4083da62a545bb"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00083.parquet",
+   "size": 4839674143,
+   "sha256": "edca59b87d9329a481356367a5ddce4c2f3578f28543bac88d2386c29cd015f3",
+   "xet_hash": "2ff8a2524c0167e3fa89ce31fc6c9106a2a7f3f59536a636cd3a26a2813fab37"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00084.parquet",
+   "size": 4838101010,
+   "sha256": "722f39f21ed65188039d79134828fd11cf3c7848f3aecbf2650d3938d5e0aa83",
+   "xet_hash": "4253f18a0e80f2cbf0adda82b450631e84ca675b82be65fc66c36cb83e677334"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00085.parquet",
+   "size": 4853253132,
+   "sha256": "f62e0d58c70c96015526109956972ee3556e5f8e9e914121f241c88f08f47877",
+   "xet_hash": "10a9bd28980fdeac2e8b720333dbf5f334202fa77391f4b3d1550de5baa522ed"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00086.parquet",
+   "size": 4851412359,
+   "sha256": "c6c9580e02887a37664b589bc4821500cc13fa0b38b5ae2e56d49ec58526c3f8",
+   "xet_hash": "e04ba119cc04a7415894c2c36d8b2864a310cbcae51dd77ae2f576bf9ec21dff"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00087.parquet",
+   "size": 4836112595,
+   "sha256": "cd2159205dc0277b326c2dfc04ffc4a495a34e9e2b7b64bcd645d6ceb00304f1",
+   "xet_hash": "51d86914aa610ed1e137f200e0b871299d303110aaccf7bd3b3c90109a26c56c"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00088.parquet",
+   "size": 4838012254,
+   "sha256": "6b74831b5879a6ef40365166921724ca7bba26db5c104f0b0f85b30598cb4851",
+   "xet_hash": "89ce4e41e6f43fd5550835aa7065a6fecb6e8f87d72267e475867cf983045a93"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00089.parquet",
+   "size": 4837853015,
+   "sha256": "bd7b6822564f8b661506bdd18aa6b3ecd0a7e0030188c24158f9f0f556187911",
+   "xet_hash": "ef131afa31fd59f5ac82f72c118ebba5c22944dcd87d2fef8b8c95ac7a414036"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00090.parquet",
+   "size": 4838074474,
+   "sha256": "eb36c49fa0b30e29e8d5b73180e0c85d971889f32192d4bade8e26a75c059d0c",
+   "xet_hash": "895790d84ce1202fd7756e87455effa37bcc2e841343b5d81defda7309c67658"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00091.parquet",
+   "size": 4856380299,
+   "sha256": "1cef2cb8db05c36672958d9b855ae9140e90a2f1def51ba048a876581a164848",
+   "xet_hash": "8edc9e8fd42325ffb221cd5011cf923978e1e3e75df90dd058b8eec1dede8ed4"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00092.parquet",
+   "size": 4874999380,
+   "sha256": "b3afe5e6da8526731a067037f7f97abf50b273fa77fe8271f6661ab3e630cd2e",
+   "xet_hash": "dbce017e6ab06ea7edb12a208f682d14dc3c4bf032f9f37aa85c2959cd0e6baf"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00093.parquet",
+   "size": 4842635673,
+   "sha256": "0ebbecd57de96a53924814a8415314cb9c08bff8b72eff6d31a7f5914bb63b25",
+   "xet_hash": "78a2438bc4cddb661a5f97f39ed291d269aad5508a01027290f78e1eb25fda2d"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00094.parquet",
+   "size": 4837183240,
+   "sha256": "f57bfde0fe3270e634d73aee288c2e14f0dc193a10e07d97905b9ced2aab81bb",
+   "xet_hash": "f8425d631f7c6a333fe337f4a09967575788b944dc513b5013321b5ed92db274"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00095.parquet",
+   "size": 4836442796,
+   "sha256": "01575d1e60e5b6c706c0676e666ea53ae1d3bc26f2117af6588bfb1284f1e89b",
+   "xet_hash": "e8bf4d2145333a304023c143c89f8cb5e9265f33653436661b5e3f0a5c5fd010"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00096.parquet",
+   "size": 4837110280,
+   "sha256": "355f7e1571020b2d4a54a2123e996025f70dfcd0fc25da3a73cd8315beef6e79",
+   "xet_hash": "b55ebc0400b9932d5b28a17d4d22a986b6571463abd19056248242d91110ed43"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00097.parquet",
+   "size": 4836716019,
+   "sha256": "6009e1969eabbb8e8d8431c32d5ac876f0d2a0c7cbd7c4391054cfd0ae72ea0e",
+   "xet_hash": "6ada5ba6238a3586376ff117987999a0439d1c972158442fd595bcab4d0a817e"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00098.parquet",
+   "size": 4835931144,
+   "sha256": "53d99284af482703abc5a93a9af659d91bc72eef07383bf754c62b55c9a4af9b",
+   "xet_hash": "d8afce920973d545eeda584016a2fbd3391f9cf29b59cbb376aad4ebcc48f6ea"
+  },
+  {
+   "path": "data/eng_Latn/train/002_00099.parquet",
+   "size": 4835866435,
+   "sha256": "0bd60e4cc8ed5f8dc0d9cc99ceb9f3a0c731b3781cb0fff7b9a4cfebfef7091b",
+   "xet_hash": "2244a9de0fe972e0d8d23992b022d57c42963a0a58835eb3dfbea8bf512cced1"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00000.parquet",
+   "size": 4839215734,
+   "sha256": "3d918c3699e3b13681cf6a53594ddf3afee8ad6317f36d2a535b2c75089a28a3",
+   "xet_hash": "c004b434c932a9523b7f67669deed3ce0e922e4970dcb86fbbd00271acd02432"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00001.parquet",
+   "size": 4841154228,
+   "sha256": "ff4ed91563785a1545dc53dae9c5362b04c473fced82bbb9df3d3ae1be079e43",
+   "xet_hash": "8f19257ef82094de20c95276215a4b247fa05a53137a88bb7f14eae03319a3e3"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00002.parquet",
+   "size": 4839148290,
+   "sha256": "0482f4448afcdee6fdb931368f58cae977b344ba01944bf6342c2e8a1468a716",
+   "xet_hash": "8b0f223d051600e652d795f413d06125b49e89d9f79f4a885c2dd35f57ae3931"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00003.parquet",
+   "size": 4841739723,
+   "sha256": "54f417e187c686a524e51a0d72c6e2bbae72164f2b0a958ce9dc7b24aa54e702",
+   "xet_hash": "58080d176392ac5a843a18cedfaa7a3c4b19804ce46105bf1cc18d125215eda3"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00004.parquet",
+   "size": 4851824728,
+   "sha256": "6848380f0c301710828a238ed851ef3c24b89b470d5745184fcbb39b5eca56e0",
+   "xet_hash": "bea76cedfdb1dad67f54460c16a6584e3304e6abde4456be8c4cb2d61e402629"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00005.parquet",
+   "size": 4849632567,
+   "sha256": "72717b58472bb85f13ce32180d91cd11bd7f703358b9a5396f047f5c45b658e5",
+   "xet_hash": "a0742476d145d6d3fda76d949c03754cd9ca02ed1f1f7ed81bb33647eec14ae6"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00006.parquet",
+   "size": 4842151630,
+   "sha256": "71cbab240175d58833055103b4640026cfd3f6708ab819af2545e9629603caa3",
+   "xet_hash": "a581b0479f6f6c746d05c2c75b3c72ecb96285a824a824544241b01cc1a93224"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00007.parquet",
+   "size": 4835488546,
+   "sha256": "2a2a253d66393507b47a09f8861a57c380d4ed1e214428af935c2edfa3545832",
+   "xet_hash": "e31fee5acbd66b7f35e82062900fbbed9700d55234fe7a00cff25c637e98fb22"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00008.parquet",
+   "size": 4846876814,
+   "sha256": "533cb8f0387b587d8a2a728da5000a00c24633c7c6360a3acee19fe773af5903",
+   "xet_hash": "a24a5fc53ab395464563bca187b9cb945497b05fb13c5dec22d73d54cac500ca"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00009.parquet",
+   "size": 4839149397,
+   "sha256": "e3e1a34934c7b054ba1d9af5682786c5c0d6edc7d0abd4ad83c384b04064751e",
+   "xet_hash": "5ea298a7f18b3713466fc5a35221012a15287b77f8180c8a48b268e487247093"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00010.parquet",
+   "size": 4839966531,
+   "sha256": "25f78842c51aea2819f40e47d8df7713ee51ce0b8d83bac8af4a8a0695445b85",
+   "xet_hash": "21fe44ca39289fbab111f5b555981318fbbca16196840ec4e284e40108b4a739"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00011.parquet",
+   "size": 4835422201,
+   "sha256": "8acd978357f055e3ee31f4b7329e1911eb58e0ebacd4f47aa1072e07275e4861",
+   "xet_hash": "fa503b9df9a43ddde1f9a7654578995584d1d0bede3e1affa393d633f27db335"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00012.parquet",
+   "size": 4838790250,
+   "sha256": "44063bd699fdd315b71facfd091b4f309016345a5b7bcb6e44feb03aa3a3e254",
+   "xet_hash": "68f158f59c0b4d5119d4493350cf169b5a9edc4f201a07a84c45ed09d04b7aba"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00013.parquet",
+   "size": 4868943607,
+   "sha256": "52ecc0afc72f548b15ee8c067eabd1179b16ae77748bec84bba3d267e6c77219",
+   "xet_hash": "6a99f10da9df38d1f3b25f86a637031f617883c1d2c632488fe431004531e780"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00014.parquet",
+   "size": 4839435426,
+   "sha256": "2b4dca81df8670fc483d567395e2ff01942477104705ff1db7f61d3391250c2f",
+   "xet_hash": "bf22da70edd181bb5d0c909814e8fbdea24d817bc170eeeee0ed213bd6f11872"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00015.parquet",
+   "size": 4852915811,
+   "sha256": "f162620ecad741406407c2e92401e0d931dde20c417977b6f4569bf033c0becb",
+   "xet_hash": "e3261643f35d0a3fef9a79474d908082e40624e951339050d2e8894f0822c353"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00016.parquet",
+   "size": 4837796242,
+   "sha256": "e06a41a9353fe9e55a8a90e453dce15fdabef84b6d72124e9a2e99ec349be135",
+   "xet_hash": "b49a1030d2e5fc1f8d0134d69f362c1f0d2e51e8796068beececa12861c45070"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00017.parquet",
+   "size": 4856018958,
+   "sha256": "04b917e79cecc429f5953dcb13b8a963452706fa93de9a014badd0ebc3f39206",
+   "xet_hash": "a7608397200412354a349674f1fc83caf12e6a880b9d5a282a753ab8c7903e42"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00018.parquet",
+   "size": 4836390508,
+   "sha256": "38ce5043bad2f1a3a0866bd41e4a6d9fb71611479e255ec1e09661621d940801",
+   "xet_hash": "f550afe51fb305ecf6182910ec17dc45db0d5a7aafa301ee5ac4967a533e76ee"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00019.parquet",
+   "size": 4842838129,
+   "sha256": "2b231494679d3b19fb2e77844af3f90d1cd51e752103de5bc7ad53284029862d",
+   "xet_hash": "93840027bc5ee4e3f058196405c623d8972ff94518ca384a18b9ea093aab23ed"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00020.parquet",
+   "size": 4837972230,
+   "sha256": "cae182661d8e5beafcd09e721fd37ab58ab1bbe6dd64ee9ecab84802408d3eb6",
+   "xet_hash": "bb9c5309c8f02a4688167903206d5ce5241401f7a2a6991cfdfa5eeab76c3725"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00021.parquet",
+   "size": 4839229777,
+   "sha256": "bb37eb2fb9649940dd1e1832935ed8fcf964326d768a6a16b7340119068fb270",
+   "xet_hash": "fda1d2d39a69e345b9f148db6c20c87a9f92c7859e97eb7b3850e4a7f6602dad"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00022.parquet",
+   "size": 4896589186,
+   "sha256": "8bd8f4cd7b9b9a78693c4a5fe76331f3688ae3587b64a3c04f73096cbab91dd5",
+   "xet_hash": "2707f2ba14cce9b1d76c6e3450da470635def2a53bf36af93aad86a90c112449"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00023.parquet",
+   "size": 4844273075,
+   "sha256": "796b41849e27468a7cd2efb183121112d6d2d9b0877b0cfbedcc0216ae8cf904",
+   "xet_hash": "1fad3ce0da5459ac4b4ead12a07af5b0420ae015c292044248551b71325b6d82"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00024.parquet",
+   "size": 4855118019,
+   "sha256": "a20a276c0402f95d885a5fde49eae0c61611671b79c12ac519c30df1e0d83a7b",
+   "xet_hash": "55faee393c2fc60f5b01fa8bc0a0a5952796ea77fdb5874f4a93511a6b8f3923"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00025.parquet",
+   "size": 4837253317,
+   "sha256": "8fcacbf30614230c9cb6dc734f43c9bfa99817f837fd3108d679748ee4495288",
+   "xet_hash": "07807f7274979a820446b9cff30c1c24fcaaf33522020c750175507df9cfd3ab"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00026.parquet",
+   "size": 4839087182,
+   "sha256": "64d75e752e88570fbb45d1feef24b1f9785cf7d4d14fae1a43d298b79e4c9dc4",
+   "xet_hash": "640d7b750aefdf7f94d6ccf04e65d80d079a320c26bd62dd4516657e68080584"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00027.parquet",
+   "size": 4837659259,
+   "sha256": "f4a21750250f59024040a6f59f969b8ab29047193bc9791766e81f70d4fc7772",
+   "xet_hash": "cdc3caedb4649961a7da26193d727a2d2f7c6a7b901851b235ba97fc791827ab"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00028.parquet",
+   "size": 4846591008,
+   "sha256": "dfecec3387a94016f2bf1567f10a862af9b8efcf618345ccf80453cfa367efc6",
+   "xet_hash": "e04adc39f0dfb1069ecbe40a05afc78216a975c334594f18e3626506a0805ce1"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00029.parquet",
+   "size": 4835360577,
+   "sha256": "4f6beb9237555a0d17b8d222969ddcea39f12fd90a6bdedf4481004cd129810f",
+   "xet_hash": "adc61113d00dc99dfb69bb3c18ace0c013f70c045fbf88452972aee61ca02b9f"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00030.parquet",
+   "size": 4835588392,
+   "sha256": "d8b2fb28d112a89df2fee3cb5611654394a1229c2a0955938c90abcb0ace172b",
+   "xet_hash": "6e850345fce709fb06b262b48280ee940b0dbf42debdfbf361811f6f724f330d"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00031.parquet",
+   "size": 4836288887,
+   "sha256": "cd390383b4255169736db8928e7281b4e190f829ce51142096782ca4da93625c",
+   "xet_hash": "f9cb956a35bc018befb1a8ad1265b365336a159fbe22ee78f4fbf6e5c5d44b4b"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00032.parquet",
+   "size": 4839237964,
+   "sha256": "36a620be26b81a59ee9794dd1d6de467c5abf04490ee2a106761456763123b5d",
+   "xet_hash": "b31240425bc0a8636e8d7ef936a77ab858c54446f3052ae575b28757cedba01a"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00033.parquet",
+   "size": 4837690025,
+   "sha256": "f62ebb2d3203ad45241f9ca75c32ad3e74c0f64f88f6d7a601d6e305b91bfc42",
+   "xet_hash": "e92b17b98ada31fb8f765e2275596db23dbf15f6558314373cde9b60259741eb"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00034.parquet",
+   "size": 4857313392,
+   "sha256": "3a114318e9dcd1c01ea3eb54f3bdf7bd0387fa6c57928563ad31cc0d936bb094",
+   "xet_hash": "979d4b68d71b0083d2ff1dcca8a6af8460f1f926bf07f5a2cf6ff14d40cacbf1"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00035.parquet",
+   "size": 4842120586,
+   "sha256": "98faf15c305058f39bd078600e45ed94bb31bebf7890616f9dc00b39aed1fbb2",
+   "xet_hash": "f0e6f1c3514ae9f9d832f4ec19ceedff84bd860628b046826bcc52eb79b8be11"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00036.parquet",
+   "size": 4862888962,
+   "sha256": "5361a76a81592b774cde3e49752b957491ecd2cc6030a5fb615f835cca9288b9",
+   "xet_hash": "a1f3514e41436371075c2defcb16caec7689f8f9ff09490cb4b0dbb42bb13934"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00037.parquet",
+   "size": 4866873501,
+   "sha256": "be76d31a7731841ca3925715a8225c0f49540ce245e2634cce99f23e97706e1f",
+   "xet_hash": "88678938dbe244f920e311d5a3ceaadf9b214a4d7df413b77408ed81a11be8ee"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00038.parquet",
+   "size": 4836101845,
+   "sha256": "ce84f8c492bb0dabccb5184c111a61e1b18f4f8e9a7411260e953eb668b47549",
+   "xet_hash": "a9fdf585797ef31ea806fb79ca5a7c84cd15b6c4bdeada72af280c056b058fcf"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00039.parquet",
+   "size": 4843729246,
+   "sha256": "c785eed2f157b58da90ccd8b243738bcf3c51e1e1f3dcba3cc306a82d6a8b8fd",
+   "xet_hash": "cace10382f7f2d58729babb3c9bd7d70a56baa1a06cd1301440258fda50b6757"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00040.parquet",
+   "size": 4835992984,
+   "sha256": "38925512db531398bc5737421601954adedb19339fd7ce9ff81257659a9659d2",
+   "xet_hash": "029bc7cad9de500808fbcb9f16c578e40a8fe19a3c5c15dce29f9dcb6d954933"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00041.parquet",
+   "size": 4836985530,
+   "sha256": "5741e5d84f25339974fe8056ac3a55fddc46b372b60d80cd6912fdd83fb670a5",
+   "xet_hash": "3f34a62336bac80eeb1a587fe9bce4fe0f5348571f5550a64f76d67134fe6b63"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00042.parquet",
+   "size": 4853156590,
+   "sha256": "77d9a08434983108c696c849c7097f0423b2fd5294b5624dc820368818999897",
+   "xet_hash": "ede4dd675068d060eb40eb88ae0ddc3fad326af18a3e7f818ed8ef476d69720d"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00043.parquet",
+   "size": 4854643219,
+   "sha256": "66d4013ee16d2a67355f9b84cd6b0ec67fdb69bd000b23e610714f6f5e359e7c",
+   "xet_hash": "b29a371241e71d2a679d8d51cd1e7ad30d4ccba2ecead750735cd8eb162309bb"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00044.parquet",
+   "size": 4834491379,
+   "sha256": "f63865284b98dc0a99fd94a3a5c95fb4f9e3d3ed9cbcbc57f6fb6954f7586303",
+   "xet_hash": "4f5b6406b423aadd17a620d621685bf4a6a094e72ccbe1795ae9564253f6abb3"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00045.parquet",
+   "size": 4835897288,
+   "sha256": "e89e0f568a6600175ed2e31fbcdfbe62e5d1ec6a3b3166c401151c25dc94d693",
+   "xet_hash": "2609ede43133a141f18547b0f4a58ae4fa54f062a774bc718feb4cbac8e51386"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00046.parquet",
+   "size": 4851212428,
+   "sha256": "4f1cc0993d5a22cf4d34441a9e6fced59b8fda712b470c07f4c81bb5e7388b95",
+   "xet_hash": "51253282a7b67466b082bb06faebb1de251828574f4a2d2c4c81ddfae63f97f3"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00047.parquet",
+   "size": 4857314132,
+   "sha256": "e1b433b172af12855e3456127d5a64d2491a07a0b2849af6e15acbfdd1f66f7c",
+   "xet_hash": "d165137abe85524e4cf09123c8655f1535c861a9c4fd7ccbaa419f2428026453"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00048.parquet",
+   "size": 4837419071,
+   "sha256": "2e04970c97b05b82a6640e825afd1ff0f6073f3d0c1f4e545747ad3fd31c461e",
+   "xet_hash": "ca52ddf6763ede3996572b5e4a3c22495fa515c52b2f4e167263e423efca271c"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00049.parquet",
+   "size": 4835535295,
+   "sha256": "1065904fb7c174d9b5acf1cd4f31f048a8f50ef92d454b0c9c1966bd9d37adf0",
+   "xet_hash": "992f9993b8eba4f5aab7f31d726afc2363a424c0e4554d3702765e6350fb5423"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00050.parquet",
+   "size": 4837015191,
+   "sha256": "f553d2d653f28ca7c551af307f15237ebda48885b17ab9f58093821b2dd2e7eb",
+   "xet_hash": "c32dbccc494b7f5e885286851a07431c48f3e8debc3a7d4b54a3ca108b622a43"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00051.parquet",
+   "size": 4839253232,
+   "sha256": "c17e4104424fc3ae996597261b73b340847e391774b7913209b09eb46f7d840c",
+   "xet_hash": "12709ccb39175314f67df4e3d4eafab00426b4c41db6451f7f4d48a616062721"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00052.parquet",
+   "size": 4860301754,
+   "sha256": "f087e89bef7f2280f11037e047154007bb901f00aa559badd729551543991a23",
+   "xet_hash": "2ce62159771e1fec056b3a66ac666bf38cee857103a22da15bcd83fa1e81039c"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00053.parquet",
+   "size": 4848355354,
+   "sha256": "b7b72bc564d02b005f95312e82e176b25195470104f586add4ef3ec41d304e06",
+   "xet_hash": "94320038d57cb05445b4b9e094b491b9faca339fa81c93957fb26b3f7ce4e228"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00054.parquet",
+   "size": 4838737319,
+   "sha256": "0f8853c562d0e4db35797dbc116a0e9cf030451a6690fcddee8cdec875f961ec",
+   "xet_hash": "1582418752016218c49bf9982be1f71c0b49dd30837a18beaa58f9b0f023d51e"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00055.parquet",
+   "size": 4841422085,
+   "sha256": "f3bed930d3245d7fd0b5c4ba26987a80ce6bd6a8a7b2d87da035e34248e530ad",
+   "xet_hash": "e73dd24f6c00023d2e37974de6bc2a4f5dcf3964cd38e087eedfc3855bb1e62f"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00056.parquet",
+   "size": 4836996310,
+   "sha256": "089b11fbefbe69281521b3972f34bafb9a6eeb8d11d6b0bb5c2ad6142866a124",
+   "xet_hash": "0432ceb3ab05e168260f59bd8426f8657ce0b9e05e4e88dcf67cd2cf0d1aba89"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00057.parquet",
+   "size": 4838364141,
+   "sha256": "b9bdddf0c066af272642d0bc2945c00a34611134e1fe5025c46b8b4956c663b2",
+   "xet_hash": "f9d0ee0d9196063d057b1615dd4fcf491e3ca88fceaf8ef5b217af798fd6d9ef"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00058.parquet",
+   "size": 4834606050,
+   "sha256": "d1dcba65253586e7a806b8333ebc68072790b392150145ca4eaba8a4dc169d80",
+   "xet_hash": "01171da43326d7be9e315ef8a9912f0d954db956e1d6120660824feeacfcbd93"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00059.parquet",
+   "size": 4838698321,
+   "sha256": "02d2cdad7cda50d63995030c3434a2d3a5f50623923d5f80e16b8570fbe74402",
+   "xet_hash": "a09ecaf34039b5133631574e897ea4d59feb65df4eccb2ef8eeb2847e8af743d"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00060.parquet",
+   "size": 4866974989,
+   "sha256": "a99898d2382bd44c78c9916ff40719e9c415b065ffb8de21f0b99eb235fe8a6c",
+   "xet_hash": "867b1d113c92d690933c8ccff232071313892e8df0d6e4a514cc2d1825329c16"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00061.parquet",
+   "size": 4860677828,
+   "sha256": "2b3c392156010f17240cd0e9c0e68ff6d21f90ff4f5ae80d759dc0179f4d6c25",
+   "xet_hash": "fde9170e29542dda409b53186b069c535740ac333992bf36faf4aeccbf75a2ba"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00062.parquet",
+   "size": 4862715743,
+   "sha256": "6a7c60ee06fb285a261af512402519f2c8d93a1ae75c26eef58e176fd0d58586",
+   "xet_hash": "a3596e9b2c6de9e235836f8bf49f150db2119cfe5ccc4702c52dbcef53563bdf"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00063.parquet",
+   "size": 4837721117,
+   "sha256": "5944f46f2e61132fdb489ad345393dfc805812980c2d3d517c8a66bfd49fab4f",
+   "xet_hash": "7f7ba78b8ef285a64be2d8293cb7b9feaae91299db471d16c6c940f88b7861a2"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00064.parquet",
+   "size": 4846666997,
+   "sha256": "bd631a5d0f8cfe57d75893f2a03d90dc3dd4708832cf8391fcbbb8372ae12d7c",
+   "xet_hash": "82f3c3ff6b7e83bd084bd2c90b0141e7d4b6ec3430d658d2164b1ce7b4968a80"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00065.parquet",
+   "size": 4835634880,
+   "sha256": "72b72b82dd10eb8ab781817e8f238dcd1d805a9f2561e7358d732f414a8c7d7f",
+   "xet_hash": "46c910de76162db3d57d8143dc50c478b87dd08e427293adffb1f7ba8f7806e4"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00066.parquet",
+   "size": 4838447400,
+   "sha256": "d2ca7fed9d1cc51caa17acf8592b272122fa287b8b14288fa02dad23a9582fc6",
+   "xet_hash": "f7f17b8e7277e7eb02f87ad1ec3ba825a0823e51a539dd31fd33d085c4ab34c4"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00067.parquet",
+   "size": 4843780888,
+   "sha256": "7f3eecd054d475eb4421faa2a0000bd93ca1e101ef331026ec06470304f27e82",
+   "xet_hash": "f444c1003e0e50a021d0c653f6b8aa4f93a0bafaec5a9febdabe68f153a439ba"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00068.parquet",
+   "size": 4838782759,
+   "sha256": "1853303994e67c0d68734f7f52e82329ea4afd45f8f9447517152505ec3fd83b",
+   "xet_hash": "3a5b0f1b2003b95c022b925d7fbb50d2550ad91487ecddd043c733860f25c0e5"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00069.parquet",
+   "size": 4852286658,
+   "sha256": "abe631e57829744fc2c254e1266adb1395d10569cc5c99a19fcb255f58599cfc",
+   "xet_hash": "0d49a6e7697cd6baf3a28dd013287b9ef59716ec403069c6ab337aff0e3d399b"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00070.parquet",
+   "size": 4835629250,
+   "sha256": "2b8678116874119f22621375271175cccd56d5811e0b01095a95dbc9256502fa",
+   "xet_hash": "87836e0c1595ca9e182a9cb322b8a67218cb88b26b990b6bf5693b74c16a7e43"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00071.parquet",
+   "size": 4847980901,
+   "sha256": "4d16278ba497f495333e7e1c0908331bd7682af9232208d0905cdcdaa15a17b8",
+   "xet_hash": "71f08ec4a95e27d6ba42a8f81cdee62404b01328d83d49a827f79719ce4025b6"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00072.parquet",
+   "size": 4861132901,
+   "sha256": "ae8de097c4789f513f98826cd80fa95bc1ac4522b602f51e04be345d7799c3ed",
+   "xet_hash": "9c3a366b77cbd17b043f5a89016cb0a6dd697187f797012be6af286576a175f4"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00073.parquet",
+   "size": 4877444936,
+   "sha256": "c497794a09181aa501b3aa39c2a4b1f258f3b9e81e21474e5ba1004956afbebb",
+   "xet_hash": "b64e04d986fce9088deb3826e330ee7abf83484973dd6f08d38a524deb6caf4c"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00074.parquet",
+   "size": 4846920009,
+   "sha256": "1800f206d6057a2e49b9f906c7f95a2e9c804561f1ae0aafcbd998633ead64de",
+   "xet_hash": "3cd663e8cf420bb3ab3f1b1d660de288fdb3a1ac3a0c0ccc0e0816fd8604c052"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00075.parquet",
+   "size": 4846372091,
+   "sha256": "5142b8ff7863e00caa4a672866a3cf941a8e967ec9b69d93786c00f77ccc0687",
+   "xet_hash": "f27100f35789d196f8d485504f354febfa8703a659cb9fec2abf65e4dab5abe3"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00076.parquet",
+   "size": 4853329033,
+   "sha256": "c7e7d51823c074bc3bfc83654f0af22b54c31b3d27198d1b5adbea6922766873",
+   "xet_hash": "55f92266fc2bda823aa4ca9252c7738e0798900c5466078ab0799b827aaa8d13"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00077.parquet",
+   "size": 4835197687,
+   "sha256": "efe74e4415f515b3b4bf04389e181db44c96cb00bfda52ff02376b2e0d30844d",
+   "xet_hash": "d1968bdd24c4d4597476e8faf321726bf97621b26df6307a1ddcbebb836e532b"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00078.parquet",
+   "size": 4846698645,
+   "sha256": "8db1f44d8d93c47c1ed860828e9e4bccb0a69ad5bdf6bf6669773b5d5aee83e0",
+   "xet_hash": "0fe496ffe3e0b9ad02eddc03bba8cc483a3209981f9fe3c9dcb1e0000d73fbb0"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00079.parquet",
+   "size": 4835895356,
+   "sha256": "abe11b032d8cfd436c969e1b99dd77b9ff92238874616441333885387725e5f5",
+   "xet_hash": "ea8de79d8a3670df1ae05409667be082f612f8ee6f67aafdfbcbec6efabaf1a8"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00080.parquet",
+   "size": 4835919933,
+   "sha256": "fd89682052086a3882797273b4f0c39e881126748c2d55ccb8759d30a6011e90",
+   "xet_hash": "764cc3822f8eb3b94331f421d9dd7b4646ceb25b227258932919b183f703a02c"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00081.parquet",
+   "size": 4837824633,
+   "sha256": "439da7b3cb4181165fe7f544aab2f6d80f1c5fcf7b70aec9bd50b4c0866d3c0a",
+   "xet_hash": "267bfce68dedf96d4e2ca57ee656b3d153cdc37fd056aad104a093e77bf1992b"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00082.parquet",
+   "size": 4843258682,
+   "sha256": "f949119e5390b1bbba1edaca6b58f1f8b198509913d7433487dce571ddd410eb",
+   "xet_hash": "329d998aad249e685d2ce5749f98e59420cd1793c8db7ac7db16ea607c5be1fc"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00083.parquet",
+   "size": 4842178034,
+   "sha256": "848eabe5aceedc4c1c1aef744d6d8b5d6d6f419d0e39d79a23f0b1c1e8c580a2",
+   "xet_hash": "b4cd6d837888e27ee407f1bbb5f69895d1a3ae24fc49237a26382d13afbe7a6a"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00084.parquet",
+   "size": 4862927754,
+   "sha256": "9cdf453cd4b5a9b939ef5cdeb9107955917ce96216e7077d3b923f68d4c0cdb5",
+   "xet_hash": "85359e907667f94d17ca6c9056000680e236002db4f056a705f48bd52a143c7f"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00085.parquet",
+   "size": 4839135570,
+   "sha256": "ab937d4471b62b23b8656b6e6497f956839787abd9d9d1c8119c24ddadbbdbe9",
+   "xet_hash": "4b0da88ebded15e84fe8065777c6a1582ea43ed9b8c3192208c8e36f037aea28"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00086.parquet",
+   "size": 4838762678,
+   "sha256": "413a6ab37b8611634226b6fa5da20eaff94989bb245ea4347d1a1f1a7b52f56e",
+   "xet_hash": "e3486fb2c6f5c6decf862b6c911216a0d88c06774412eb6997e1f304d149311a"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00087.parquet",
+   "size": 4838786754,
+   "sha256": "0beb6e1ef1f577788fb6d4b65372a4267046e908df29c2e8b325702f66b7249b",
+   "xet_hash": "cdacf0f4ca776d3cb98def458803d671c8019723647c95fe1233b64c39aeb256"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00088.parquet",
+   "size": 4838525801,
+   "sha256": "d580c58d0625e8121f2304e8129388bd27c589ab2dc046f60f226d2d084cbcf3",
+   "xet_hash": "09c3b234a83166dac7d1e03505134149cf3026c8497b7a57d40aa4e607e9e6f8"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00089.parquet",
+   "size": 4840133089,
+   "sha256": "3f10df9e550023796e8aee025871f6867a286a8d2c7f6acb8a89a40dcbbebd5a",
+   "xet_hash": "eef4755f5e10937b37dc5a96efb78cc8543ff82a6a57b052f9dc06332e8abfa8"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00090.parquet",
+   "size": 4864515018,
+   "sha256": "8f43903f310ea272e4992ebc544ae7e2dfee7cfefccc20da9d1328429afa1bc6",
+   "xet_hash": "dd92bf7acb2d8d437255c9536ddc0ff31a4131dd371dc546dfc65565bb9b01b9"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00091.parquet",
+   "size": 4863323971,
+   "sha256": "6c504e6a4e0681a56df7c57cb7198eebe33577b7905f50a559552b33b272d97d",
+   "xet_hash": "9527d3c8197a89c0648d2b6b9a29263e21d4092992c778fbb2b0d470876bd2f6"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00092.parquet",
+   "size": 4845554557,
+   "sha256": "e3674d8d824434ec1bd5fe908db3a6ad3f30ea052cd4374339558f6480dd65a7",
+   "xet_hash": "e1028bf5f4ced0784f3249e0399de1085a7fd38041f5d90ad500d1b059579c90"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00093.parquet",
+   "size": 4841111430,
+   "sha256": "f1551902b8f3391f7e1d19dd7419eca3bb48016d2f73a7f57baed8f880cd43d1",
+   "xet_hash": "07b6efef076432411fc4d48c14014ec6669481d8f036da29db3da516b807fae0"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00094.parquet",
+   "size": 4835441028,
+   "sha256": "a95ad865a172de4a59101ed5628e43ca195c47c856281b894a3fbaec53c872c7",
+   "xet_hash": "d19e64db098c07235c4f72481456802f63307833bc9f184daab06043a25989ce"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00095.parquet",
+   "size": 4846657758,
+   "sha256": "36684361562f11d4ae6afca46bca2432c9341a81e7e2055ec31c5bd526f1352a",
+   "xet_hash": "a072350e22dcedb550b4055843d3b6aee71c540e7a9031e2b59a58fc8ca35700"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00096.parquet",
+   "size": 4834178731,
+   "sha256": "c920073334519fd813cd1a9035e2c604b619110f4dd898a6d8947d83bdac2191",
+   "xet_hash": "f1905ff246d1a2224ef0e231658c389a6ad23c1cddf695f7bd7f84c7f018c9d6"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00097.parquet",
+   "size": 4861116162,
+   "sha256": "270d4453dea8bf360137c1f55a6590dd6f1d31c2071bb8507efdf3e2d9645355",
+   "xet_hash": "c8e1c7c4d3baa1279e0a1f769a956614bae90feef9c4e12139d36551d6fda8a7"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00098.parquet",
+   "size": 4835610106,
+   "sha256": "6b215999a7a29addc9f9cdd806230aef87ba085d0061f0041cc329a91e9969e9",
+   "xet_hash": "28bd7e902fea9a8356d79d50220b300dfbe96fa1bc47d82a17ee465356af714a"
+  },
+  {
+   "path": "data/eng_Latn/train/003_00099.parquet",
+   "size": 4855930543,
+   "sha256": "7eeee50838cffe3b3598028fb409a7508fc6590bc6fc5cfe224e1d838cc67c4d",
+   "xet_hash": "745c8ba27645df022aff3e00f699e36a7fc4cc4992725082ab4bc700162040f4"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00000.parquet",
+   "size": 4875584802,
+   "sha256": "ef6d0e72e97ffc9060d0d250bb196e3f897dca903ff35dd9e67fad8c2a4a09cb",
+   "xet_hash": "c01933fc9126c0d9e88e657a86f89882d914f067c92c18cd777aa2dcb4c87cb0"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00001.parquet",
+   "size": 4834836143,
+   "sha256": "05368e21870cec44081c87a49c5654892be08c5e057e629afb732fcc73f1fb0f",
+   "xet_hash": "e0382bc49a2128c5fbf377f5c5f67e350e9530743ff426d9ace2c257217ed87e"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00002.parquet",
+   "size": 4842603225,
+   "sha256": "0bde8cad15a44cee12b349d69e4bd92f3757db496ff0eeae15ecf53c4499ad80",
+   "xet_hash": "83c94ab726d9fa6794b4275c44c97c006215b9da89654217e4bfa6b7d9d8f506"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00003.parquet",
+   "size": 4847505342,
+   "sha256": "44ed45947fa5ee7a1607ccac3779ce143a98bd513a903874b5c7960c24ea1cfc",
+   "xet_hash": "56cd1cf031b5e17a0daed3847bcbe7953c974107c70d6ce390911aa12ad4d14c"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00004.parquet",
+   "size": 4838112090,
+   "sha256": "b3cc40421eac22bb66a953e8a38c3d39f9cb8490884beef2e0583efa76fc46fd",
+   "xet_hash": "70985352877798efb39619288ac4b839b8fd1f0de066c9d310e97de678baa15c"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00005.parquet",
+   "size": 4853518256,
+   "sha256": "fa0c5a76822e70652ac15fadd9393cb0350df4ce1e7af89dbab3ea6520a5ad75",
+   "xet_hash": "f0adcc80500c356acf89394294c77898e97123dd3c947d12cf0fde4dc0dbfd19"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00006.parquet",
+   "size": 4836631188,
+   "sha256": "27b6f3e8b221738eb68431b6accfac7fe42952291faa7586234e14921b2dd9b4",
+   "xet_hash": "763b0e6fe038c573a081542047872131d02e5b18828b3ca994c0a770b58e7fa0"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00007.parquet",
+   "size": 4834896334,
+   "sha256": "7cf4322721a6c3123e0065413f500ff55624894df5ab2549c8f6d04e020e453e",
+   "xet_hash": "f84d69d923a474120bfb9deb2eb971749f7d785921309d2ffdae352b385a18ee"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00008.parquet",
+   "size": 4834942546,
+   "sha256": "c77d29e7f5b797f62f7024380239ed99693db7393c50ef9e6c275229bd63294f",
+   "xet_hash": "574a93c446929860140c05739d8160a13d3fee1adf19afb4a6a1b1043f4566cd"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00009.parquet",
+   "size": 4846103729,
+   "sha256": "432876cde8d089eaf37dff02946d3c45abfd7e3aa1e0c35ff7c9a0afa2aeb01c",
+   "xet_hash": "6cb4fdfbcc2b07f269221a3308a11dbdbf2122e7828f8e127cfb1aade03a76e7"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00010.parquet",
+   "size": 4852473419,
+   "sha256": "a9af666245b7eeb774d96a9ccdc8c2ab08c6f5ab4e282fbdce1c75321fa7aab5",
+   "xet_hash": "0c536ed434661635855259f6f19e40a46506b85a7711f07dfeac39551b26128c"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00011.parquet",
+   "size": 4850541225,
+   "sha256": "84d74e4ae4d99661e14b5d803f883082df44b1022faddd58156cd974a53e31a7",
+   "xet_hash": "77b2bab6fc11cecb831a678c967eeb238d7ab5e0f102ba8f6d1fea274e711427"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00012.parquet",
+   "size": 4835948609,
+   "sha256": "fca60b780764eef3f4fe1150784aa62b92cf9948ea6906930ba1b3e287ee8cbb",
+   "xet_hash": "b68c7fd62626df01d6908f8a9ec262c50e242ab5d01bc018dedce31244d011bd"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00013.parquet",
+   "size": 4876235261,
+   "sha256": "ca5a815b297158332c23aa8315ffb09c9650283623fb0510d4f5058c6f6d326a",
+   "xet_hash": "8821521204f7acd83b7cebbbacb90cc8f95c7d4b4b558eebe72043c85aaabf66"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00014.parquet",
+   "size": 4861780291,
+   "sha256": "339c5e87490b51b611f7a638de42e7a4005dd35e0573a87b18b3e2c608416a31",
+   "xet_hash": "bbf41d48e4532c9200930eb1baa4cd6c03129b538e99cd2c1a569e3cc70fb1d7"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00015.parquet",
+   "size": 4837422374,
+   "sha256": "9c73fdd3dc1378e32f5004f3dfb941dc3a326a9a754baf2eb95f7aff51f9f9d1",
+   "xet_hash": "6e0755afd8c90c9beb3fbd610d7d8cc4a2916d7810cc637bd640da0c5fc64bee"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00016.parquet",
+   "size": 4864681308,
+   "sha256": "1468e3154f8bc36bf5da5fb319935979b407aa66bca83f5f6e18b4afa5a5dd2c",
+   "xet_hash": "4c454a07967443070affb015d968899842b0012ddf039a4e5bb8cd6ad7a088fe"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00017.parquet",
+   "size": 4834692794,
+   "sha256": "fb899dbfe7871886f9d26ac23504d0ae4d58a83b731269c04aa1fb1f1d64ecb2",
+   "xet_hash": "532f5ea00e0dd63b78e268af6aeef34e940205da3471f0136a79fe98a20e206e"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00018.parquet",
+   "size": 4843071934,
+   "sha256": "424d446ed3e604b12724f1b26bde68434d67d1573ea86d0b2af76d780197ffe3",
+   "xet_hash": "147893e91aedbd35e108d9817dc92861b7eb87c54c66ee50db37d858ef539dbb"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00019.parquet",
+   "size": 4839164304,
+   "sha256": "50685e3c0db71375d0bf9761c1522b09ca845c17307643fd53f74b5c5901d3b4",
+   "xet_hash": "feb616e6a0e768d97d6e9daef77b67668cd1debc34ddb5345ce8f47e3669728c"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00020.parquet",
+   "size": 4851759587,
+   "sha256": "a78e48365960358709e5d0f1d4c8636c0b06d1d0f93c03ed827fe5bc618b5e12",
+   "xet_hash": "164e7a3c2ef59cc40a8cada38673aa374d514b45cb5cda7defaedbad1f605556"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00021.parquet",
+   "size": 4863065973,
+   "sha256": "22e81aa583139f11ebcb265b79220f067e5b0d0006bcda56782ad3a046828c8b",
+   "xet_hash": "7f4bfc32fd241e7e98a193320dd18a095a4822dd74f8a2730bfa31a1815dc11c"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00022.parquet",
+   "size": 4835760766,
+   "sha256": "264b383bced45a0642d8e436d6e6fa5e8d84d1d9ed641bd4773fb7b7d9d45b4d",
+   "xet_hash": "55454cc042851d410e2354cf4be923df529d0ce6e1cd5ff716f01844545a1dea"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00023.parquet",
+   "size": 4848469339,
+   "sha256": "66dc54f9a12572ded78442225ee27af68435827762692fe9d6fc3966ec9da626",
+   "xet_hash": "8a583765088c7ff45e40c120c56e226793a3b06dae6e6fed338f125d03bac4e0"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00024.parquet",
+   "size": 4856102462,
+   "sha256": "5093494f84fd0fd4e5dfd78f2ca48f94eefcd00c6ece60ceb0ae2beee7683ff3",
+   "xet_hash": "cb184959becc79537553c6f686b9771588717d13c3db79271b8b8876c76d1945"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00025.parquet",
+   "size": 4837831238,
+   "sha256": "04caa060acfe1ee85272d14ebc40b72cb900d8a555b9c3ad3ebaebeedfaa4abb",
+   "xet_hash": "46244cd2a8c72370f00f0f86b90215e0f202134218c3603c3722455783e7e906"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00026.parquet",
+   "size": 4838166393,
+   "sha256": "14b6402c73db35f4169680d796752d8c5b57f76f9466be7666b826d08e815bcb",
+   "xet_hash": "9d86c44be593d742a40302903ec960fe264b78dfaf6dca858034c18ac2cce575"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00027.parquet",
+   "size": 4840287337,
+   "sha256": "8a78dae692395e7c26ffd71882f986adf66e161910605297bb9e15e52cf02bd6",
+   "xet_hash": "6b1e23d82f13beb81b97468c2e0b81a670764f2ff1f9d509a2f0ec672587ccc6"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00028.parquet",
+   "size": 4837986832,
+   "sha256": "4a8df306177c30d20916c5b347f7b66ae044aab2271e607de0dc99de2f155d82",
+   "xet_hash": "eb5d9d2340582699be147797bb8cf844cda025c7dc974278753d35c391c3cd55"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00029.parquet",
+   "size": 4834023123,
+   "sha256": "6e4eeb58b224e5d70e87503582fedf57dc265ce8a9a9857c989903bc59b2ff70",
+   "xet_hash": "aaeb1b83c7e255c63cd01ccf7113e64aac9abe33fffe121e2e4f622d2d5e7a43"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00030.parquet",
+   "size": 4852997452,
+   "sha256": "e3f4695591c4879ed7bbac97e3c7442d837de96634bf8c03a20c9785a0c085f2",
+   "xet_hash": "b176a05e930fafd10341c196e6750789cce6a52b1a4a83f108ad4ae62f55a1a3"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00031.parquet",
+   "size": 4840702598,
+   "sha256": "b647f1b3af981f9b11c9d39b47b4b186d8ca0318974415ff32c475dc58c3928b",
+   "xet_hash": "a6315b97a719ddb6c78dab1581692d04108573660e79bc0242de5a56b386dad1"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00032.parquet",
+   "size": 4851387594,
+   "sha256": "2e372ae54c38794cfbf67744240b3c2542e95f822b3369d32296621b91549d21",
+   "xet_hash": "57a2f89201170c245d28297bb6a9046211a17c2d7d8138bdd68074ab646d6cb3"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00033.parquet",
+   "size": 4837272722,
+   "sha256": "c2558e444d21e9f2eed71827f81cb7e3176a6901ae3871f932469ea4c0c8340b",
+   "xet_hash": "b64325c9f224c89b1d68369dccdcf3e892aff2902b8d0bbbad1bfd73969cc01f"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00034.parquet",
+   "size": 4843618573,
+   "sha256": "dd9b96bbac7997c23b810b6adbc5e15a7691becee254e95a1b0b30625c5e82fe",
+   "xet_hash": "8bd3085448f3479bd66410eeebe9d69872d15891ad96808710ae92d031a620d6"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00035.parquet",
+   "size": 4841249653,
+   "sha256": "34ce24dfc79a4711c9bfc020c861e001b06f7ba90de94aaf7aafb204ef035fa8",
+   "xet_hash": "1e101744a67790aeeeb171ae9cab77ac0354fe04e2025929ea830c88e25b8479"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00036.parquet",
+   "size": 4839935338,
+   "sha256": "81661a724d09adb1abd73dfc45493499339b8b45983191795c3e0e8e1b58d861",
+   "xet_hash": "47d6be9260056b9a1af4bb5faa29e251ec95f1b5a7e421bb2564d16bf138a45d"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00037.parquet",
+   "size": 4839677509,
+   "sha256": "e7fdd66971035c640f6dbe8dee54186fffde66226f7944fee936bde6f6de2fac",
+   "xet_hash": "919480a762e13d76dbd0626517a4e06fff1e0b0561480a1690be29489608f181"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00038.parquet",
+   "size": 4859575649,
+   "sha256": "3be0f02aed04ab2637e3abfd036eeacff73a3d3ea1db191539ae614ae4bab833",
+   "xet_hash": "58fa06edb50b9982ecf0a5da7f97d6f55fcf6b28a4e700b3cc91517502fc48d3"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00039.parquet",
+   "size": 4850751446,
+   "sha256": "aee59fd204f1012213bab91d59b015933afa1e2de92503afda7348d5aba0db0b",
+   "xet_hash": "eaf121072e025f4f4bb8e162be26aba1211df746b18fb617deac8efdb855f2f9"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00040.parquet",
+   "size": 4873035398,
+   "sha256": "0d64aba9e2714726b709ed62c882b25f8d9dfef295c5083eda7a1299226adcb4",
+   "xet_hash": "b5244cfbe2b8a05bb9671b6ca5216985e54e62fa76f99fd3f6c9e06748799ac0"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00041.parquet",
+   "size": 4839113347,
+   "sha256": "7af6d1b8f5cbcf2923f33b390a5e3f52bda7c44e76237be700b9fa1070855fcc",
+   "xet_hash": "5c2c7df8f5e2adf377b26b4565ec9c7abd1a830e84c712903a8efac7d4ef9af2"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00042.parquet",
+   "size": 4862989883,
+   "sha256": "16cd4f87c77e3c9b66a5ff09a51385066c1875882fd5ec7c6f04357185d2e68d",
+   "xet_hash": "43899b5b7aca041405c3bedf538e6309552509450b1f566626bbfe476dcbadf6"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00043.parquet",
+   "size": 4859539464,
+   "sha256": "b59296666bf0be590e9b5979ad55874306a49dfbcdf415e12f756b58660e2b70",
+   "xet_hash": "a676dc077402851a21e99ed2f3a491844f9199cd67b0aabe689f5f7b2747e5a4"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00044.parquet",
+   "size": 4835329985,
+   "sha256": "d17556b533c961a3d77a027f2b9aba48dedbf50759e36d03174517555ed0c938",
+   "xet_hash": "395ce40c40d0d92e656a6dcec580b68b78f3f3e6efc54bc735ac01f6dac7bb5b"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00045.parquet",
+   "size": 4838349594,
+   "sha256": "ee95f09c5472429e17fbe33309dab43246ef32ffec158bdf26fadc2fa1c3a161",
+   "xet_hash": "d5bd71c7872a91a3b8f74b68566068b436d382d664f83635f179327d0c567dfd"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00046.parquet",
+   "size": 4859045641,
+   "sha256": "90bf456a5fbc8a90d47fdfe7415ef05c131a1810549da9223f02a83bcf040625",
+   "xet_hash": "3ed92fdeb4940f7700ab497119b3504c203011cf7ee385556b5975799d5270f0"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00047.parquet",
+   "size": 4847832323,
+   "sha256": "296d1fde4419c622c1a034670b2f1e25ae090e8298781dbb681fcce8b8176fb1",
+   "xet_hash": "323fb386b7ca318b6480ace8e764202e963003d9f525b7ade380cb32d5134bdd"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00048.parquet",
+   "size": 4840957188,
+   "sha256": "01a5ab9b9e7cf9d2cb18e3b54b473b783fa81a363327ce46efcdfc1ede9fd032",
+   "xet_hash": "91a59ba2b905d7fbd14b8ef233556f1b2d289c8f147b99f523d074078f157342"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00049.parquet",
+   "size": 4840158499,
+   "sha256": "758828e218946e9255a01964b81d338f2662f565a0f8c698dccad0944013174e",
+   "xet_hash": "8f380793418428b1d7323f8f3553cfa9bc25cd1ca8fbd5f829e5060cc60f7833"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00050.parquet",
+   "size": 4836763475,
+   "sha256": "6fe6921679ad71f2e8726bcb7c7271b07cdd54381e7808c5fd01cd619b20b752",
+   "xet_hash": "0a5ae83823bc2f0bb426c5484a89e78405b4dd541a1e44f98504406484798ad3"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00051.parquet",
+   "size": 4838100641,
+   "sha256": "770b6f85077538defa355ee2e8cbc0f991b56e6a81e26da2e1fbf026d59f90d2",
+   "xet_hash": "9c6b25a4988e1224710d7b51a0c0ff89e49ba8ad15e78a3ac0fefa48de61c5f8"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00052.parquet",
+   "size": 4835318449,
+   "sha256": "4554d5227f64b6b4722403d80f6470fb46abdd99d91e1e8ce1365ed954aa0c37",
+   "xet_hash": "2fdd24b840ed091d7971ee88f6c2a21b450a985ef31a081118ca2abc4e06703a"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00053.parquet",
+   "size": 4857795488,
+   "sha256": "9422bc76dd7e0533f52197ef805a9e2050875ca78684f75df488d723b52e0113",
+   "xet_hash": "c6ec0dd40cbd6c8eb9c35d57e14155d3a1e03a08377fca9b381c3d33a80f852a"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00054.parquet",
+   "size": 4836791295,
+   "sha256": "18be3bda24c72028bafa66fef62a30cd61a03f69fd9ad815d0744ec294f5888d",
+   "xet_hash": "a9f8b42a3c9f9dc45bda77d9d1fce5ca303ee8c7b1224719ea528b5906ac4130"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00055.parquet",
+   "size": 4856495953,
+   "sha256": "d917d152e6503c41f8b805ea8e46c5509c7811f6e92f681c02d1be1100dfc19e",
+   "xet_hash": "649d2c531d5606d29cca0da26a2e60392c0d99df6202b9baac577cd8dab14071"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00056.parquet",
+   "size": 4854863333,
+   "sha256": "fef046fc7b2c5ff68216c1dc658db71db225adfbb5f1220a76d38301910ec636",
+   "xet_hash": "f07d9f8ceb5a11e0daea53c46b7dae42d063dccf0bb68919192358c04a09e977"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00057.parquet",
+   "size": 4835698138,
+   "sha256": "7af8bef2f36e28f5472fec0e8e57ff70c487aae3c68e227eae085d6cf8126d11",
+   "xet_hash": "35678d09f82ef3e7f75077604efea09b777148bf36a28897a7e91c9f0dcaef6b"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00058.parquet",
+   "size": 4853354009,
+   "sha256": "a669039b75ee4ae4bce38584f79d06a0325b5480632176c6884ad0ed913bac6f",
+   "xet_hash": "f6f35c5da043c01d80f7ee4ddd5674e1f93ad2a1974b467816a8c422d7e68463"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00059.parquet",
+   "size": 4869367183,
+   "sha256": "904890f6f98ba3b28f941c18ee4708ca2394f5789c56a66e8eeee4d330b2fb81",
+   "xet_hash": "496d42813fe3c5a130e1d8f307681621b000ad54f1b9cccd952750e127252cc2"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00060.parquet",
+   "size": 4854924463,
+   "sha256": "d116874dfe933c1c5b3a2d80dee5916a4028fa8c126e87123051ca4f24c3b621",
+   "xet_hash": "02cc336aaf4642b6798090bb8addd5924ebd13ba644adabee51a26d9e7fd29b3"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00061.parquet",
+   "size": 4836174586,
+   "sha256": "5a953b2fa18034ff25612dcfbeedf896f07185e67886096a187c263abbfb943f",
+   "xet_hash": "51888779d539b6177a442c0b33f39c309524e545d26b1716bd8114ef15280e06"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00062.parquet",
+   "size": 4836341183,
+   "sha256": "f343325b680362892840cdc4d106ceb486ae0511a9a0fb260e62cfce039fe514",
+   "xet_hash": "5f08cd56dae570e4ed2af5ce58ce4e3e7da08aa5cb70ab75f31522ae2874aa86"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00063.parquet",
+   "size": 4862235850,
+   "sha256": "2677b8768f922bcba9b5827851bbe8a1110e6d3c0a891b97b534f16f480a71ae",
+   "xet_hash": "f4dd15a3716536873ad712744fa02efe6a6e0468ef033eb348e9393069ae08e0"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00064.parquet",
+   "size": 4855797645,
+   "sha256": "8d5b5b71b84c77776eba2101f8c849c4771d1cef1cf9da489e5062d64ee514a2",
+   "xet_hash": "61fa9ecfe0d02f926b5d9f82a988bf3c2d1026211b98248ff7dec36d8b4b086f"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00065.parquet",
+   "size": 4840190874,
+   "sha256": "af6effad74b658f9975a5794dec1702615f4f204825a383fdae57600737f9b8a",
+   "xet_hash": "41d415a6e1e571154bb1d691abd173c94f74d3ddd6b5e6bb8c43128daf1435be"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00066.parquet",
+   "size": 4848440825,
+   "sha256": "94e2c3c2c4b23ee1bdb3f62c7b04b0f1507934dd0be38ab97c42cce500be02ca",
+   "xet_hash": "c9be1ddc1099b2f5feaa9b51086459d3d63e0406cc9eb5d1d823f58896de6f9c"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00067.parquet",
+   "size": 4865570067,
+   "sha256": "a82724d735f7135514a31f063214ab5415cbfe18e31ff6896f5f2d22b852eb83",
+   "xet_hash": "1e9ee387d6d6ec13fbec47d865206531c945594e4e9e8e650487fbc0e3fdf4c6"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00068.parquet",
+   "size": 4836154038,
+   "sha256": "4d9a8c8367b46b9c78036084620002d4a811a3ed8089aaafa2ff611cc5769df3",
+   "xet_hash": "b8677939b61a1a0da6cd8a0422b5affa6b1826929f4759095182bda5a777d7d9"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00069.parquet",
+   "size": 4871175818,
+   "sha256": "757633f70fb35c06285c7f35c3532c4e4f26a6fae066170991fa7c7b73deacae",
+   "xet_hash": "4ee992d9ead43c644b18c4938dfc0b11560151e03f9b674d056348adf87156ae"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00070.parquet",
+   "size": 4837420723,
+   "sha256": "875a621f4b1f2a31ecd056824b7b7bd7a3ec9323a2e51382390f65bfabc95e83",
+   "xet_hash": "8fbdd6a1f6b11aed217f4dc8cb880da930bfa0b517568666781c89772058f939"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00071.parquet",
+   "size": 4849996643,
+   "sha256": "b3503b354bea226ca4dafa9a305d1325ae4760a1dee101d0661aaa7fd0f7a7d4",
+   "xet_hash": "0a93c30d873eb9e5edfc7b8395904fad65df77860e129bcc125a283c195c71a0"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00072.parquet",
+   "size": 4858831934,
+   "sha256": "40cb9e4d02a53f3646cd3b7cc48d5379d4476397a8a3303989e79b19a460046a",
+   "xet_hash": "e2b49a7348cd8ebe18a4c01ca550cf000f3710e3a989c486da6cb84f9a3590a6"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00073.parquet",
+   "size": 4833902586,
+   "sha256": "0ca96223fc178fdff558812c3ae3e6238d20e5d915c876723ccabb88ab8f6bc6",
+   "xet_hash": "4a0409a2f557d2499831ec2803134edb0d726a5b4892741915c45cf5c5892f23"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00074.parquet",
+   "size": 4845211494,
+   "sha256": "f5287d1e9bf6b870c9e6aba1d60818daca2d028c1e0cffa0b65901bb1945c4e3",
+   "xet_hash": "296c62b1e9fcc6737d2a9541cbfbdd368459f66b006436cad277aea1ace9d579"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00075.parquet",
+   "size": 4855681370,
+   "sha256": "6a5d16152d96f2d891e33da5c70760a1d1352d1e0e91b1f6dd1661a68cf6f3e0",
+   "xet_hash": "46cd2f3d3c6895bf5c5f13db147d670a7bb432981b24e00bcaeb4c53c0bb2c53"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00076.parquet",
+   "size": 4848934148,
+   "sha256": "36821ce8ef1ec40811044b46000d31f6563ff659bd2f2e04df34deeb648ed62c",
+   "xet_hash": "e1e13a60cf0bb8023a06aaafdc1bef1d3d58f44e0b36bd42b46d95bcf1db53f6"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00077.parquet",
+   "size": 4847069371,
+   "sha256": "4a3ada7e413025006218bf5baafd279ce2d59c9b185d585d05e21ad76fe0dd3c",
+   "xet_hash": "aaa85d4dd068365df8ddb42c52f37c1bcaed82c549808b2cb7340db46873e7ed"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00078.parquet",
+   "size": 4841802062,
+   "sha256": "71c738e1f812014b0699194c8b57a72d2471819c1ba85738a2661c7787a4779d",
+   "xet_hash": "94e5477bd6bba98a7991aabab24fa9305d7b675b62d641d06a89d25a9aff71b5"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00079.parquet",
+   "size": 4597612562,
+   "sha256": "c8338f0afb9515ad4771f7c338b3a1724f7216783e5ba056a49999a8ce9de492",
+   "xet_hash": "a3b0f41b25d2c916e2377709e44ec40382c7bb502402fb47413452d71267d6cd"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00080.parquet",
+   "size": 4360183985,
+   "sha256": "05379a7b957a0bf0d24f956db077e49e44284f606eb7a47ec47cbe77143a1520",
+   "xet_hash": "8d0d05f8ebcfc50ee3273798695d89344b9e708c5fb69ecb963dc5b4af93fa7b"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00081.parquet",
+   "size": 4354875626,
+   "sha256": "3977054f8bbcf4bdee27f3e9deaa08d8feb957e2a35151339b074f7ffc8e73e2",
+   "xet_hash": "604e3a3d06cfe49aff63fd0961f0b2c7b1f50e5a77ba33e91610499cade60995"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00082.parquet",
+   "size": 4212654993,
+   "sha256": "a98765010d532e89954eb0b82b85febaf571047dafdae08ec70001a11615110b",
+   "xet_hash": "7e837e8c199dc10f87c3ed43db878ee89e00e05f594b0534b103ade19fcd89ad"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00083.parquet",
+   "size": 4049411075,
+   "sha256": "b7c947d95ae907b59952645d356527aa996b358185608c32fa0771370415820d",
+   "xet_hash": "3a7725bb5c88b15dec5eaaaf52a55ab625a449bad57bea47278dda615914606c"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00084.parquet",
+   "size": 4082100425,
+   "sha256": "5beaba890a0ca21b57c085650ee9c338fc143e894c8d5ce539c189f1349aa416",
+   "xet_hash": "65db6c838c400042982c494615dadf0de8a5cf47a65be3d7a0c5370b3dc51e63"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00085.parquet",
+   "size": 3932825931,
+   "sha256": "43585f6544b07fbb33cbcce25dd3b481a7bd995104ce17261d0a4272c31b3d0d",
+   "xet_hash": "a63372dfc4144b27e0c875a5cc1032c23ae9c408c73206a9db39e3bc9e5938ff"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00086.parquet",
+   "size": 3779610295,
+   "sha256": "9e2f28f07d91080e6b10094222cd4324189d931fcbd1974a62bc59f8f65b8328",
+   "xet_hash": "1538401b1043e716604eea72c83ba884e4c895ab1fe3c89bf1594b0118139388"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00087.parquet",
+   "size": 3782213304,
+   "sha256": "0846f99eafa7142f6ecc8c6ec6841f96ddb2954e7ee2e307ae19b479570341f7",
+   "xet_hash": "354829e1a07512730bc8768e30996e4fe8f94289629dcecdacbaf87596ad97ef"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00088.parquet",
+   "size": 3929644854,
+   "sha256": "920017f840b925a59d0f384b61b67e041d94672941d47fafb2ed4bbb8d18c966",
+   "xet_hash": "a98d82635f7be1eea9a638d5ad727f2606ac2c9b715fb68e8cc70e746ada6b4e"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00089.parquet",
+   "size": 3970141330,
+   "sha256": "0b0d92dc327883c27ad9a76d268aa1dc7e8f7fdfa6f11c9b2d7689fe407472b0",
+   "xet_hash": "a96d37b06a9c0df3a92303fcbf12288b696663250fe1d3f09ad3b9f4af1c6abd"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00090.parquet",
+   "size": 4171616857,
+   "sha256": "8a31633f967d6ee92aab9926bf21f4ea059d9194a12ee08fbba15584378e82a4",
+   "xet_hash": "ccac15026f0b6a5ea46b56c13504f99d5d3407312257b810d956674a190f3b23"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00091.parquet",
+   "size": 4191816150,
+   "sha256": "ba92f9761b80eaacaae8e734d9e3457c3ed0eb3450243f933449b9568857b2d7",
+   "xet_hash": "398beaac996e04ba0e52ed7fc701ac853b576ea294ada677b64b8c93e9256ded"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00092.parquet",
+   "size": 3963493110,
+   "sha256": "188abdafab847697761ebba10205c003368b818c427875b55812d410649831d8",
+   "xet_hash": "1959e1b1287ed01cefabdae08a5a257e00c743ab7876fea0ee8b8caba5e21e55"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00093.parquet",
+   "size": 3933989195,
+   "sha256": "a023338ea2cae9f264a2554ae6684cb950df1db21e28600eb7953e783ffafec7",
+   "xet_hash": "cc1b6f98dbc6854bdd39211fa56e4d3cdf41d7353907bec5596e2bd37fbf9058"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00094.parquet",
+   "size": 3969148399,
+   "sha256": "c43f5f03110d27ed47e711f9d8df8a078b91774906e0d1a940fed1c796e62ea5",
+   "xet_hash": "9f6a2d99475c3ef49013dae4eace773382cbfab7186658b130a8f971e41ae7a1"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00095.parquet",
+   "size": 4271978353,
+   "sha256": "54f8f8c3884323805760f560fe17c61450158d1277b418df73744209ecfd25c1",
+   "xet_hash": "f8b60fc541514571f31fe862c9722c4503b09f3da3be174927ace58eeca0c95f"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00096.parquet",
+   "size": 4254986104,
+   "sha256": "a7cd90fc5f4ceb819aadec990dcb1fd3bb5311fd6a73bc750d7c5e7fbc8b3928",
+   "xet_hash": "d724264b287f4b78ec9364b7caa2b9ef77f9be9d82db44c22591db3d82c8110e"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00097.parquet",
+   "size": 4324796307,
+   "sha256": "b7b9e6eee0d3bdcd6de64dbad4a841907217766abde3159e00aee7b97832b5c2",
+   "xet_hash": "a768b7600abc6fa19d93747652916f1aa17de79cf4089b00d9a905b701d71c15"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00098.parquet",
+   "size": 3950024532,
+   "sha256": "273587b66c8a70d194625654b61527f1d711d66fadf4d1aed3b171ada0f1eb18",
+   "xet_hash": "8b4d30c604e0215da390182acc1d70c863f1d8f1be2f8e952d0575bd90a87f0c"
+  },
+  {
+   "path": "data/eng_Latn/train/004_00099.parquet",
+   "size": 4165718332,
+   "sha256": "98653b9118501bbb82e13dad6c742cb8019f2b1bd348e8dca2c306402ee5bc66",
+   "xet_hash": "90b98433a4372891f3962b06c913bd0faf00f0ff5bf8334f7e202a275ac9d27c"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00000.parquet",
+   "size": 1680945893,
+   "sha256": "7a55496b75321b362e34d62a81a05c7af64e6419e6739c776a7a29485465b710",
+   "xet_hash": "d960175727c69e349db8c70b910ac8db7d3e7fe81babdc8410e5b204e1a80ea6"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00001.parquet",
+   "size": 2138000843,
+   "sha256": "51b83164225626fe063655242258e15c547d1571761e4055efe5560c199c846f",
+   "xet_hash": "8b8ab7d9044a9f5f488ab58c1f413b01939c18d1298c2976f077e2b54204dc5f"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00002.parquet",
+   "size": 1753789382,
+   "sha256": "d7473553b1014184e60d9536d7c1d559e0fef98848995d042c634b8be63e2597",
+   "xet_hash": "4525ba6ac9ba1ceaafbbb57adb7cb53cfe573b0250c82b53417b89b7283ed885"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00003.parquet",
+   "size": 1593195363,
+   "sha256": "1fc42149ec16f36985179273a5c7eef4ac0ae684fc528966801fb46427f9fc87",
+   "xet_hash": "a7038978d69914195f347647ac31f56947d06e717911cef2ecb045d195e4d388"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00004.parquet",
+   "size": 1535687370,
+   "sha256": "5403983aa0e8975c3a63f5259e2726ba3d56536204f5d0c97dfcc4f48887525a",
+   "xet_hash": "0180aedba0adcaea978c088937a19327c6ae49539c4f761e11cff4c1defdf53c"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00005.parquet",
+   "size": 1279075954,
+   "sha256": "befc7cb80aeb482043cf007dd6ca7d0fbfd7b5b4e19306aa0d3c49268bd5895b",
+   "xet_hash": "75eccfcb319e19ec8943393c2137d23f888fd1d0e7a0e3a37354c9f30cd2f8db"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00006.parquet",
+   "size": 1390186449,
+   "sha256": "edbe44c05324f2a04ec5aece6b66bfade73c35658ba046a0e3758a7668b1f169",
+   "xet_hash": "e3e7bf210e67161442f09cd24a0239bd0de0751aaf212444806dc41d75371ecc"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00007.parquet",
+   "size": 1672611800,
+   "sha256": "797e7de7b1b180bc8770fedd34da71be427fad405f61b066338404f87390812b",
+   "xet_hash": "d31fb225ca244f526057ee0de7d5ab96eb09b399c8091c2198fec664e645d2a6"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00008.parquet",
+   "size": 1548429003,
+   "sha256": "4c32e0bf46054593abb02867549c87b0b3bfd546352dd17e727063500873faa8",
+   "xet_hash": "2f774daf8deba37edeadb959d811997a2642112d9854eceac0adc37d3119c73f"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00009.parquet",
+   "size": 1635256398,
+   "sha256": "7bca4fb9cdf05d3f40f6a6fccea768977d51a95fdacc1928de69684a52f54dbd",
+   "xet_hash": "e06f23e9e0bb6ea33ab440e47b2f7437378c662b56a1ab8409b075f332fc6454"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00010.parquet",
+   "size": 1834759731,
+   "sha256": "69c9e0238a0c8db62b6493a733c36c7d64721c05ae28eeff2350149e7558c8d4",
+   "xet_hash": "43030c7a7f9a7ccf776206ce8d0e0f44f56750bc8d78e87fc830c9d0f5604d09"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00011.parquet",
+   "size": 1644985855,
+   "sha256": "8f380d044da5cb2bf27e458d17707a4aabbf8f8c70f07522d6b505d04bd5362e",
+   "xet_hash": "dbe5127b156410b5e8898c4220dd4f7453118f079f43a7c48e6e390344d45d89"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00012.parquet",
+   "size": 1459334072,
+   "sha256": "e94216cde27dde28acd730e17cc70a238288d2d673aedaa3351092909083d646",
+   "xet_hash": "29db2e1fb7789e6463dd883781629d443cce3226ddfb755b7b2d790808e43ffd"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00013.parquet",
+   "size": 1090867305,
+   "sha256": "22d1791ea39e2daa803aa818c451d740c83a2e39092576196586286cc6101fec",
+   "xet_hash": "232b6ff71c3c738b23ba5ba48acf7ebd98a828e1db73ef3bfa638ef991acefd5"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00014.parquet",
+   "size": 1533817397,
+   "sha256": "ec9823c5f4c2d797a138ef55be8bce09726e59d12ac0006ee44ca91c40edbcca",
+   "xet_hash": "7fab3c3f6fb7872c8a27c4b3911c860d63f496d1167565f5bb86e2ae867e05f9"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00015.parquet",
+   "size": 1399543058,
+   "sha256": "060d8a216175c99862eb36c49046bcd983b692aa6aff0c5096220992c28095a5",
+   "xet_hash": "9d69379641243a603d58775112958e466b98cd971093402f3e3f1b999bea8851"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00016.parquet",
+   "size": 1576729792,
+   "sha256": "b67694df0f2f4a90e0ba1080b8e69899d003dac1a710cd12906b27e1ce1d2464",
+   "xet_hash": "8ff4c35b6bb876a92fb84e3171012ab5aa1c28c41633cf5f2685389abddd07a1"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00017.parquet",
+   "size": 1094451018,
+   "sha256": "891889877c4511d968ed8338e443f5345b6b0d549af1f1522367a32552ef1061",
+   "xet_hash": "659c0ff1d93a3f09c69a70bd4910adef22c4b40bd5d9ee204ad2d38cced5f5a8"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00018.parquet",
+   "size": 1702586110,
+   "sha256": "bb2b82b7241d05b87aab9c0de545298aae76430ccae161be1e73d5b5c7940c08",
+   "xet_hash": "4f42012036274087f45051783501c125c0772f9934fbcb83990cdff30d39e16a"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00019.parquet",
+   "size": 1335861644,
+   "sha256": "cd7c04673b5eb92295da4e40dfd9106764e5ed4908e1689067a3d2ded25927ae",
+   "xet_hash": "dd04b6ba905f01dd1b06e9c68d0697d3ef8be83070819871702359314e0cc4c7"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00020.parquet",
+   "size": 1765089967,
+   "sha256": "f2ee1d302041b2b653372554bddae8d849e3fcbc7ff0418ee13d7097ae513d99",
+   "xet_hash": "891a689d6a974e78e7c78f68522118611fa459f76d7bca3a99ef70536a8a67b5"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00021.parquet",
+   "size": 1597861590,
+   "sha256": "e13fd0d0d4323299e2ae36fb0926916fb7eda3879b593f34dd1e3d55ff383eae",
+   "xet_hash": "1d8e82921dbe3194cbef0d544535a76460d28dbe899ca480b2c890883a67c2b3"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00022.parquet",
+   "size": 1388700083,
+   "sha256": "026a530be7608b549982d89d12f8253071672afb865ab4163aa14fe7a3111059",
+   "xet_hash": "31c724de82cdf0d24316f09076acc464200b84da14faebc6fa8b61d4ffb6a022"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00023.parquet",
+   "size": 1107592193,
+   "sha256": "e0c4c954ff1e9df529299aaf3c853c46dec47aa1be7396e97e93bf921b06dae8",
+   "xet_hash": "0ecfd2dd8502b7fb6b8302588124517458b78cf3ea9bca9b52ace2ddcf16650f"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00024.parquet",
+   "size": 1184416067,
+   "sha256": "4fd182e1f8c8daf2d4718ce09b7fce4a45aacaaff246fbc6bc5d402574c36a1e",
+   "xet_hash": "c0fe86fe663a9e313ed0819ebbe5785dad8e9fdaf3aca832bccce46889d7b6bf"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00025.parquet",
+   "size": 1369567356,
+   "sha256": "f84cd4a5a0480a47316b188e04c4110c138560b4a460829092403177405bf6ff",
+   "xet_hash": "ea5cbc056a8eebd10ff12f16283bc7e796b95242e301f49b2e47429c6b7e2070"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00026.parquet",
+   "size": 1075271655,
+   "sha256": "5af7934c3c89658545449f0f52e5090104f1d06f07fe1ca122f88740607582cc",
+   "xet_hash": "c67f260ee809606447e67953c62e8d73f14aeaf7676500c77493547269057306"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00027.parquet",
+   "size": 1029571095,
+   "sha256": "87fa144f913f46ebf475ef4b0ce332d1e7a3a4ad34741bc482dbbf23fb9ca1a6",
+   "xet_hash": "34aca095a4e084872d246dd94e8b8877da1d80f3e10ea26d9980e7eca1a614b8"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00028.parquet",
+   "size": 1205333252,
+   "sha256": "220659c4cf063c9b09803dbebbdbedcafc5fd8217880990e16616cc632ec6876",
+   "xet_hash": "0ee2c29e67ff49c710a9ac41aac03aaf7071b1836fa64aba174daead7d8dd46e"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00029.parquet",
+   "size": 679453358,
+   "sha256": "94bbd62f2bbae54875ae4b53aa120404af0117b356b473d4edae8c1dac65a4bc",
+   "xet_hash": "668cb5d47604d38fb9e644874cc556ff8cb7ef290696498c77806f99290781be"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00030.parquet",
+   "size": 720710187,
+   "sha256": "90dcfa7264259d83ee4b1b2f9992fbde54f1c227b5b5da389fbffab112a75395",
+   "xet_hash": "c12b639579ed67240b59022c00472708409892ef659ce5215616315931d656d0"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00031.parquet",
+   "size": 988588293,
+   "sha256": "a834b45d419f2c9483ee74c12a72299eb8a20a5dddd0ac9ed16a9bb5bc3527da",
+   "xet_hash": "61e3219ac8edd47d19dfd13cc5117c63108e8cba9fa681b5bbc6441b30207680"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00032.parquet",
+   "size": 838076964,
+   "sha256": "82848ccaf6b4a15f65b3aa5276ebd3380b24e73a2eb40622daf768e1045be059",
+   "xet_hash": "09b2bf8852d3a4841a134461b039927eb31cf8a2967c148e3219d1fb2cc67b31"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00033.parquet",
+   "size": 529945217,
+   "sha256": "48b62ec8632dcac46bb53c86b4fd7cf7b2a5ac8c373ccbcf425f9f9986a3c400",
+   "xet_hash": "8bec6c9cfdae47f35c8444e1091ecbec090c549b5cccf1e430eaf8c397be9752"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00034.parquet",
+   "size": 1018896253,
+   "sha256": "1e527d1c1a62e786ea9ad3c8bc680c347cb7c7bcb198ebe4a04b68f60268ea9a",
+   "xet_hash": "bedb458ad6efe37eb9f2bf1a7560dbedf7c978163a55839c95a28c9c6472cfb7"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00035.parquet",
+   "size": 1138205522,
+   "sha256": "92baf96f35b0258fbe42abd1e8a3c50e6245611979bbea83bb1a8365a9f902e6",
+   "xet_hash": "ec1f5b260bc6539082991438000ba2781e4769bc78e17a679ba6fbccbf454400"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00036.parquet",
+   "size": 1032951833,
+   "sha256": "da311c558e5e395c7f9b64983f30d5a98189a369c0c88fb3945c24208fef6810",
+   "xet_hash": "94932ec24b640110d679d5d16c7990d1fe11106d0630a388534faf442604bc33"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00037.parquet",
+   "size": 1190126015,
+   "sha256": "191abf4ef3deb4e9eef0e885f052e5723090dc1075200b78c7b52f37021e2dbb",
+   "xet_hash": "426209d8812bc8df564b787cbdca053c88ecfe7b4365cb82b1b7d6f2c06122ea"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00038.parquet",
+   "size": 1049458859,
+   "sha256": "c430e55955fe7c4c95452840bdc66b23bafec715ebc63652cfd9e8e82966173c",
+   "xet_hash": "e1ccc24853ac10c04b743e911fbc54d855242936267cb57d5c1bd5324fff7e1e"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00039.parquet",
+   "size": 992104709,
+   "sha256": "31df6ebd8278373b539a048dfcf0771488face1e8a5e836456e38ccda65315d1",
+   "xet_hash": "78126a399222e2ea0f76574fb185a0efeaac8cf66093d10dfbd4118be24665b8"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00040.parquet",
+   "size": 768671231,
+   "sha256": "c5f163c1f96e7fd997edc625d28b6a784c31f3d72c3bda4f36b823e2c14a34b0",
+   "xet_hash": "c787f1d62172465f0684a184c6e8873730ac39bf1e7139bcfbec2ae162013c34"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00041.parquet",
+   "size": 710611226,
+   "sha256": "1bdee44329defe0edf0a8140530d59cd317e5361ffe3b59d088cf7f3e87b0bb1",
+   "xet_hash": "5f61c69e0a99e7ae354cffd3d17fae2bd3d7e879d6b4b3940b10871c952a74ef"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00042.parquet",
+   "size": 830235925,
+   "sha256": "5bdfd7dafd9f486b1c7164a323ad16dc0a777195ce2c9a6b59ad7841d0e56121",
+   "xet_hash": "ee68b4079f9fcd5d666da8612871b51b88bb327f6860c9c44622b2200903412f"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00043.parquet",
+   "size": 990179093,
+   "sha256": "c1af12ae5e4e0c8b0a6cc7959db1af1e098af0fad6089fabe2914adeb2cb5792",
+   "xet_hash": "2925dcec1c46ee40a595aa54ed1d39136adf80beba25f490b9bdc9ac387e988b"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00044.parquet",
+   "size": 753475124,
+   "sha256": "8ea96ab5f4473d7d2878ae1f9ca2a7da7f6f7ba644e42ca85ded4285e2edb7f6",
+   "xet_hash": "47cfa19626756f32d34bc02ed10663700ee4b3972a1f1889bb59d5d6e2f49d78"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00045.parquet",
+   "size": 675103709,
+   "sha256": "7eb73108f4b45c99651f3d3938dca059706b641764ee81802365b707478a2a27",
+   "xet_hash": "a09e84afb638aacbe5378ed48d1e372cf2f956c589b91d7a6fc51175a0cac5b0"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00046.parquet",
+   "size": 905331812,
+   "sha256": "1499577c7bcdbb079f019a9010d4c068980d54224f4c80d5529735f242b94d1e",
+   "xet_hash": "afb1f0467d3b741819e973beb17d205dd9598e9abfde27011adb074cd83ed2e8"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00047.parquet",
+   "size": 862833274,
+   "sha256": "b148b739c42264d847dbe122f03d81275e13a417985b008dd62cdfa1c1ffe1c2",
+   "xet_hash": "cbf60904097161480cbfa8253b894f744d9bbb7dd41d6b26cf69c1ec6a0bf005"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00048.parquet",
+   "size": 759482411,
+   "sha256": "48e1faca52b4e522be828bad5cbabf082f180cba44d0cd0b91f9bf9de3a9712a",
+   "xet_hash": "1ef50ff9144b9faa45c54d3cad6fa55712771b06af89b380b81c6178eb93f3d4"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00049.parquet",
+   "size": 553364887,
+   "sha256": "a68d3382448875cfb7b9cfc74aa11648137b80755cda60e6e1672d1f9d647c31",
+   "xet_hash": "ace875b3c1598e6484c722b647323ff58de61eb2583e7b81592c8191fe10db3f"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00050.parquet",
+   "size": 648906430,
+   "sha256": "65058f1eaa6d3c831dc8a1c0d5242448d87572e85f8fdbc263d7c46d7d132f47",
+   "xet_hash": "f1e7f03fe9e438edac0d3c88edcbada584a9ba3026982e013afcc1a7157bdf6c"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00051.parquet",
+   "size": 713228776,
+   "sha256": "8b6fd7d0ab3ce8b71e0c206d5a67ad1017a1908e8ffbcd7cf9df6a859b12adbb",
+   "xet_hash": "bf82a0f6a854ce1cb918f2b2d9a06d4a16074ae5246bd60eb58907c6ae78096e"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00052.parquet",
+   "size": 531088893,
+   "sha256": "40d9ffdf94a03631738d136aaf0f4abc7231ac1566e1a90b0c4e1675414402e2",
+   "xet_hash": "413a8e9bcfc3872ea7e8b421f69a9ba42f36b3fa24b949ec673218b0a917524a"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00053.parquet",
+   "size": 1133362810,
+   "sha256": "1d69b22bdcdf6939da4ead7498b315d80cc5546842c73ac42e9363330057e166",
+   "xet_hash": "21ee54b9ada1c7637680f417ca5e4e5c9ba01aa3105ce932544d9db91d34017d"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00054.parquet",
+   "size": 735920753,
+   "sha256": "f09fef9898f89e5a6d01aab10a23dc3906bc6b1df42b9f69fbce498049ed86bd",
+   "xet_hash": "b32570622d8120ce4bbc2ebca1a286cebd012fc8bd115aba53af7ee7e9f96c8b"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00055.parquet",
+   "size": 381487375,
+   "sha256": "65eb20f4fbc7d3949faf2523222b1cdae8402536151127a81fbb16fa37549fae",
+   "xet_hash": "0d0c1fadb56ac74dd23affc82659622e6b1d4a024f61222f0fada104e141b53f"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00056.parquet",
+   "size": 836916162,
+   "sha256": "80882cf181276d1f940ec6df48f8fd9a51885c57fe15be484b9825f6d370b779",
+   "xet_hash": "e32bc23c5c9288da1dd4335ab4c78737f374224a6e34c3e6510b24fb39a87538"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00057.parquet",
+   "size": 744783049,
+   "sha256": "d500be94fd06869c70e005bdb94e779d237cac7f4b056386e5692778f412d91f",
+   "xet_hash": "3f82aae96a2ce9ca4091278ff31086bcd753d0fd59261158407c48b2e25152ae"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00058.parquet",
+   "size": 763120742,
+   "sha256": "d32e973b5d1489ef73a4fb7f896803a6e0b1016fd9875c98867d8662e71c9ca2",
+   "xet_hash": "5945500fc652444e0507097af62f91af3ad8b106cc91ab3dc071d9d3e9ff3724"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00059.parquet",
+   "size": 797485761,
+   "sha256": "e61e5a618af05cabc333d6433a35a3b476811c05565fe4317f0fbcff8f94bffc",
+   "xet_hash": "731049d7cf15553a364cde2cf60a149cf6412845e8eaec36f6e6b3c27da1ddc4"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00060.parquet",
+   "size": 240748074,
+   "sha256": "1b4e427231f4073b1ff0d7f29b8183bdea3d0d5d16f98f0b73595af7ac1fc2a0",
+   "xet_hash": "1da00cc575f4c6e50b60361c7fd6b8aee94812010ddb135a1005214782994aa0"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00061.parquet",
+   "size": 311417118,
+   "sha256": "51f6a0d83466f8bfa1e1fa62c96b876f1964e0958f55826f7b46859fcd18911f",
+   "xet_hash": "ac6c2870614e213d5698d08f3306bd741b8331ad6b703469c128efdcceab9cd0"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00062.parquet",
+   "size": 375793606,
+   "sha256": "25dee66ea5554b31de6970ac005791dd0b84cf926cfaee5ffa41a7753b43a202",
+   "xet_hash": "7dd1911063dc64650c081aa62b99411ae44538ff2746f4582f5a98fef7ebba91"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00063.parquet",
+   "size": 114524313,
+   "sha256": "9fff29d27ff1923cff8841e8e98c1e086fe83be5600f16f0625cf7826afd6051",
+   "xet_hash": "4f01ea4f6d191f02de06f46d14d49d3f817a2d8548b569c6bf17f471989cf461"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00064.parquet",
+   "size": 244736372,
+   "sha256": "0077c5caa286d146dd0188f6691f7db6621088e054f9ce36f8b8b06bf8889b29",
+   "xet_hash": "a33d945ed624db92358fb5e19d6eaa740bce55c9298c40e47df621ed549975e7"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00065.parquet",
+   "size": 593488950,
+   "sha256": "6265a6c4c23ee5a46761b310697cfce9c92a18fe65c3fdf1b7c3faccf8d2f184",
+   "xet_hash": "26fa617eb4bc7ca8401778a16c21b776ce965dafb8048ff78f7488d8dd9e45d6"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00066.parquet",
+   "size": 445857228,
+   "sha256": "a89d5db197a79e823b1ec25e95d4388dc800d3cbe554634d7d71ef41973d369a",
+   "xet_hash": "db23219db6363842b77fb63468728a9fb435d820002b2753e09be88a20c92c22"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00067.parquet",
+   "size": 373522649,
+   "sha256": "0c673ff9b9e4220ba066ec049cf46a311231a38de36491da0e4e24d99d348b7b",
+   "xet_hash": "0e144ac49b4c6cf12a00308affa5a39864d8e2822c9ea5015d7559b45e4c3465"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00068.parquet",
+   "size": 463275226,
+   "sha256": "93f61637f9ade5554f8e985d71627ecda6f447cf23c6a426d93afaf5857db8dc",
+   "xet_hash": "01d4b356f53e559ad75d67ba42754ed1098c19782860f7ac5c0a53649cfbc753"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00069.parquet",
+   "size": 131135824,
+   "sha256": "6a563472b7475aacd29f60598706f21abf17da923d7a994951ef10da4f3dd970",
+   "xet_hash": "e5dfb130ee000903ab5f23922f8b0b16e6db70f6574147ce8cb4545f8fb21c3f"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00070.parquet",
+   "size": 448852960,
+   "sha256": "b37e1179173f340f49caeff9682657926439f1a9afa99bc10bf4dec2a464c70e",
+   "xet_hash": "7180ec381873dd03b6bdbf7c2bd3f5c7405186f3957399943f704d3a0220fb59"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00071.parquet",
+   "size": 253006829,
+   "sha256": "df4841c035f858b99818c2cdc77b29bbc32bdbf16c01353c6f35199988f7b999",
+   "xet_hash": "af5e38e2dae5ebd1acabffc8ec0f72895dab07cc2b5b722daef9863d5b4307d5"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00072.parquet",
+   "size": 67891706,
+   "sha256": "22f10315bc4b86eb455a9a5bcec5b78d97d4e18c7dbf301f650ecbbc0abdc722",
+   "xet_hash": "a0ed767fab510fd454e75cbdae3eeab9b25ad8e91f9110b8e6e474700f25f4f7"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00073.parquet",
+   "size": 504477815,
+   "sha256": "2724aacd79b30d4b245d538b7b253640fdcec51c2fd2a1413ae51bc71968cbc6",
+   "xet_hash": "2c7927f08daa38be329d3bc1f75d14fa92f2df1a452b7c16656267db2a68376e"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00074.parquet",
+   "size": 340809249,
+   "sha256": "cea54925d53d6ebf01562de06d4bee979dad79ebf2140f18f969d8e5ea943be8",
+   "xet_hash": "7b73e7508a4c61975bb8c039d0abed27050584e7ad2b4ae567ba9c1b03fc42c4"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00075.parquet",
+   "size": 277316102,
+   "sha256": "759d588e8da6028a2ff8b004cec92478a08d3cc7d6b8e69d68c708a0c6dd32fc",
+   "xet_hash": "5833e8dbb91d7df3a6e7c9d971304b4739b2249cfebeba407efd84fac796e9bb"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00076.parquet",
+   "size": 327248284,
+   "sha256": "186a1a94b7794796766372ed5e2728ad15703581fb987c1640880bfc9bbb188d",
+   "xet_hash": "b72bf03d700123ea2fb99df41d742c6678d73ca8c48d284c2469e6435f2d0784"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00077.parquet",
+   "size": 372369126,
+   "sha256": "89d7b6ad4ade81fc6ebbeb0bb082f0a6e8c7a003edf4bc3151efc2fc81bd706d",
+   "xet_hash": "413885d2b5c2eeadaa82ec988016b6dce8fefef6e8650006d924b8abcf18c200"
+  },
+  {
+   "path": "data/eng_Latn/train/005_00078.parquet",
+   "size": 123407902,
+   "sha256": "88f90bde83a2c43d740a4f11f7d18bb8ea2f914ea68a82ecdf8e3197e731bfdc",
+   "xet_hash": "970660061ded4bb2a8b55e7f33eee8d5d6391ee409b01ac0b25d13cac42bc44c"
+  }
+ ]
+}

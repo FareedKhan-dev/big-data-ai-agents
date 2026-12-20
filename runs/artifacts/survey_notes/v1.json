@@ -1,0 +1,3842 @@
+[
+ {
+  "key": "004_00024/0247:034",
+  "ok": true,
+  "kind": "shooting club event report"
+ },
+ {
+  "key": "003_00049/0282:872",
+  "ok": true,
+  "kind": "obituary notice"
+ },
+ {
+  "key": "000_00082/0121:076",
+  "ok": true,
+  "kind": "approval correspondence email"
+ },
+ {
+  "key": "000_00090/0311:926",
+  "ok": true,
+  "kind": "press release"
+ },
+ {
+  "key": "001_00038/0148:710",
+  "ok": true,
+  "kind": "community activity calendar"
+ },
+ {
+  "key": "004_00057/0231:286",
+  "ok": true,
+  "kind": "session schedule entry"
+ },
+ {
+  "key": "002_00048/0258:903",
+  "ok": true,
+  "kind": "concert event listing"
+ },
+ {
+  "key": "004_00015/0044:329",
+  "ok": true,
+  "kind": "membership application form"
+ },
+ {
+  "key": "001_00016/0241:484",
+  "ok": true,
+  "kind": "sports camp flyer with registration forms"
+ },
+ {
+  "key": "004_00066/0340:660",
+  "ok": true,
+  "kind": "liability waiver and assumption-of-risk agreement"
+ },
+ {
+  "key": "002_00025/0404:812",
+  "ok": true,
+  "kind": "daily health screening form"
+ },
+ {
+  "key": "004_00018/0255:103",
+  "ok": true,
+  "kind": "league standings sheet"
+ },
+ {
+  "key": "001_00049/0193:032",
+  "ok": true,
+  "kind": "sports club squad requirements guide"
+ },
+ {
+  "key": "004_00095/0235:874",
+  "ok": true,
+  "kind": "adult education course catalogue"
+ },
+ {
+  "key": "000_00039/0328:131",
+  "ok": true,
+  "kind": "church summer camp programme brochure"
+ },
+ {
+  "key": "005_00023/0033:056",
+  "ok": true,
+  "kind": "marathon entry programme guidelines"
+ },
+ {
+  "key": "003_00064/0315:579",
+  "ok": true,
+  "kind": "funeral home obituary and online guestbook page"
+ },
+ {
+  "key": "004_00030/0349:841",
+  "ok": true,
+  "kind": "swimming competition medal results table"
+ },
+ {
+  "key": "002_00093/0384:615",
+  "ok": true,
+  "kind": "church bulletin and guest registry"
+ },
+ {
+  "key": "004_00078/0211:292",
+  "ok": true,
+  "kind": "triathlon age-group results listing"
+ },
+ {
+  "key": "004_00057/0231:617",
+  "ok": true,
+  "kind": "livestock saleyards market report"
+ },
+ {
+  "key": "001_00035/0330:130",
+  "ok": true,
+  "kind": "horse show class schedule and event notes"
+ },
+ {
+  "key": "003_00095/0318:853",
+  "ok": true,
+  "kind": "Catholic parish bulletin"
+ },
+ {
+  "key": "000_00058/0302:883",
+  "ok": true,
+  "kind": "dog agility show schedule"
+ },
+ {
+  "key": "000_00088/0390:333",
+  "ok": true,
+  "kind": "newspaper feature article"
+ },
+ {
+  "key": "001_00070/0098:565",
+  "ok": true,
+  "kind": "online event invitation"
+ },
+ {
+  "key": "004_00052/0383:837",
+  "ok": true,
+  "kind": "political party ward newsletter"
+ },
+ {
+  "key": "003_00081/0328:610",
+  "ok": true,
+  "kind": "golf league scorecard sheet"
+ },
+ {
+  "key": "004_00057/0131:181",
+  "ok": true,
+  "kind": "event registration form"
+ },
+ {
+  "key": "000_00071/0272:090",
+  "ok": true,
+  "kind": "benefit concert flyer"
+ },
+ {
+  "key": "001_00015/0304:310",
+  "ok": true,
+  "kind": "chess title result certificate"
+ },
+ {
+  "key": "002_00053/0253:041",
+  "ok": true,
+  "kind": "corporate sponsorship newsletter article"
+ },
+ {
+  "key": "001_00008/0094:782",
+  "ok": true,
+  "kind": "daily newspaper compilation"
+ },
+ {
+  "key": "002_00086/0129:006",
+  "ok": true,
+  "kind": "promotional brochure or postcard"
+ },
+ {
+  "key": "001_00014/0177:953",
+  "ok": true,
+  "kind": "parade entry registration form"
+ },
+ {
+  "key": "004_00003/0008:678",
+  "ok": true,
+  "kind": "seminar announcement flyer"
+ },
+ {
+  "key": "001_00006/0291:310",
+  "ok": true,
+  "kind": "school memorabilia order catalog and form"
+ },
+ {
+  "key": "003_00058/0228:680",
+  "ok": true,
+  "kind": "automobile club newsletter with meeting minutes"
+ },
+ {
+  "key": "001_00052/0356:486",
+  "ok": true,
+  "kind": "competition event handbook"
+ },
+ {
+  "key": "002_00093/0184:985",
+  "ok": true,
+  "kind": "car club newsletter"
+ },
+ {
+  "key": "000_00074/0098:391",
+  "ok": true,
+  "kind": "neighborhood civic association newsletter"
+ },
+ {
+  "key": "003_00094/0260:238",
+  "ok": true,
+  "kind": "museum newsletter"
+ },
+ {
+  "key": "003_00003/0040:597",
+  "ok": true,
+  "kind": "livery company master's message"
+ },
+ {
+  "key": "000_00006/0119:943",
+  "ok": true,
+  "kind": "historical society museum newsletter"
+ },
+ {
+  "key": "000_00029/0196:508",
+  "ok": true,
+  "kind": "municipal ordinance"
+ },
+ {
+  "key": "003_00097/0200:932",
+  "ok": true,
+  "kind": "public library newsletter"
+ },
+ {
+  "key": "004_00076/0169:466",
+  "ok": true,
+  "kind": "auto sports club newsletter"
+ },
+ {
+  "key": "004_00069/0434:934",
+  "ok": true,
+  "kind": "car club newsletter"
+ },
+ {
+  "key": "004_00007/0407:717",
+  "ok": true,
+  "kind": "public hearing information sheet (municipal special assessment project)"
+ },
+ {
+  "key": "000_00062/0150:771",
+  "ok": true,
+  "kind": "land use application form (residential subdivision pre-application)"
+ },
+ {
+  "key": "003_00044/0337:100",
+  "ok": true,
+  "kind": "avalanche forecast bulletin"
+ },
+ {
+  "key": "002_00095/0184:725",
+  "ok": true,
+  "kind": "state agricultural pest regulatory ruling (host-free district declaration)"
+ },
+ {
+  "key": "000_00029/0234:504",
+  "ok": true,
+  "kind": "planning division staff report addendum (plat review)"
+ },
+ {
+  "key": "003_00036/0039:591",
+  "ok": true,
+  "kind": "news release (commercial real estate transaction announcement)"
+ },
+ {
+  "key": "001_00057/0076:117",
+  "ok": true,
+  "kind": "municipal organizational chart"
+ },
+ {
+  "key": "000_00036/0229:235",
+  "ok": true,
+  "kind": "real estate investment trust (REIT) property profile / fact sheet"
+ },
+ {
+  "key": "001_00097/0289:344",
+  "ok": true,
+  "kind": "regulatory agency correspondence (summary of public outreach/open house)"
+ },
+ {
+  "key": "003_00014/0170:731",
+  "ok": true,
+  "kind": "police department media/blotter report (daily incident log)"
+ },
+ {
+  "key": "000_00055/0356:476",
+  "ok": true,
+  "kind": "board item summary (agency meeting agenda packet item)"
+ },
+ {
+  "key": "000_00014/0375:558",
+  "ok": true,
+  "kind": "library board policy document (emergencies/disasters policy)"
+ },
+ {
+  "key": "002_00032/0112:342",
+  "ok": true,
+  "kind": "municipal zoning ordinance"
+ },
+ {
+  "key": "002_00098/0220:163",
+  "ok": true,
+  "kind": "district financial tracking report"
+ },
+ {
+  "key": "000_00042/0149:210",
+  "ok": true,
+  "kind": "committee information pack"
+ },
+ {
+  "key": "004_00097/0106:144",
+  "ok": true,
+  "kind": "county commission meeting minutes"
+ },
+ {
+  "key": "002_00039/0397:366",
+  "ok": true,
+  "kind": "industry association presentation deck"
+ },
+ {
+  "key": "000_00082/0121:461",
+  "ok": true,
+  "kind": "tax delinquency list"
+ },
+ {
+  "key": "002_00044/0369:644",
+  "ok": true,
+  "kind": "traffic impact analysis"
+ },
+ {
+  "key": "001_00092/0112:008",
+  "ok": true,
+  "kind": "planning committee addendum report"
+ },
+ {
+  "key": "001_00074/0336:800",
+  "ok": true,
+  "kind": "monthly financial and operational report"
+ },
+ {
+  "key": "003_00047/0121:507",
+  "ok": true,
+  "kind": "planning application officer report"
+ },
+ {
+  "key": "000_00087/0245:623",
+  "ok": true,
+  "kind": "planning commission meeting minutes"
+ },
+ {
+  "key": "001_00019/0028:282",
+  "ok": true,
+  "kind": "zoning code district regulations"
+ },
+ {
+  "key": "002_00075/0321:236",
+  "ok": true,
+  "kind": "municipal sewer connection permit application form"
+ },
+ {
+  "key": "002_00008/0182:452",
+  "ok": true,
+  "kind": "municipal tender cancellation notice"
+ },
+ {
+  "key": "001_00040/0179:155",
+  "ok": true,
+  "kind": "tribal council resolution adopting a priority list"
+ },
+ {
+  "key": "001_00047/0178:578",
+  "ok": true,
+  "kind": "commercial real estate lease listing"
+ },
+ {
+  "key": "003_00089/0420:636",
+  "ok": true,
+  "kind": "directions-to-a-business sheet"
+ },
+ {
+  "key": "002_00008/0182:702",
+  "ok": true,
+  "kind": "development project justification statement"
+ },
+ {
+  "key": "004_00083/0064:373",
+  "ok": true,
+  "kind": "cycling route map legend and description"
+ },
+ {
+  "key": "000_00013/0105:000",
+  "ok": true,
+  "kind": "planned-gift program information sheet"
+ },
+ {
+  "key": "001_00072/0250:733",
+  "ok": true,
+  "kind": "utility district annexation resolution"
+ },
+ {
+  "key": "001_00015/0101:610",
+  "ok": true,
+  "kind": "civil engineering construction plan set cover/general notes sheet"
+ },
+ {
+  "key": "002_00096/0361:227",
+  "ok": true,
+  "kind": "bilingual community advocacy demands list"
+ },
+ {
+  "key": "002_00075/0321:254",
+  "ok": true,
+  "kind": "residential floor plan study sheet"
+ },
+ {
+  "key": "003_00075/0378:735",
+  "ok": true,
+  "kind": "conference presentation transcript / proceedings paper"
+ },
+ {
+  "key": "002_00079/0030:153",
+  "ok": true,
+  "kind": "government road network schedule / designated route list"
+ },
+ {
+  "key": "004_00073/0001:440",
+  "ok": true,
+  "kind": "building code compliance declaration form"
+ },
+ {
+  "key": "001_00025/0022:506",
+  "ok": true,
+  "kind": "sheriff's sale cost sheet and real estate transfer tax statement packet"
+ },
+ {
+  "key": "004_00047/0209:068",
+  "ok": true,
+  "kind": "published freight tariff page (household goods moving rates)"
+ },
+ {
+  "key": "005_00028/0073:672",
+  "ok": true,
+  "kind": "master's thesis (open access institutional repository record)"
+ },
+ {
+  "key": "003_00034/0133:435",
+  "ok": true,
+  "kind": "new home community marketing brochure / specification sheet"
+ },
+ {
+  "key": "003_00089/0420:952",
+  "ok": true,
+  "kind": "municipal ordinance amending a city code, with staff report"
+ },
+ {
+  "key": "003_00090/0046:261",
+  "ok": true,
+  "kind": "historic structures survey / nomination form with narrative and illustrations"
+ },
+ {
+  "key": "002_00031/0313:419",
+  "ok": true,
+  "kind": "oil and gas well permit file (state regulatory notices and records)"
+ },
+ {
+  "key": "004_00042/0355:471",
+  "ok": true,
+  "kind": "public comment letter on a draft environmental impact statement"
+ },
+ {
+  "key": "004_00049/0317:585",
+  "ok": true,
+  "kind": "administrative hearing officer's proposed final decision on a coastal permit application"
+ },
+ {
+  "key": "005_00009/0056:891",
+  "ok": true,
+  "kind": "health-and-safety instructional poster"
+ },
+ {
+  "key": "002_00069/0307:048",
+  "ok": true,
+  "kind": "product care and cleaning recommendation sheet"
+ },
+ {
+  "key": "004_00020/0010:344",
+  "ok": true,
+  "kind": "vehicle service bulletin"
+ },
+ {
+  "key": "000_00016/0159:930",
+  "ok": true,
+  "kind": "equipment monthly readiness check form"
+ },
+ {
+  "key": "003_00028/0360:758",
+  "ok": true,
+  "kind": "technical standards comparison note"
+ },
+ {
+  "key": "004_00036/0034:371",
+  "ok": true,
+  "kind": "trade-magazine new-products roundup"
+ },
+ {
+  "key": "000_00024/0063:739",
+  "ok": true,
+  "kind": "industrial software module datasheet"
+ },
+ {
+  "key": "003_00082/0029:937",
+  "ok": true,
+  "kind": "consumer advice blog article"
+ },
+ {
+  "key": "002_00066/0207:643",
+  "ok": true,
+  "kind": "press release"
+ },
+ {
+  "key": "003_00017/0338:188",
+  "ok": true,
+  "kind": "cleaning product label or data summary"
+ },
+ {
+  "key": "003_00026/0189:633",
+  "ok": true,
+  "kind": "hardware installation instruction sheet"
+ },
+ {
+  "key": "000_00082/0121:624",
+  "ok": true,
+  "kind": "exploded-view parts list / spare parts catalogue page"
+ },
+ {
+  "key": "004_00017/0427:948",
+  "ok": true,
+  "kind": "Safety Data Sheet (SDS)"
+ },
+ {
+  "key": "003_00021/0259:559",
+  "ok": true,
+  "kind": "Press Release"
+ },
+ {
+  "key": "003_00010/0124:463",
+  "ok": true,
+  "kind": "Search Results Page / Link Aggregator"
+ },
+ {
+  "key": "004_00008/0044:746",
+  "ok": true,
+  "kind": "Book Catalog / Bibliography List"
+ },
+ {
+  "key": "004_00020/0010:922",
+  "ok": true,
+  "kind": "SEO Content Page / Video Transcript Aggregator"
+ },
+ {
+  "key": "002_00007/0353:934",
+  "ok": true,
+  "kind": "User Guide"
+ },
+ {
+  "key": "002_00038/0055:593",
+  "ok": true,
+  "kind": "Search Results Page / Link Aggregator"
+ },
+ {
+  "key": "000_00090/0317:668",
+  "ok": true,
+  "kind": "User Manual"
+ },
+ {
+  "key": "004_00094/0324:135",
+  "ok": true,
+  "kind": "Technical Article"
+ },
+ {
+  "key": "000_00043/0047:250",
+  "ok": true,
+  "kind": "Technical Documentation / Source Code Annotation"
+ },
+ {
+  "key": "002_00022/0240:253",
+  "ok": true,
+  "kind": "Integration Guide"
+ },
+ {
+  "key": "001_00063/0179:827",
+  "ok": true,
+  "kind": "Product Catalog Page"
+ },
+ {
+  "key": "003_00005/0396:237",
+  "ok": true,
+  "kind": "product fit/sizing claim (glove)"
+ },
+ {
+  "key": "003_00078/0087:760",
+  "ok": true,
+  "kind": "engineering specification diagram / cutaway annotation sheet"
+ },
+ {
+  "key": "004_00006/0228:492",
+  "ok": true,
+  "kind": "air cargo service advertisement"
+ },
+ {
+  "key": "000_00010/0294:344",
+  "ok": true,
+  "kind": "manufacturer's suggested retail price (MSRP) invoice/statement"
+ },
+ {
+  "key": "001_00099/0073:643",
+  "ok": true,
+  "kind": "EU Declaration of Performance (construction product)"
+ },
+ {
+  "key": "000_00092/0110:485",
+  "ok": true,
+  "kind": "construction project scope/completion description"
+ },
+ {
+  "key": "005_00003/0060:645",
+  "ok": true,
+  "kind": "trade announcement / company merger notice advertisement"
+ },
+ {
+  "key": "004_00092/0008:781",
+  "ok": true,
+  "kind": "furniture product specification listing"
+ },
+ {
+  "key": "004_00021/0113:800",
+  "ok": true,
+  "kind": "technical data sheet (electrical component comparison table)"
+ },
+ {
+  "key": "004_00081/0156:175",
+  "ok": true,
+  "kind": "engine workshop/service specification sheet"
+ },
+ {
+  "key": "002_00017/0328:879",
+  "ok": true,
+  "kind": "aggregated web article / SEO content compilation on a technical topic"
+ },
+ {
+  "key": "004_00094/0208:249",
+  "ok": true,
+  "kind": "power tool user manual / instruction guide"
+ },
+ {
+  "key": "001_00061/0181:212",
+  "ok": true,
+  "kind": "agricultural weather data table"
+ },
+ {
+  "key": "000_00064/0376:480",
+  "ok": true,
+  "kind": "product user manual"
+ },
+ {
+  "key": "001_00099/0073:379",
+  "ok": true,
+  "kind": "vehicle sales brochure"
+ },
+ {
+  "key": "000_00074/0098:095",
+  "ok": true,
+  "kind": "equipment installation manual"
+ },
+ {
+  "key": "003_00082/0136:154",
+  "ok": true,
+  "kind": "service quotes and sales agreements packet"
+ },
+ {
+  "key": "003_00079/0221:680",
+  "ok": true,
+  "kind": "machinery product catalogue"
+ },
+ {
+  "key": "000_00011/0219:066",
+  "ok": true,
+  "kind": "reference article on table tennis blade materials"
+ },
+ {
+  "key": "004_00052/0383:283",
+  "ok": true,
+  "kind": "appliance installation and maintenance sheet"
+ },
+ {
+  "key": "003_00017/0094:461",
+  "ok": true,
+  "kind": "hardware option installation guide"
+ },
+ {
+  "key": "001_00006/0291:239",
+  "ok": true,
+  "kind": "wheel price guide"
+ },
+ {
+  "key": "004_00081/0011:491",
+  "ok": true,
+  "kind": "electronic component product catalog"
+ },
+ {
+  "key": "002_00090/0207:268",
+  "ok": true,
+  "kind": "certification marketing guidance presentation"
+ },
+ {
+  "key": "004_00096/0284:632",
+  "ok": true,
+  "kind": "cocktail recipe card"
+ },
+ {
+  "key": "000_00091/0049:710",
+  "ok": true,
+  "kind": "nutrition education handout"
+ },
+ {
+  "key": "002_00043/0239:775",
+  "ok": true,
+  "kind": "product specification / retail packaging label"
+ },
+ {
+  "key": "001_00032/0242:986",
+  "ok": true,
+  "kind": "restaurant dinner specials menu"
+ },
+ {
+  "key": "002_00005/0036:507",
+  "ok": true,
+  "kind": "full-service restaurant food and beverage menu"
+ },
+ {
+  "key": "002_00097/0257:486",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "000_00079/0368:367",
+  "ok": true,
+  "kind": "cafe food and drinks menu"
+ },
+ {
+  "key": "001_00091/0023:092",
+  "ok": true,
+  "kind": "restaurant menu section (mac and cheese and sandwiches)"
+ },
+ {
+  "key": "003_00053/0269:287",
+  "ok": true,
+  "kind": "seasonal take-out meal catalogue"
+ },
+ {
+  "key": "002_00044/0007:678",
+  "ok": true,
+  "kind": "fixed-price tasting dinner menu (prix fixe for two)"
+ },
+ {
+  "key": "001_00047/0328:363",
+  "ok": true,
+  "kind": "home cooking recipe"
+ },
+ {
+  "key": "005_00047/0035:620",
+  "ok": true,
+  "kind": "restaurant lunch/roast menu with wine pairings"
+ },
+ {
+  "key": "000_00008/0041:189",
+  "ok": true,
+  "kind": "bar cocktail menu (bilingual)"
+ },
+ {
+  "key": "003_00001/0202:107",
+  "ok": true,
+  "kind": "beverage/drinks menu"
+ },
+ {
+  "key": "004_00005/0333:011",
+  "ok": true,
+  "kind": "cafe/all-day dining food menu"
+ },
+ {
+  "key": "003_00091/0217:604",
+  "ok": true,
+  "kind": "wine and bar list"
+ },
+ {
+  "key": "003_00011/0021:793",
+  "ok": true,
+  "kind": "seasonal festive set-menu and booking form leaflet"
+ },
+ {
+  "key": "003_00044/0103:057",
+  "ok": true,
+  "kind": "restaurant main-course and side-dish menu"
+ },
+ {
+  "key": "001_00016/0241:756",
+  "ok": true,
+  "kind": "producer recipe booklet / promotional cookbook"
+ },
+ {
+  "key": "004_00017/0165:336",
+  "ok": true,
+  "kind": "restaurant concept/tasting-menu card"
+ },
+ {
+  "key": "000_00080/0029:978",
+  "ok": true,
+  "kind": "meat industry market report / newsletter"
+ },
+ {
+  "key": "004_00084/0123:332",
+  "ok": true,
+  "kind": "banquet and wedding catering package brochure"
+ },
+ {
+  "key": "002_00077/0350:544",
+  "ok": true,
+  "kind": "cafe food and drink menu"
+ },
+ {
+  "key": "000_00036/0229:677",
+  "ok": true,
+  "kind": "brunch menu"
+ },
+ {
+  "key": "003_00050/0128:349",
+  "ok": true,
+  "kind": "restaurant wine list (drinks menu)"
+ },
+ {
+  "key": "000_00073/0187:818",
+  "ok": true,
+  "kind": "café food and drink menu"
+ },
+ {
+  "key": "001_00041/0012:592",
+  "ok": true,
+  "kind": "wine review with numerical score"
+ },
+ {
+  "key": "001_00019/0287:189",
+  "ok": true,
+  "kind": "bakery promotional advertisement / sale flyer"
+ },
+ {
+  "key": "000_00010/0294:316",
+  "ok": true,
+  "kind": "school meal program monthly menu calendar"
+ },
+ {
+  "key": "002_00047/0055:622",
+  "ok": true,
+  "kind": "private events brochure / catering menu"
+ },
+ {
+  "key": "004_00045/0421:949",
+  "ok": true,
+  "kind": "newspaper food feature article"
+ },
+ {
+  "key": "001_00087/0259:496",
+  "ok": true,
+  "kind": "classroom survey response form"
+ },
+ {
+  "key": "004_00054/0274:438",
+  "ok": true,
+  "kind": "bar happy hour specials menu"
+ },
+ {
+  "key": "005_00076/0004:151",
+  "ok": true,
+  "kind": "brunch menu"
+ },
+ {
+  "key": "002_00079/0030:317",
+  "ok": true,
+  "kind": "winery technical sheet / wine fact sheet"
+ },
+ {
+  "key": "004_00081/0011:142",
+  "ok": true,
+  "kind": "winery brand/marketing sheet"
+ },
+ {
+  "key": "003_00005/0396:105",
+  "ok": true,
+  "kind": "branded cocktail recipe leaflet"
+ },
+ {
+  "key": "002_00090/0207:236",
+  "ok": true,
+  "kind": "restaurant food menu"
+ },
+ {
+  "key": "001_00010/0135:996",
+  "ok": true,
+  "kind": "venue private-events and party packages brochure"
+ },
+ {
+  "key": "003_00036/0396:243",
+  "ok": true,
+  "kind": "commercial kitchen equipment product brochure"
+ },
+ {
+  "key": "005_00062/0003:105",
+  "ok": true,
+  "kind": "trade tableware marketing newsletter / insights booklet"
+ },
+ {
+  "key": "000_00073/0187:617",
+  "ok": true,
+  "kind": "function centre wedding catering menu booklet"
+ },
+ {
+  "key": "003_00090/0351:974",
+  "ok": true,
+  "kind": "supermarket weekly sale flyer"
+ },
+ {
+  "key": "002_00009/0282:809",
+  "ok": true,
+  "kind": "bar and drinks list"
+ },
+ {
+  "key": "003_00050/0128:843",
+  "ok": true,
+  "kind": "self-help meal planning workbook"
+ },
+ {
+  "key": "003_00092/0405:391",
+  "ok": true,
+  "kind": "children's educational song lyric sheet with activity instructions"
+ },
+ {
+  "key": "000_00007/0188:831",
+  "ok": true,
+  "kind": "budget recipe book / cookbook extract"
+ },
+ {
+  "key": "000_00045/0205:132",
+  "ok": true,
+  "kind": "furniture product catalogue pages"
+ },
+ {
+  "key": "004_00006/0144:587",
+  "ok": true,
+  "kind": "academic conference call for papers"
+ },
+ {
+  "key": "004_00018/0073:963",
+  "ok": true,
+  "kind": "brand style guide"
+ },
+ {
+  "key": "000_00016/0159:823",
+  "ok": true,
+  "kind": "professional body working party report"
+ },
+ {
+  "key": "002_00014/0032:460",
+  "ok": true,
+  "kind": "campaign ideas list / outreach guidance sheet"
+ },
+ {
+  "key": "000_00042/0149:481",
+  "ok": true,
+  "kind": "academic curriculum vitae"
+ },
+ {
+  "key": "000_00029/0377:532",
+  "ok": true,
+  "kind": "web search result aggregation page"
+ },
+ {
+  "key": "001_00074/0237:586",
+  "ok": true,
+  "kind": "training programme progression criteria"
+ },
+ {
+  "key": "002_00033/0313:564",
+  "ok": true,
+  "kind": "committee meeting agenda"
+ },
+ {
+  "key": "003_00042/0038:497",
+  "ok": true,
+  "kind": "academic event invitation"
+ },
+ {
+  "key": "000_00062/0316:081",
+  "ok": true,
+  "kind": "faculty council meeting agenda"
+ },
+ {
+  "key": "003_00070/0388:186",
+  "ok": true,
+  "kind": "course information leaflet"
+ },
+ {
+  "key": "000_00051/0179:179",
+  "ok": true,
+  "kind": "government operations memo"
+ },
+ {
+  "key": "004_00029/0145:711",
+  "ok": true,
+  "kind": "institutional HR policy and procedure document"
+ },
+ {
+  "key": "003_00020/0188:683",
+  "ok": true,
+  "kind": "institutional academic calendar"
+ },
+ {
+  "key": "000_00056/0073:538",
+  "ok": true,
+  "kind": "tabulated statement of marks / grade report"
+ },
+ {
+  "key": "000_00014/0375:772",
+  "ok": true,
+  "kind": "university course syllabus"
+ },
+ {
+  "key": "000_00049/0129:384",
+  "ok": true,
+  "kind": "government ministry service plan"
+ },
+ {
+  "key": "003_00064/0315:628",
+  "ok": true,
+  "kind": "peer-reviewed qualitative research article"
+ },
+ {
+  "key": "000_00053/0220:882",
+  "ok": true,
+  "kind": "faculty teaching remuneration bill / claim form"
+ },
+ {
+  "key": "000_00036/0148:211",
+  "ok": true,
+  "kind": "high school orientation presentation slides"
+ },
+ {
+  "key": "001_00018/0133:066",
+  "ok": true,
+  "kind": "graduate program application instructions"
+ },
+ {
+  "key": "002_00004/0233:815",
+  "ok": true,
+  "kind": "university assignment question paper set"
+ },
+ {
+  "key": "000_00040/0025:243",
+  "ok": true,
+  "kind": "graduate degree program requirements listing"
+ },
+ {
+  "key": "004_00019/0120:777",
+  "ok": true,
+  "kind": "scholarly journal article on applied linguistics"
+ },
+ {
+  "key": "001_00087/0259:516",
+  "ok": true,
+  "kind": "workshop announcement poster"
+ },
+ {
+  "key": "004_00063/0376:460",
+  "ok": true,
+  "kind": "fund financial report"
+ },
+ {
+  "key": "003_00075/0378:266",
+  "ok": true,
+  "kind": "notice inviting quotations (procurement tender notice)"
+ },
+ {
+  "key": "002_00031/0247:354",
+  "ok": true,
+  "kind": "examination result / candidate call list"
+ },
+ {
+  "key": "003_00019/0102:227",
+  "ok": true,
+  "kind": "college fee notice"
+ },
+ {
+  "key": "002_00025/0263:018",
+  "ok": true,
+  "kind": "press release"
+ },
+ {
+  "key": "004_00009/0359:247",
+  "ok": true,
+  "kind": "internal institutional notice (bilingual)"
+ },
+ {
+  "key": "004_00065/0395:093",
+  "ok": true,
+  "kind": "institutional impact fact sheet / promotional brochure"
+ },
+ {
+  "key": "004_00098/0150:434",
+  "ok": true,
+  "kind": "conference invitation cum call-for-papers circular"
+ },
+ {
+  "key": "003_00057/0308:537",
+  "ok": true,
+  "kind": "municipal commissioner circular (regulatory notification)"
+ },
+ {
+  "key": "004_00075/0247:276",
+  "ok": true,
+  "kind": "examination results tabulation (grade sheet)"
+ },
+ {
+  "key": "002_00006/0019:208",
+  "ok": true,
+  "kind": "academic program plan / degree worksheet"
+ },
+ {
+  "key": "003_00050/0128:891",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "002_00017/0079:576",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "000_00069/0279:493",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "003_00079/0221:427",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "002_00015/0254:103",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "003_00058/0228:692",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "001_00041/0012:036",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "002_00059/0158:751",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "003_00003/0040:673",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "000_00074/0098:994",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "003_00034/0133:533",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "000_00031/0197:752",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "002_00030/0029:457",
+  "ok": true,
+  "kind": "meeting agenda"
+ },
+ {
+  "key": "002_00099/0282:421",
+  "ok": true,
+  "kind": "committee meeting minutes"
+ },
+ {
+  "key": "000_00070/0076:307",
+  "ok": true,
+  "kind": "board meeting minutes"
+ },
+ {
+  "key": "000_00099/0122:601",
+  "ok": true,
+  "kind": "notice of meeting"
+ },
+ {
+  "key": "004_00044/0356:365",
+  "ok": true,
+  "kind": "notice of public meeting with agenda"
+ },
+ {
+  "key": "003_00010/0271:789",
+  "ok": true,
+  "kind": "special meeting minutes"
+ },
+ {
+  "key": "002_00022/0290:390",
+  "ok": true,
+  "kind": "notice of annual meeting and proxy statement"
+ },
+ {
+  "key": "002_00043/0055:103",
+  "ok": true,
+  "kind": "committee meeting minutes"
+ },
+ {
+  "key": "002_00086/0317:482",
+  "ok": true,
+  "kind": "meeting agenda"
+ },
+ {
+  "key": "002_00048/0317:130",
+  "ok": true,
+  "kind": "meeting agenda"
+ },
+ {
+  "key": "000_00036/0229:186",
+  "ok": true,
+  "kind": "city council meeting agenda"
+ },
+ {
+  "key": "003_00034/0034:641",
+  "ok": true,
+  "kind": "school board regular meeting minutes"
+ },
+ {
+  "key": "001_00042/0159:860",
+  "ok": true,
+  "kind": "Municipal meeting notice and agenda posting"
+ },
+ {
+  "key": "002_00047/0150:106",
+  "ok": true,
+  "kind": "Village board of trustees meeting minutes"
+ },
+ {
+  "key": "005_00009/0056:434",
+  "ok": true,
+  "kind": "Mass neighbour-notification correspondence"
+ },
+ {
+  "key": "003_00070/0074:620",
+  "ok": true,
+  "kind": "Community development trust trustees meeting minutes"
+ },
+ {
+  "key": "001_00053/0083:794",
+  "ok": true,
+  "kind": "City council regular meeting minutes"
+ },
+ {
+  "key": "005_00034/0055:881",
+  "ok": true,
+  "kind": "School district board of education meeting minutes"
+ },
+ {
+  "key": "002_00056/0148:169",
+  "ok": true,
+  "kind": "Service club weekly bulletin/newsletter"
+ },
+ {
+  "key": "002_00014/0032:506",
+  "ok": true,
+  "kind": "Professional association newsletter"
+ },
+ {
+  "key": "000_00033/0047:955",
+  "ok": true,
+  "kind": "University governing council unreserved minutes"
+ },
+ {
+  "key": "002_00001/0109:395",
+  "ok": true,
+  "kind": "Court of Verderers meeting minutes"
+ },
+ {
+  "key": "002_00014/0133:015",
+  "ok": true,
+  "kind": "Town board meeting minutes"
+ },
+ {
+  "key": "000_00019/0032:939",
+  "ok": true,
+  "kind": "Corporate committee terms of reference"
+ },
+ {
+  "key": "002_00061/0230:483",
+  "ok": true,
+  "kind": "county commissioners' court meeting minutes"
+ },
+ {
+  "key": "000_00035/0295:098",
+  "ok": true,
+  "kind": "board of directors meeting minutes"
+ },
+ {
+  "key": "000_00067/0092:316",
+  "ok": true,
+  "kind": "cooperative board election news article"
+ },
+ {
+  "key": "003_00094/0260:968",
+  "ok": true,
+  "kind": "city council meeting agenda with attached resolution"
+ },
+ {
+  "key": "003_00036/0235:219",
+  "ok": true,
+  "kind": "tax appeal board hearing agenda and docket"
+ },
+ {
+  "key": "003_00036/0399:277",
+  "ok": true,
+  "kind": "drainage district commissioners meeting agenda"
+ },
+ {
+  "key": "003_00036/0235:539",
+  "ok": true,
+  "kind": "municipal committee meeting minutes"
+ },
+ {
+  "key": "000_00010/0294:260",
+  "ok": true,
+  "kind": "public notice of special board meeting with agenda"
+ },
+ {
+  "key": "003_00053/0323:638",
+  "ok": true,
+  "kind": "corporate annual election of officers notice/agenda"
+ },
+ {
+  "key": "000_00074/0372:930",
+  "ok": true,
+  "kind": "town board/council meeting agenda"
+ },
+ {
+  "key": "004_00065/0332:524",
+  "ok": true,
+  "kind": "stakeholder meeting proposed agenda"
+ },
+ {
+  "key": "001_00014/0177:714",
+  "ok": true,
+  "kind": "municipal charter ordinance"
+ },
+ {
+  "key": "002_00094/0131:769",
+  "ok": true,
+  "kind": "city council meeting minutes"
+ },
+ {
+  "key": "003_00070/0382:129",
+  "ok": true,
+  "kind": "students' association meeting agenda with draft motions"
+ },
+ {
+  "key": "000_00047/0100:304",
+  "ok": true,
+  "kind": "village board of trustees meeting minutes"
+ },
+ {
+  "key": "001_00037/0284:804",
+  "ok": true,
+  "kind": "community council meeting minutes"
+ },
+ {
+  "key": "003_00070/0382:454",
+  "ok": true,
+  "kind": "county board of health meeting minutes"
+ },
+ {
+  "key": "004_00069/0385:852",
+  "ok": true,
+  "kind": "nonprofit board of directors meeting minutes"
+ },
+ {
+  "key": "003_00075/0071:368",
+  "ok": true,
+  "kind": "municipal newsletter"
+ },
+ {
+  "key": "004_00090/0291:283",
+  "ok": true,
+  "kind": "rural municipality council agenda and minutes"
+ },
+ {
+  "key": "004_00003/0008:374",
+  "ok": true,
+  "kind": "committee meeting agenda notice"
+ },
+ {
+  "key": "000_00077/0201:635",
+  "ok": true,
+  "kind": "community college governing board meeting minutes"
+ },
+ {
+  "key": "004_00075/0247:701",
+  "ok": true,
+  "kind": "organisation bylaws with correspondence on amendments"
+ },
+ {
+  "key": "000_00004/0092:931",
+  "ok": true,
+  "kind": "council meeting agenda (statutory notice)"
+ },
+ {
+  "key": "004_00035/0350:829",
+  "ok": true,
+  "kind": "book promotional blurb / back-cover synopsis"
+ },
+ {
+  "key": "004_00063/0210:673",
+  "ok": true,
+  "kind": "vocabulary scaffold / word-meaning study aid"
+ },
+ {
+  "key": "002_00095/0103:829",
+  "ok": true,
+  "kind": "editorial peer-review decision letter"
+ },
+ {
+  "key": "002_00036/0381:968",
+  "ok": true,
+  "kind": "search-engine result listing / web scrape for a book"
+ },
+ {
+  "key": "000_00098/0156:505",
+  "ok": true,
+  "kind": "e-book download landing page / SEO scrape"
+ },
+ {
+  "key": "004_00050/0210:749",
+  "ok": true,
+  "kind": "channelled spiritual Q&A column"
+ },
+ {
+  "key": "001_00099/0232:387",
+  "ok": true,
+  "kind": "e-book download landing page / SEO scrape"
+ },
+ {
+  "key": "000_00093/0078:343",
+  "ok": true,
+  "kind": "art exhibition catalogue essay / critical art writing"
+ },
+ {
+  "key": "003_00031/0282:944",
+  "ok": true,
+  "kind": "graded-reader workbook / language-learning activity sheet"
+ },
+ {
+  "key": "004_00075/0029:966",
+  "ok": true,
+  "kind": "guided journal prompt list / 28-day reflection worksheet"
+ },
+ {
+  "key": "001_00099/0232:262",
+  "ok": true,
+  "kind": "e-book download landing page / SEO scrape"
+ },
+ {
+  "key": "000_00033/0047:676",
+  "ok": true,
+  "kind": "e-book catalogue/listing page with blurbs"
+ },
+ {
+  "key": "001_00016/0247:675",
+  "ok": true,
+  "kind": "search-result / link-aggregation page for textbook study materials"
+ },
+ {
+  "key": "004_00012/0279:188",
+  "ok": true,
+  "kind": "academic comprehensive reading list / bibliography"
+ },
+ {
+  "key": "004_00019/0351:640",
+  "ok": true,
+  "kind": "elementary school lesson plan with teacher directions and answer key"
+ },
+ {
+  "key": "002_00052/0379:591",
+  "ok": true,
+  "kind": "membership organization newsletter"
+ },
+ {
+  "key": "002_00048/0258:120",
+  "ok": true,
+  "kind": "online book product page with customer reviews"
+ },
+ {
+  "key": "003_00060/0051:632",
+  "ok": true,
+  "kind": "scraped document-download landing page aggregating book descriptions"
+ },
+ {
+  "key": "004_00063/0210:440",
+  "ok": true,
+  "kind": "scraped e-book download landing page"
+ },
+ {
+  "key": "003_00022/0194:460",
+  "ok": true,
+  "kind": "transcribed personal pioneer journal / memoir"
+ },
+ {
+  "key": "002_00098/0374:457",
+  "ok": true,
+  "kind": "teacher-librarian book-review newsletter"
+ },
+ {
+  "key": "003_00083/0146:615",
+  "ok": true,
+  "kind": "scraped search-results / link-aggregation page for a literary work"
+ },
+ {
+  "key": "004_00075/0029:837",
+  "ok": true,
+  "kind": "scraped e-book download landing page with catalog listings"
+ },
+ {
+  "key": "000_00005/0007:963",
+  "ok": true,
+  "kind": "sports opinion feature / comparison article"
+ },
+ {
+  "key": "004_00071/0382:025",
+  "ok": true,
+  "kind": "vocal sheet music (SATB choral arrangement)"
+ },
+ {
+  "key": "001_00047/0178:094",
+  "ok": true,
+  "kind": "museum ethnographic catalogue card"
+ },
+ {
+  "key": "002_00096/0124:991",
+  "ok": true,
+  "kind": "music review / album track review"
+ },
+ {
+  "key": "002_00005/0252:804",
+  "ok": true,
+  "kind": "list of place names (railway station/town list)"
+ },
+ {
+  "key": "002_00087/0018:174",
+  "ok": true,
+  "kind": "archival personal letter (digitised, with repository cover sheet)"
+ },
+ {
+  "key": "004_00057/0131:167",
+  "ok": true,
+  "kind": "yearbook photo captions page (school activity section)"
+ },
+ {
+  "key": "002_00017/0270:868",
+  "ok": true,
+  "kind": "primary-school maths worksheet (multiplication crossword puzzle)"
+ },
+ {
+  "key": "002_00092/0346:092",
+  "ok": true,
+  "kind": "personal congratulatory note / letter"
+ },
+ {
+  "key": "004_00067/0249:222",
+  "ok": true,
+  "kind": "archival family letter (digitised, with repository cover sheet)"
+ },
+ {
+  "key": "003_00053/0323:128",
+  "ok": true,
+  "kind": "educational study notes / teaching handout on web design"
+ },
+ {
+  "key": "000_00045/0205:502",
+  "ok": true,
+  "kind": "newspaper page (news items and gossip/column snippets)"
+ },
+ {
+  "key": "004_00021/0113:543",
+  "ok": true,
+  "kind": "journal front matter — list of books reviewed"
+ },
+ {
+  "key": "005_00019/0085:641",
+  "ok": true,
+  "kind": "edited archival documentary volume (naval papers)"
+ },
+ {
+  "key": "003_00003/0040:359",
+  "ok": true,
+  "kind": "student-written school newspaper/magazine issue"
+ },
+ {
+  "key": "000_00029/0196:345",
+  "ok": true,
+  "kind": "translated medieval deathbed will (Geniza legal document)"
+ },
+ {
+  "key": "004_00083/0007:743",
+  "ok": true,
+  "kind": "edited academic volume on conflict management (chapter excerpt with front matter)"
+ },
+ {
+  "key": "004_00006/0228:943",
+  "ok": true,
+  "kind": "phonics/decoding worksheet pack overview (teacher resource)"
+ },
+ {
+  "key": "001_00016/0013:714",
+  "ok": true,
+  "kind": "examination board exemplar candidate responses with examiner commentary"
+ },
+ {
+  "key": "002_00088/0138:919",
+  "ok": true,
+  "kind": "treatise/paper on a cipher system"
+ },
+ {
+  "key": "000_00051/0275:332",
+  "ok": true,
+  "kind": "conference presentation slide deck (exported to text)"
+ },
+ {
+  "key": "001_00039/0105:825",
+  "ok": true,
+  "kind": "academic conference proceedings volume (philosophy)"
+ },
+ {
+  "key": "002_00053/0253:348",
+  "ok": true,
+  "kind": "illustrated scholarly journal article (art and children's literature history)"
+ },
+ {
+  "key": "000_00031/0103:879",
+  "ok": true,
+  "kind": "master's thesis abstract and preliminary pages"
+ },
+ {
+  "key": "000_00082/0121:383",
+  "ok": true,
+  "kind": "presentation slide (evaluation lessons-learned summary)"
+ },
+ {
+  "key": "004_00046/0166:211",
+  "ok": true,
+  "kind": "book review (journal)"
+ },
+ {
+  "key": "000_00066/0011:373",
+  "ok": true,
+  "kind": "peer-reviewed research article"
+ },
+ {
+  "key": "002_00093/0378:110",
+  "ok": true,
+  "kind": "corporate ASX announcement"
+ },
+ {
+  "key": "000_00044/0224:215",
+  "ok": true,
+  "kind": "peer review report"
+ },
+ {
+  "key": "003_00035/0214:913",
+  "ok": true,
+  "kind": "plant variety description"
+ },
+ {
+  "key": "002_00041/0232:412",
+  "ok": true,
+  "kind": "agricultural crop progress report"
+ },
+ {
+  "key": "000_00053/0220:259",
+  "ok": true,
+  "kind": "professional case study / opinion piece"
+ },
+ {
+  "key": "005_00010/0049:490",
+  "ok": true,
+  "kind": "seasonal snowpack report"
+ },
+ {
+  "key": "000_00094/0169:713",
+  "ok": true,
+  "kind": "rare plant status review record"
+ },
+ {
+  "key": "002_00095/0103:442",
+  "ok": true,
+  "kind": "conference abstract"
+ },
+ {
+  "key": "000_00056/0312:730",
+  "ok": true,
+  "kind": "research project proposal/objective statement"
+ },
+ {
+  "key": "001_00071/0051:642",
+  "ok": true,
+  "kind": "curriculum vitae (academic)"
+ },
+ {
+  "key": "001_00044/0024:065",
+  "ok": true,
+  "kind": "trade agreement schedule of reservations"
+ },
+ {
+  "key": "001_00074/0330:252",
+  "ok": true,
+  "kind": "scientific rebuttal brief"
+ },
+ {
+  "key": "000_00050/0041:122",
+  "ok": true,
+  "kind": "corporate sustainability purchasing guidelines"
+ },
+ {
+  "key": "002_00067/0331:447",
+  "ok": true,
+  "kind": "academic journal interview"
+ },
+ {
+  "key": "000_00034/0039:646",
+  "ok": true,
+  "kind": "newspaper feature article"
+ },
+ {
+  "key": "002_00067/0331:876",
+  "ok": true,
+  "kind": "peer-reviewed research article"
+ },
+ {
+  "key": "004_00096/0284:355",
+  "ok": true,
+  "kind": "conference presentation slides"
+ },
+ {
+  "key": "002_00081/0203:405",
+  "ok": true,
+  "kind": "project capacity assessment report"
+ },
+ {
+  "key": "004_00035/0350:038",
+  "ok": true,
+  "kind": "agricultural variety catalogue"
+ },
+ {
+  "key": "002_00043/0239:873",
+  "ok": true,
+  "kind": "peer-reviewed law journal article"
+ },
+ {
+  "key": "002_00068/0107:999",
+  "ok": true,
+  "kind": "peer-reviewed research article"
+ },
+ {
+  "key": "004_00019/0120:118",
+  "ok": true,
+  "kind": "conference workshop programme"
+ },
+ {
+  "key": "003_00050/0128:362",
+  "ok": true,
+  "kind": "examination practical syllabus / required charts list"
+ },
+ {
+  "key": "000_00088/0390:088",
+  "ok": true,
+  "kind": "figure caption from a scientific publication"
+ },
+ {
+  "key": "000_00098/0268:649",
+  "ok": true,
+  "kind": "national agricultural census statistical table"
+ },
+ {
+  "key": "004_00076/0169:995",
+  "ok": true,
+  "kind": "peer-reviewed research commentary / short article"
+ },
+ {
+  "key": "002_00051/0146:518",
+  "ok": true,
+  "kind": "magazine interview/column feature"
+ },
+ {
+  "key": "002_00043/0188:689",
+  "ok": true,
+  "kind": "cover letter transmitting a meeting report, with an attached organisational resolution"
+ },
+ {
+  "key": "001_00015/0101:867",
+  "ok": true,
+  "kind": "industry promotional nutrition fact sheet"
+ },
+ {
+  "key": "004_00080/0222:037",
+  "ok": true,
+  "kind": "legend/index of places for a fictional map"
+ },
+ {
+  "key": "000_00051/0275:002",
+  "ok": true,
+  "kind": "project marketing brochure / one-page pitch sheet"
+ },
+ {
+  "key": "000_00045/0119:374",
+  "ok": true,
+  "kind": "site interpretive species fact card"
+ },
+ {
+  "key": "002_00088/0138:830",
+  "ok": true,
+  "kind": "research conference poster / poster abstract"
+ },
+ {
+  "key": "004_00080/0222:959",
+  "ok": true,
+  "kind": "process explainer infographic"
+ },
+ {
+  "key": "002_00083/0031:303",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "000_00010/0294:386",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "003_00018/0073:686",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "000_00070/0288:994",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "000_00031/0197:906",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "000_00029/0196:633",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "002_00051/0146:466",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "001_00037/0284:780",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "000_00007/0188:917",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "003_00041/0072:017",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "002_00086/0101:249",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "002_00052/0173:699",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "001_00079/0251:804",
+  "ok": true,
+  "kind": "company capability statement"
+ },
+ {
+  "key": "001_00023/0206:426",
+  "ok": true,
+  "kind": "product datasheet / marketing brochure"
+ },
+ {
+  "key": "003_00042/0038:357",
+  "ok": true,
+  "kind": "conference preliminary announcement / call for papers"
+ },
+ {
+  "key": "005_00054/0023:812",
+  "ok": true,
+  "kind": "consultation response by an advocacy organisation"
+ },
+ {
+  "key": "004_00020/0265:369",
+  "ok": true,
+  "kind": "event report / workshop recap"
+ },
+ {
+  "key": "004_00027/0414:155",
+  "ok": true,
+  "kind": "academic curriculum vitae"
+ },
+ {
+  "key": "003_00068/0051:191",
+  "ok": true,
+  "kind": "opinion / commentary essay"
+ },
+ {
+  "key": "000_00005/0007:170",
+  "ok": true,
+  "kind": "software product datasheet"
+ },
+ {
+  "key": "002_00041/0232:722",
+  "ok": true,
+  "kind": "regional economic indicator report"
+ },
+ {
+  "key": "004_00018/0352:708",
+  "ok": true,
+  "kind": "committee work task list"
+ },
+ {
+  "key": "003_00031/0334:526",
+  "ok": true,
+  "kind": "press release"
+ },
+ {
+  "key": "002_00075/0128:021",
+  "ok": true,
+  "kind": "campaign summary briefing of a commissioned report"
+ },
+ {
+  "key": "002_00089/0382:464",
+  "ok": true,
+  "kind": "self-help marketing ebook/report"
+ },
+ {
+  "key": "002_00025/0404:045",
+  "ok": true,
+  "kind": "conference programme/agenda"
+ },
+ {
+  "key": "003_00063/0125:186",
+  "ok": true,
+  "kind": "trade association magazine column"
+ },
+ {
+  "key": "004_00079/0385:322",
+  "ok": true,
+  "kind": "corporate social responsibility annual report section"
+ },
+ {
+  "key": "000_00037/0310:262",
+  "ok": true,
+  "kind": "academic journal editorial/introduction article"
+ },
+ {
+  "key": "004_00007/0311:916",
+  "ok": true,
+  "kind": "public comment letter in a rulemaking docket"
+ },
+ {
+  "key": "002_00071/0188:484",
+  "ok": true,
+  "kind": "political party manifesto/campaign pamphlet"
+ },
+ {
+  "key": "001_00038/0328:827",
+  "ok": true,
+  "kind": "central bank committee meeting record/minutes"
+ },
+ {
+  "key": "003_00002/0002:377",
+  "ok": true,
+  "kind": "vendor product selection and implementation guide"
+ },
+ {
+  "key": "002_00075/0128:157",
+  "ok": true,
+  "kind": "university working paper/opinion essay"
+ },
+ {
+  "key": "000_00055/0150:268",
+  "ok": true,
+  "kind": "exam-answer aggregation webpage content"
+ },
+ {
+  "key": "002_00044/0208:717",
+  "ok": true,
+  "kind": "credit union annual report"
+ },
+ {
+  "key": "003_00084/0199:382",
+  "ok": true,
+  "kind": "magazine opinion/policy article"
+ },
+ {
+  "key": "002_00019/0326:980",
+  "ok": true,
+  "kind": "corporate blog post / thought-leadership article"
+ },
+ {
+  "key": "001_00010/0135:233",
+  "ok": true,
+  "kind": "consulting case study"
+ },
+ {
+  "key": "004_00080/0222:055",
+  "ok": true,
+  "kind": "newspaper business feature article"
+ },
+ {
+  "key": "002_00061/0230:795",
+  "ok": true,
+  "kind": "newspaper business interview/profile"
+ },
+ {
+  "key": "004_00059/0187:897",
+  "ok": true,
+  "kind": "guidance manual excerpt / handbook chapter"
+ },
+ {
+  "key": "001_00014/0177:730",
+  "ok": true,
+  "kind": "newspaper news report (government policy)"
+ },
+ {
+  "key": "004_00054/0274:236",
+  "ok": true,
+  "kind": "organizational management-system policy statement"
+ },
+ {
+  "key": "002_00037/0179:062",
+  "ok": true,
+  "kind": "organizational quality policy statement"
+ },
+ {
+  "key": "001_00015/0304:336",
+  "ok": true,
+  "kind": "press release"
+ },
+ {
+  "key": "003_00028/0155:671",
+  "ok": true,
+  "kind": "magazine opinion/analysis article"
+ },
+ {
+  "key": "000_00047/0100:759",
+  "ok": true,
+  "kind": "training guide / instructional framework handout"
+ },
+ {
+  "key": "000_00013/0105:814",
+  "ok": true,
+  "kind": "conference speech transcript"
+ },
+ {
+  "key": "000_00008/0101:932",
+  "ok": true,
+  "kind": "peer-reviewed research article"
+ },
+ {
+  "key": "004_00075/0013:816",
+  "ok": true,
+  "kind": "student academic essay in an edited volume"
+ },
+ {
+  "key": "001_00099/0073:186",
+  "ok": true,
+  "kind": "corporate responsibility report"
+ },
+ {
+  "key": "000_00023/0107:378",
+  "ok": true,
+  "kind": "peer-reviewed research article"
+ },
+ {
+  "key": "005_00028/0073:826",
+  "ok": true,
+  "kind": "industry presentation slide deck"
+ },
+ {
+  "key": "000_00023/0107:396",
+  "ok": true,
+  "kind": "acquisition announcement briefing pack"
+ },
+ {
+  "key": "002_00090/0207:624",
+  "ok": true,
+  "kind": "public opinion poll press release"
+ },
+ {
+  "key": "004_00073/0014:238",
+  "ok": true,
+  "kind": "UN General Assembly resolution"
+ },
+ {
+  "key": "004_00055/0240:161",
+  "ok": true,
+  "kind": "regulatory news commentary"
+ },
+ {
+  "key": "003_00088/0336:536",
+  "ok": true,
+  "kind": "policy advocacy brief"
+ },
+ {
+  "key": "004_00075/0247:130",
+  "ok": true,
+  "kind": "company profile brochure"
+ },
+ {
+  "key": "004_00078/0055:680",
+  "ok": true,
+  "kind": "organizational vaccine FAQ sheet"
+ },
+ {
+  "key": "004_00090/0194:103",
+  "ok": true,
+  "kind": "practice fee schedule for non-NHS services"
+ },
+ {
+  "key": "001_00016/0353:077",
+  "ok": true,
+  "kind": "wire news article"
+ },
+ {
+  "key": "000_00073/0348:184",
+  "ok": true,
+  "kind": "company blog post / how-to guide"
+ },
+ {
+  "key": "002_00076/0305:261",
+  "ok": true,
+  "kind": "magazine interview feature"
+ },
+ {
+  "key": "002_00092/0297:526",
+  "ok": true,
+  "kind": "public health surveillance report"
+ },
+ {
+  "key": "002_00059/0383:520",
+  "ok": true,
+  "kind": "patient appointment checklist form"
+ },
+ {
+  "key": "003_00026/0189:094",
+  "ok": true,
+  "kind": "professional society position statement"
+ },
+ {
+  "key": "001_00072/0243:418",
+  "ok": true,
+  "kind": "federal regulation (Code of Federal Regulations excerpt)"
+ },
+ {
+  "key": "001_00082/0175:789",
+  "ok": true,
+  "kind": "curriculum vitae (CV)"
+ },
+ {
+  "key": "002_00018/0128:311",
+  "ok": true,
+  "kind": "journal letter to the editor"
+ },
+ {
+  "key": "004_00063/0011:922",
+  "ok": true,
+  "kind": "educational worksheet / case data sheet"
+ },
+ {
+  "key": "001_00016/0241:058",
+  "ok": true,
+  "kind": "peer-reviewed research article (repository deposit)"
+ },
+ {
+  "key": "004_00050/0377:740",
+  "ok": true,
+  "kind": "scraped web-content aggregation page"
+ },
+ {
+  "key": "002_00006/0050:209",
+  "ok": true,
+  "kind": "doctor of nursing practice (DNP) scholarly project report"
+ },
+ {
+  "key": "000_00016/0265:785",
+  "ok": true,
+  "kind": "peer-reviewed original research article"
+ },
+ {
+  "key": "000_00061/0367:781",
+  "ok": true,
+  "kind": "formal advocacy correspondence (open letter requesting information)"
+ },
+ {
+  "key": "002_00040/0179:274",
+  "ok": true,
+  "kind": "peer-reviewed review article"
+ },
+ {
+  "key": "003_00065/0018:046",
+  "ok": true,
+  "kind": "legally binding statement of principles (statutory instrument)"
+ },
+ {
+  "key": "000_00091/0253:952",
+  "ok": true,
+  "kind": "book front matter and promotional blurb"
+ },
+ {
+  "key": "000_00002/0276:064",
+  "ok": true,
+  "kind": "post-mortem participant information letter (clinical trial)"
+ },
+ {
+  "key": "001_00035/0330:912",
+  "ok": true,
+  "kind": "peer-reviewed research article (secondary data analysis)"
+ },
+ {
+  "key": "000_00077/0325:150",
+  "ok": true,
+  "kind": "written parliamentary consultation submission"
+ },
+ {
+  "key": "001_00082/0233:828",
+  "ok": true,
+  "kind": "regulatory safety labeling change notification letter"
+ },
+ {
+  "key": "004_00067/0249:585",
+  "ok": true,
+  "kind": "newspaper feature / promotional health article"
+ },
+ {
+  "key": "004_00083/0064:155",
+  "ok": true,
+  "kind": "print advertisement"
+ },
+ {
+  "key": "002_00006/0019:928",
+  "ok": true,
+  "kind": "formal correspondence (letter to a parliamentary committee)"
+ },
+ {
+  "key": "003_00026/0013:489",
+  "ok": true,
+  "kind": "clinical practice guideline / patient-care protocol sheet"
+ },
+ {
+  "key": "003_00061/0209:260",
+  "ok": true,
+  "kind": "journal article abstract (research summary)"
+ },
+ {
+  "key": "001_00072/0250:340",
+  "ok": true,
+  "kind": "medical records release authorization form"
+ },
+ {
+  "key": "005_00062/0003:804",
+  "ok": true,
+  "kind": "personal finance advice column"
+ },
+ {
+  "key": "002_00031/0247:025",
+  "ok": true,
+  "kind": "educational worksheet / video viewing guide"
+ },
+ {
+  "key": "002_00093/0184:343",
+  "ok": true,
+  "kind": "patient health education fact sheet"
+ },
+ {
+  "key": "000_00000/0118:305",
+  "ok": true,
+  "kind": "advocacy letter to a head of state (governor)"
+ },
+ {
+  "key": "004_00021/0113:429",
+  "ok": true,
+  "kind": "country data profile / statistical dashboard factsheet"
+ },
+ {
+  "key": "001_00068/0171:059",
+  "ok": true,
+  "kind": "peer-reviewed clinical research article (randomized controlled trial report)"
+ },
+ {
+  "key": "004_00069/0434:773",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "000_00053/0220:015",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "004_00073/0001:424",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "000_00088/0390:410",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "002_00075/0321:137",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "002_00051/0146:544",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "000_00099/0101:306",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "001_00028/0281:128",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "004_00049/0317:707",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "004_00006/0228:741",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "001_00087/0259:407",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "004_00003/0008:299",
+  "ok": false,
+  "kind": null
+ },
+ {
+  "key": "002_00005/0036:860",
+  "ok": true,
+  "kind": "school newsletter (class/year group term recap)"
+ },
+ {
+  "key": "002_00082/0258:469",
+  "ok": true,
+  "kind": "standardised test growth report guidance notes"
+ },
+ {
+  "key": "004_00035/0013:499",
+  "ok": true,
+  "kind": "classroom supply list"
+ },
+ {
+  "key": "002_00033/0346:937",
+  "ok": true,
+  "kind": "health and safety guidance sheet"
+ },
+ {
+  "key": "005_00050/0016:483",
+  "ok": true,
+  "kind": "parent advice leaflet on test preparation"
+ },
+ {
+  "key": "003_00075/0162:442",
+  "ok": true,
+  "kind": "subject curriculum intent statement"
+ },
+ {
+  "key": "002_00093/0384:625",
+  "ok": true,
+  "kind": "hall of fame nomination and selection policy"
+ },
+ {
+  "key": "002_00016/0026:213",
+  "ok": true,
+  "kind": "district testing calendar"
+ },
+ {
+  "key": "001_00016/0241:151",
+  "ok": true,
+  "kind": "school alumni newsletter/magazine"
+ },
+ {
+  "key": "002_00047/0150:338",
+  "ok": true,
+  "kind": "weekly whole-school parents' newsletter"
+ },
+ {
+  "key": "004_00010/0266:405",
+  "ok": true,
+  "kind": "school donation appeal letter to parents"
+ },
+ {
+  "key": "002_00073/0249:951",
+  "ok": true,
+  "kind": "school reopening operational guidance letter to parents"
+ },
+ {
+  "key": "004_00006/0144:571",
+  "ok": true,
+  "kind": "employer HR policy document"
+ },
+ {
+  "key": "000_00018/0025:584",
+  "ok": true,
+  "kind": "educational resource standards-alignment sheet"
+ },
+ {
+  "key": "001_00094/0060:260",
+  "ok": true,
+  "kind": "school board policy monitoring report"
+ },
+ {
+  "key": "002_00015/0241:664",
+  "ok": true,
+  "kind": "school class welcome/guidance letter to parents"
+ },
+ {
+  "key": "001_00095/0328:314",
+  "ok": true,
+  "kind": "job description / position bulletin"
+ },
+ {
+  "key": "001_00027/0039:811",
+  "ok": true,
+  "kind": "peer-reviewed academic journal article"
+ },
+ {
+  "key": "002_00038/0055:723",
+  "ok": true,
+  "kind": "teacher day-wise lesson plan book"
+ },
+ {
+  "key": "004_00060/0056:725",
+  "ok": true,
+  "kind": "school nutrition administrative review report"
+ },
+ {
+  "key": "001_00085/0033:775",
+  "ok": true,
+  "kind": "state education agency bureau update bulletin"
+ },
+ {
+  "key": "004_00035/0201:021",
+  "ok": true,
+  "kind": "curriculum and assessment guide (bilingual)"
+ },
+ {
+  "key": "002_00048/0317:597",
+  "ok": true,
+  "kind": "vendor case study / success story"
+ },
+ {
+  "key": "001_00075/0319:433",
+  "ok": true,
+  "kind": "campus emergency procedures manual"
+ },
+ {
+  "key": "000_00013/0105:989",
+  "ok": true,
+  "kind": "public health guidance notice"
+ },
+ {
+  "key": "004_00049/0317:175",
+  "ok": true,
+  "kind": "conference day programme"
+ },
+ {
+  "key": "000_00098/0268:188",
+  "ok": true,
+  "kind": "architectural project profile"
+ },
+ {
+  "key": "003_00018/0073:593",
+  "ok": true,
+  "kind": "classroom supply list"
+ },
+ {
+  "key": "003_00089/0420:983",
+  "ok": true,
+  "kind": "classroom supply list"
+ },
+ {
+  "key": "002_00061/0230:724",
+  "ok": true,
+  "kind": "school transportation change notice"
+ },
+ {
+  "key": "001_00072/0250:974",
+  "ok": true,
+  "kind": "preschool enrollment application form"
+ },
+ {
+  "key": "000_00094/0110:223",
+  "ok": true,
+  "kind": "book catalog summary"
+ },
+ {
+  "key": "002_00015/0254:679",
+  "ok": true,
+  "kind": "school newsletter"
+ },
+ {
+  "key": "001_00034/0269:576",
+  "ok": true,
+  "kind": "charter school status update letter"
+ },
+ {
+  "key": "004_00071/0382:671",
+  "ok": true,
+  "kind": "summer reading assignment letter"
+ },
+ {
+  "key": "002_00005/0252:806",
+  "ok": true,
+  "kind": "school board meeting minutes"
+ },
+ {
+  "key": "000_00020/0096:865",
+  "ok": true,
+  "kind": "internal wayfinding / floor allocation notice"
+ },
+ {
+  "key": "000_00051/0275:111",
+  "ok": true,
+  "kind": "published admissions arrangements consultation paper"
+ },
+ {
+  "key": "003_00081/0081:316",
+  "ok": true,
+  "kind": "local community newspaper page"
+ },
+ {
+  "key": "002_00047/0409:913",
+  "ok": true,
+  "kind": "government education sector strategic plan (core document)"
+ },
+ {
+  "key": "003_00034/0133:507",
+  "ok": true,
+  "kind": "school prospectus / admissions brochure"
+ },
+ {
+  "key": "005_00003/0060:259",
+  "ok": true,
+  "kind": "institutional strategic plan"
+ },
+ {
+  "key": "002_00019/0326:777",
+  "ok": true,
+  "kind": "school e-safety / computing policy statement"
+ },
+ {
+  "key": "000_00006/0206:957",
+  "ok": true,
+  "kind": "biennial drug and alcohol abuse prevention program review report"
+ },
+ {
+  "key": "003_00005/0396:982",
+  "ok": true,
+  "kind": "bilingual international teacher exchange programme brochure"
+ },
+ {
+  "key": "000_00029/0196:745",
+  "ok": true,
+  "kind": "academic senate committee year-end report with meeting agendas and minutes"
+ },
+ {
+  "key": "003_00034/0133:914",
+  "ok": true,
+  "kind": "high school yearbook"
+ },
+ {
+  "key": "004_00078/0375:377",
+  "ok": true,
+  "kind": "doctoral dissertation"
+ },
+ {
+  "key": "000_00040/0344:735",
+  "ok": true,
+  "kind": "advertising complaint determination record"
+ },
+ {
+  "key": "002_00035/0273:711",
+  "ok": true,
+  "kind": "state statutory code section"
+ },
+ {
+  "key": "003_00013/0311:404",
+  "ok": true,
+  "kind": "introduced state bill (proposed statute amendment)"
+ },
+ {
+  "key": "000_00071/0063:357",
+  "ok": true,
+  "kind": "state statutory code section"
+ },
+ {
+  "key": "000_00017/0152:498",
+  "ok": true,
+  "kind": "contractor certification form"
+ },
+ {
+  "key": "004_00020/0265:359",
+  "ok": true,
+  "kind": "police department public FAQ / records-inspection guidance"
+ },
+ {
+  "key": "004_00059/0087:668",
+  "ok": true,
+  "kind": "attorney disciplinary sanction notice (public censure)"
+ },
+ {
+  "key": "000_00058/0173:422",
+  "ok": true,
+  "kind": "proposed federal court order"
+ },
+ {
+  "key": "000_00090/0026:134",
+  "ok": true,
+  "kind": "procurement Q&A addendum (responses to bidder questions)"
+ },
+ {
+  "key": "002_00093/0217:302",
+  "ok": true,
+  "kind": "library patron code of conduct policy"
+ },
+ {
+  "key": "004_00015/0044:209",
+  "ok": true,
+  "kind": "organisational explainer / public information fact sheet"
+ },
+ {
+  "key": "000_00050/0041:955",
+  "ok": true,
+  "kind": "agency policy memorandum to contracted staff"
+ },
+ {
+  "key": "002_00006/0126:629",
+  "ok": true,
+  "kind": "European Patent Office board of appeal decision"
+ },
+ {
+  "key": "004_00044/0143:146",
+  "ok": true,
+  "kind": "Supreme court appellate judgment"
+ },
+ {
+  "key": "000_00060/0364:821",
+  "ok": true,
+  "kind": "Committee meeting report"
+ },
+ {
+  "key": "004_00042/0172:408",
+  "ok": true,
+  "kind": "Workers' compensation appeals board decision and order"
+ },
+ {
+  "key": "001_00004/0228:067",
+  "ok": true,
+  "kind": "Nonprofit sports association bylaws"
+ },
+ {
+  "key": "001_00095/0101:001",
+  "ok": true,
+  "kind": "Election candidate guide"
+ },
+ {
+  "key": "002_00088/0351:831",
+  "ok": true,
+  "kind": "School district board policy"
+ },
+ {
+  "key": "002_00056/0383:548",
+  "ok": true,
+  "kind": "Advocacy organization progress report"
+ },
+ {
+  "key": "002_00017/0137:657",
+  "ok": true,
+  "kind": "Draft political memorandum on federalization"
+ },
+ {
+  "key": "001_00047/0216:006",
+  "ok": true,
+  "kind": "Labor union fleet newsletter"
+ },
+ {
+  "key": "004_00052/0188:138",
+  "ok": true,
+  "kind": "Study annex on indigenous land recognition"
+ },
+ {
+  "key": "001_00087/0287:630",
+  "ok": true,
+  "kind": "Correctional facility inmate handbook"
+ },
+ {
+  "key": "000_00067/0092:712",
+  "ok": true,
+  "kind": "public records demand letter (CPRA compliance)"
+ },
+ {
+  "key": "000_00013/0105:958",
+  "ok": true,
+  "kind": "government press release announcing a court administrative order"
+ },
+ {
+  "key": "002_00051/0402:286",
+  "ok": true,
+  "kind": "informal client correspondence from an attorney"
+ },
+ {
+  "key": "002_00006/0019:196",
+  "ok": true,
+  "kind": "congressional oversight letter requesting information from a federal agency"
+ },
+ {
+  "key": "004_00067/0249:563",
+  "ok": true,
+  "kind": "competitive-exam study note on a constitutional provision"
+ },
+ {
+  "key": "004_00045/0421:462",
+  "ok": true,
+  "kind": "federal court civil cover sheet (AO 119 style)"
+ },
+ {
+  "key": "000_00068/0211:975",
+  "ok": true,
+  "kind": "news wire compilation of two press releases"
+ },
+ {
+  "key": "002_00047/0409:481",
+  "ok": true,
+  "kind": "administrative adjudication consent order approving settlement"
+ },
+ {
+  "key": "001_00074/0097:267",
+  "ok": true,
+  "kind": "county legislative ordinance fact sheet"
+ },
+ {
+  "key": "004_00080/0224:389",
+  "ok": true,
+  "kind": "status report filed with a court on a commissioned study"
+ },
+ {
+  "key": "002_00005/0252:692",
+  "ok": true,
+  "kind": "municipal hearing officer case docket/notice of violations"
+ },
+ {
+  "key": "002_00005/0252:545",
+  "ok": true,
+  "kind": "government service-benefits certification statement with employee schedule"
+ },
+ {
+  "key": "003_00031/0400:882",
+  "ok": true,
+  "kind": "college athletics media guide"
+ },
+ {
+  "key": "000_00091/0376:800",
+  "ok": true,
+  "kind": "court filing (brief in opposition)"
+ },
+ {
+  "key": "001_00081/0003:590",
+  "ok": true,
+  "kind": "administrative consent agreement and final order"
+ },
+ {
+  "key": "000_00074/0372:531",
+  "ok": true,
+  "kind": "law review article"
+ },
+ {
+  "key": "001_00087/0259:509",
+  "ok": true,
+  "kind": "liquor licence enforcement hearing decision"
+ },
+ {
+  "key": "004_00091/0284:095",
+  "ok": true,
+  "kind": "public transit rider newsletter"
+ },
+ {
+  "key": "001_00010/0135:495",
+  "ok": true,
+  "kind": "opinion column promoting a product"
+ },
+ {
+  "key": "002_00083/0031:332",
+  "ok": true,
+  "kind": "pro se prisoner legal filing"
+ },
+ {
+  "key": "004_00078/0375:706",
+  "ok": true,
+  "kind": "government-commissioned review report"
+ },
+ {
+  "key": "005_00062/0003:966",
+  "ok": true,
+  "kind": "air traffic regulations (rule part)"
+ },
+ {
+  "key": "001_00032/0270:539",
+  "ok": true,
+  "kind": "administrative attorney fee order"
+ },
+ {
+  "key": "003_00034/0133:097",
+  "ok": true,
+  "kind": "law school faculty blog post"
+ },
+ {
+  "key": "004_00048/0084:945",
+  "ok": true,
+  "kind": "Catholic parish worship bulletin"
+ },
+ {
+  "key": "002_00044/0007:318",
+  "ok": true,
+  "kind": "Sunday school sermon outline"
+ },
+ {
+  "key": "003_00065/0002:509",
+  "ok": true,
+  "kind": "Protestant church order-of-service and parish newsletter"
+ },
+ {
+  "key": "000_00034/0039:382",
+  "ok": true,
+  "kind": "Para-church ministry newsletter"
+ },
+ {
+  "key": "004_00005/0333:611",
+  "ok": true,
+  "kind": "Aggregated web search results page for a biblical exegesis paper"
+ },
+ {
+  "key": "002_00052/0023:131",
+  "ok": true,
+  "kind": "Funeral home obituary and memorial tribute page"
+ },
+ {
+  "key": "004_00017/0427:693",
+  "ok": true,
+  "kind": "Small group Bible study discussion guide"
+ },
+ {
+  "key": "003_00063/0264:078",
+  "ok": true,
+  "kind": "Worship choir song sheet / praise set list"
+ },
+ {
+  "key": "003_00061/0360:271",
+  "ok": true,
+  "kind": "Bible study teaching notes on mission"
+ },
+ {
+  "key": "000_00028/0333:567",
+  "ok": true,
+  "kind": "Presbyterian liturgical order of worship (script for use)"
+ },
+ {
+  "key": "004_00050/0377:035",
+  "ok": true,
+  "kind": "Pastoral announcement script for an annual giving campaign"
+ },
+ {
+  "key": "003_00060/0356:973",
+  "ok": true,
+  "kind": "Daily Gospel reflection with commentary"
+ },
+ {
+  "key": "000_00028/0333:271",
+  "ok": true,
+  "kind": "oral history interview transcript"
+ },
+ {
+  "key": "003_00082/0029:024",
+  "ok": true,
+  "kind": "worship bulletin / order of service"
+ },
+ {
+  "key": "003_00042/0038:619",
+  "ok": true,
+  "kind": "sermon manuscript / sermon notes"
+ },
+ {
+  "key": "000_00019/0032:107",
+  "ok": true,
+  "kind": "synagogue weekly Torah bulletin"
+ },
+ {
+  "key": "002_00094/0328:327",
+  "ok": true,
+  "kind": "program newsletter"
+ },
+ {
+  "key": "000_00002/0276:096",
+  "ok": true,
+  "kind": "Catholic parish bulletin"
+ },
+ {
+  "key": "004_00013/0398:582",
+  "ok": true,
+  "kind": "church newsletter / devotional magazine"
+ },
+ {
+  "key": "000_00019/0054:169",
+  "ok": true,
+  "kind": "course syllabus"
+ },
+ {
+  "key": "000_00064/0340:433",
+  "ok": true,
+  "kind": "ebook download/listing page"
+ },
+ {
+  "key": "003_00065/0002:440",
+  "ok": true,
+  "kind": "Bible study lesson worksheet"
+ },
+ {
+  "key": "001_00068/0051:018",
+  "ok": true,
+  "kind": "worship bulletin / order of worship"
+ },
+ {
+  "key": "002_00070/0166:017",
+  "ok": true,
+  "kind": "Lutheran worship bulletin"
+ },
+ {
+  "key": "001_00019/0287:938",
+  "ok": true,
+  "kind": "missionary support letter"
+ },
+ {
+  "key": "000_00068/0211:366",
+  "ok": true,
+  "kind": "devotional article"
+ },
+ {
+  "key": "000_00098/0268:528",
+  "ok": true,
+  "kind": "parish bulletin"
+ },
+ {
+  "key": "000_00045/0119:765",
+  "ok": true,
+  "kind": "ecumenical meeting notes"
+ },
+ {
+  "key": "003_00067/0368:386",
+  "ok": true,
+  "kind": "church community newsletter"
+ },
+ {
+  "key": "001_00058/0159:822",
+  "ok": true,
+  "kind": "children's religious activity page"
+ },
+ {
+  "key": "003_00036/0235:043",
+  "ok": true,
+  "kind": "letter of commendation"
+ },
+ {
+  "key": "003_00036/0396:692",
+  "ok": true,
+  "kind": "Catholic parish bulletin"
+ },
+ {
+  "key": "000_00064/0376:440",
+  "ok": true,
+  "kind": "Catholic parish bulletin"
+ },
+ {
+  "key": "000_00020/0096:120",
+  "ok": true,
+  "kind": "missions newsletter"
+ },
+ {
+  "key": "000_00094/0110:780",
+  "ok": true,
+  "kind": "theological discussion paper"
+ },
+ {
+  "key": "004_00052/0081:852",
+  "ok": true,
+  "kind": "Orthodox parish bulletin"
+ },
+ {
+  "key": "001_00075/0019:707",
+  "ok": true,
+  "kind": "sermon or Bible study notes (handwritten draft)"
+ },
+ {
+  "key": "001_00098/0260:298",
+  "ok": true,
+  "kind": "Catholic parish bulletin"
+ },
+ {
+  "key": "001_00034/0269:367",
+  "ok": true,
+  "kind": "Religious education lesson worksheet"
+ },
+ {
+  "key": "000_00088/0186:585",
+  "ok": true,
+  "kind": "Religious allegorical treatise (early printed book excerpt)"
+ },
+ {
+  "key": "003_00088/0191:972",
+  "ok": true,
+  "kind": "Hymn score / carol sheet"
+ },
+ {
+  "key": "001_00007/0191:364",
+  "ok": true,
+  "kind": "Anglican/Episcopal worship bulletin (liturgical order of service)"
+ },
+ {
+  "key": "000_00007/0188:048",
+  "ok": true,
+  "kind": "Academic biblical studies conference paper"
+ },
+ {
+  "key": "002_00009/0282:456",
+  "ok": true,
+  "kind": "College alumni magazine / newsletter"
+ },
+ {
+  "key": "003_00081/0081:091",
+  "ok": true,
+  "kind": "Academic survey article on religious education"
+ },
+ {
+  "key": "004_00053/0227:620",
+  "ok": true,
+  "kind": "Religious profile / founder biography leaflet"
+ },
+ {
+  "key": "000_00031/0103:874",
+  "ok": true,
+  "kind": "Christian magazine issue (front matter with articles and advertisements)"
+ },
+ {
+  "key": "003_00095/0132:115",
+  "ok": true,
+  "kind": "Catholic parish bulletin"
+ },
+ {
+  "key": "002_00055/0097:406",
+  "ok": true,
+  "kind": "municipal certification program action guide"
+ },
+ {
+  "key": "003_00033/0035:669",
+  "ok": true,
+  "kind": "civil society advocacy call letter"
+ },
+ {
+  "key": "003_00012/0313:706",
+  "ok": true,
+  "kind": "coalition press release"
+ },
+ {
+  "key": "003_00010/0124:852",
+  "ok": true,
+  "kind": "public medical subsidy program information sheet"
+ },
+ {
+  "key": "002_00069/0347:636",
+  "ok": true,
+  "kind": "film project catalog listing"
+ },
+ {
+  "key": "002_00049/0386:206",
+  "ok": true,
+  "kind": "mission trip recruitment appeal"
+ },
+ {
+  "key": "004_00032/0312:988",
+  "ok": true,
+  "kind": "broadcast public education program FAQ"
+ },
+ {
+  "key": "003_00052/0040:557",
+  "ok": true,
+  "kind": "regional economic development meeting activity report"
+ },
+ {
+  "key": "000_00089/0133:803",
+  "ok": true,
+  "kind": "nonprofit job description and vacancy announcement"
+ },
+ {
+  "key": "005_00042/0039:696",
+  "ok": true,
+  "kind": "service club member profile form"
+ },
+ {
+  "key": "001_00054/0327:780",
+  "ok": true,
+  "kind": "vendor smart city case study"
+ },
+ {
+  "key": "000_00068/0179:277",
+  "ok": true,
+  "kind": "chapter event report"
+ },
+ {
+  "key": "003_00029/0170:550",
+  "ok": true,
+  "kind": "charity investment policy statement"
+ },
+ {
+  "key": "000_00030/0001:507",
+  "ok": true,
+  "kind": "community newspaper issue"
+ },
+ {
+  "key": "000_00098/0284:834",
+  "ok": true,
+  "kind": "master's thesis"
+ },
+ {
+  "key": "000_00037/0310:575",
+  "ok": true,
+  "kind": "peer-reviewed journal article"
+ },
+ {
+  "key": "001_00046/0024:507",
+  "ok": true,
+  "kind": "board report from an executive"
+ },
+ {
+  "key": "002_00039/0371:675",
+  "ok": true,
+  "kind": "grant program guidelines with application form"
+ },
+ {
+  "key": "000_00037/0310:828",
+  "ok": true,
+  "kind": "local authority community newsletter"
+ },
+ {
+  "key": "001_00016/0353:088",
+  "ok": true,
+  "kind": "presentation slide deck"
+ },
+ {
+  "key": "004_00040/0324:848",
+  "ok": true,
+  "kind": "literature review essay for a social work qualification"
+ },
+ {
+  "key": "004_00018/0073:356",
+  "ok": true,
+  "kind": "club meeting minutes with press release"
+ },
+ {
+  "key": "002_00081/0387:006",
+  "ok": true,
+  "kind": "counselling informed consent form"
+ },
+ {
+  "key": "003_00059/0208:552",
+  "ok": true,
+  "kind": "edited book chapter"
+ },
+ {
+  "key": "002_00083/0031:532",
+  "ok": true,
+  "kind": "committee meeting decisions"
+ },
+ {
+  "key": "004_00071/0370:294",
+  "ok": true,
+  "kind": "conference of the parties decision"
+ },
+ {
+  "key": "000_00051/0275:162",
+  "ok": true,
+  "kind": "sponsorship package"
+ },
+ {
+  "key": "001_00047/0350:034",
+  "ok": true,
+  "kind": "community event notice"
+ },
+ {
+  "key": "000_00074/0372:810",
+  "ok": true,
+  "kind": "aid activity appendix"
+ },
+ {
+  "key": "001_00059/0010:237",
+  "ok": true,
+  "kind": "employee assistance service notice"
+ },
+ {
+  "key": "004_00097/0024:135",
+  "ok": true,
+  "kind": "official association directive letter"
+ },
+ {
+  "key": "004_00092/0008:813",
+  "ok": true,
+  "kind": "audience metrics report"
+ },
+ {
+  "key": "004_00081/0011:476",
+  "ok": true,
+  "kind": "housing association tenant newsletter"
+ },
+ {
+  "key": "002_00083/0031:741",
+  "ok": true,
+  "kind": "memorandum of understanding"
+ },
+ {
+  "key": "001_00072/0243:823",
+  "ok": true,
+  "kind": "local newspaper front page"
+ },
+ {
+  "key": "003_00075/0378:190",
+  "ok": true,
+  "kind": "news article"
+ },
+ {
+  "key": "004_00053/0227:067",
+  "ok": true,
+  "kind": "organizational newsletter email"
+ },
+ {
+  "key": "003_00076/0123:215",
+  "ok": true,
+  "kind": "conference presentation slides"
+ },
+ {
+  "key": "000_00094/0110:661",
+  "ok": true,
+  "kind": "government model template and guidelines publication"
+ },
+ {
+  "key": "002_00090/0207:205",
+  "ok": true,
+  "kind": "webinar program and briefing slides"
+ },
+ {
+  "key": "001_00054/0366:201",
+  "ok": true,
+  "kind": "firm capability booklet / promotional profile"
+ },
+ {
+  "key": "000_00069/0279:894",
+  "ok": true,
+  "kind": "government sector status report"
+ },
+ {
+  "key": "005_00019/0085:273",
+  "ok": true,
+  "kind": "commissioned research paper"
+ },
+ {
+  "key": "003_00066/0140:512",
+  "ok": true,
+  "kind": "charity donor newsletter with giving form"
+ },
+ {
+  "key": "000_00064/0376:541",
+  "ok": true,
+  "kind": "consultancy research report"
+ },
+ {
+  "key": "004_00098/0150:542",
+  "ok": true,
+  "kind": "technical conference paper"
+ },
+ {
+  "key": "000_00073/0187:780",
+  "ok": true,
+  "kind": "legislative study commission meeting presentation"
+ },
+ {
+  "key": "003_00063/0264:768",
+  "ok": true,
+  "kind": "board committee assurance report"
+ },
+ {
+  "key": "005_00041/0015:708",
+  "ok": true,
+  "kind": "program application/declaration form"
+ },
+ {
+  "key": "004_00075/0029:729",
+  "ok": true,
+  "kind": "statutory code text (US Code section)"
+ },
+ {
+  "key": "000_00073/0348:548",
+  "ok": true,
+  "kind": "procedural instruction guide"
+ },
+ {
+  "key": "003_00022/0301:732",
+  "ok": true,
+  "kind": "industry technical advisory article (tech tip)"
+ },
+ {
+  "key": "005_00054/0023:151",
+  "ok": true,
+  "kind": "privacy notice (GDPR Art. 13 information)"
+ },
+ {
+  "key": "003_00010/0124:237",
+  "ok": true,
+  "kind": "bilingual public notice/newsletter update"
+ },
+ {
+  "key": "004_00007/0311:241",
+  "ok": true,
+  "kind": "certificate of qualified person"
+ },
+ {
+  "key": "001_00097/0289:134",
+  "ok": true,
+  "kind": "handbook cover/front matter"
+ },
+ {
+  "key": "001_00064/0098:813",
+  "ok": true,
+  "kind": "regulatory application form"
+ },
+ {
+  "key": "002_00001/0109:598",
+  "ok": true,
+  "kind": "court certificate of service"
+ },
+ {
+  "key": "003_00069/0401:878",
+  "ok": true,
+  "kind": "contact directory table"
+ },
+ {
+  "key": "001_00035/0330:671",
+  "ok": true,
+  "kind": "change-of-information request form"
+ },
+ {
+  "key": "000_00000/0028:131",
+  "ok": true,
+  "kind": "certification exam brain dump"
+ },
+ {
+  "key": "002_00025/0404:490",
+  "ok": true,
+  "kind": "software protocol user guide"
+ },
+ {
+  "key": "004_00036/0034:565",
+  "ok": true,
+  "kind": "IETF Internet-Draft (standards track)"
+ },
+ {
+  "key": "003_00062/0165:014",
+  "ok": true,
+  "kind": "corporate quarterly newsletter"
+ },
+ {
+  "key": "003_00044/0337:220",
+  "ok": true,
+  "kind": "software training user guide"
+ },
+ {
+  "key": "000_00008/0041:935",
+  "ok": true,
+  "kind": "board candidate nomination letter"
+ },
+ {
+  "key": "001_00061/0034:873",
+  "ok": true,
+  "kind": "government gazette regulatory notice"
+ },
+ {
+  "key": "000_00020/0151:843",
+  "ok": true,
+  "kind": "company AGM notice and annual report extract"
+ },
+ {
+  "key": "002_00095/0000:216",
+  "ok": true,
+  "kind": "government employment opportunity listing"
+ },
+ {
+  "key": "002_00014/0133:797",
+  "ok": true,
+  "kind": "restricted research data access agreement"
+ },
+ {
+  "key": "000_00077/0131:016",
+  "ok": true,
+  "kind": "legal compliance manual"
+ },
+ {
+  "key": "002_00043/0108:500",
+  "ok": true,
+  "kind": "listed company interim results announcement"
+ },
+ {
+  "key": "003_00057/0308:832",
+  "ok": true,
+  "kind": "corporation annual/registered agent change report"
+ },
+ {
+  "key": "003_00078/0087:899",
+  "ok": true,
+  "kind": "FEC Schedule A itemized receipts report"
+ },
+ {
+  "key": "004_00083/0064:230",
+  "ok": true,
+  "kind": "utility outage reporting instructions notice"
+ },
+ {
+  "key": "001_00099/0073:381",
+  "ok": true,
+  "kind": "mutual fund investment application form"
+ },
+ {
+  "key": "003_00079/0221:931",
+  "ok": true,
+  "kind": "crop insurance program brochure"
+ },
+ {
+  "key": "000_00035/0295:907",
+  "ok": true,
+  "kind": "list of adjudicated newspapers for legal notices"
+ },
+ {
+  "key": "001_00015/0101:443",
+  "ok": true,
+  "kind": "political committee financial activity report"
+ },
+ {
+  "key": "000_00006/0119:177",
+  "ok": true,
+  "kind": "national pension system subscriber registration form"
+ },
+ {
+  "key": "003_00066/0140:091",
+  "ok": true,
+  "kind": "public records request email"
+ },
+ {
+  "key": "000_00000/0118:671",
+  "ok": true,
+  "kind": "child care daily attendance record sheet"
+ },
+ {
+  "key": "004_00073/0001:163",
+  "ok": true,
+  "kind": "standard operating procedure (visitor pass issuance)"
+ },
+ {
+  "key": "002_00061/0230:996",
+  "ok": true,
+  "kind": "professional association membership/renewal application form"
+ },
+ {
+  "key": "003_00095/0132:008",
+  "ok": true,
+  "kind": "military training handout (operation order format)"
+ },
+ {
+  "key": "002_00006/0019:099",
+  "ok": true,
+  "kind": "legislative budget baseline book"
+ },
+ {
+  "key": "004_00054/0122:800",
+  "ok": true,
+  "kind": "documentary archive transfer log (bitácora documental)"
+ },
+ {
+  "key": "003_00081/0081:646",
+  "ok": true,
+  "kind": "environmental assessment comment appendix"
+ },
+ {
+  "key": "004_00049/0178:541",
+  "ok": true,
+  "kind": "software user guide / help documentation"
+ },
+ {
+  "key": "004_00055/0240:255",
+  "ok": true,
+  "kind": "regulatory comment letter"
+ },
+ {
+  "key": "003_00081/0081:190",
+  "ok": true,
+  "kind": "travel expense disclosure package"
+ },
+ {
+  "key": "000_00074/0372:562",
+  "ok": true,
+  "kind": "mathematics journal issue (front matter and notices)"
+ },
+ {
+  "key": "003_00003/0040:819",
+  "ok": true,
+  "kind": "annual financial report (consolidated statements)"
+ },
+ {
+  "key": "000_00047/0100:831",
+  "ok": true,
+  "kind": "insurance consumer advisory newsletter"
+ },
+ {
+  "key": "004_00081/0229:738",
+  "ok": true,
+  "kind": "government commission report"
+ },
+ {
+  "key": "002_00019/0166:228",
+  "ok": true,
+  "kind": "pension scheme statement of investment principles"
+ },
+ {
+  "key": "000_00061/0367:051",
+  "ok": true,
+  "kind": "university problem set / homework assignment sheet"
+ },
+ {
+  "key": "003_00079/0186:517",
+  "ok": true,
+  "kind": "conference programme / scientific meeting schedule"
+ },
+ {
+  "key": "004_00076/0396:765",
+  "ok": true,
+  "kind": "meeting minutes of a technical working group"
+ },
+ {
+  "key": "002_00042/0208:212",
+  "ok": true,
+  "kind": "conference abstract submitted to a physics society meeting"
+ },
+ {
+  "key": "004_00055/0126:774",
+  "ok": true,
+  "kind": "course handout / programming tutorial"
+ },
+ {
+  "key": "002_00052/0379:638",
+  "ok": true,
+  "kind": "conference abstract submitted to a physics society meeting"
+ },
+ {
+  "key": "001_00092/0112:759",
+  "ok": true,
+  "kind": "geosciences conference abstract (EGU General Assembly)"
+ },
+ {
+  "key": "004_00055/0126:674",
+  "ok": true,
+  "kind": "lecture outline / class session plan"
+ },
+ {
+  "key": "002_00083/0311:798",
+  "ok": true,
+  "kind": "mathematics research conference abstract / preliminary report"
+ },
+ {
+  "key": "000_00056/0312:364",
+  "ok": true,
+  "kind": "past conference report published in a journal"
+ },
+ {
+  "key": "003_00061/0279:222",
+  "ok": true,
+  "kind": "conference abstract submitted to a physics society meeting"
+ },
+ {
+  "key": "002_00019/0200:666",
+  "ok": true,
+  "kind": "antibody product datasheet"
+ },
+ {
+  "key": "002_00082/0258:987",
+  "ok": true,
+  "kind": "scraped ebook-magnet SEO landing page / keyword dump"
+ },
+ {
+  "key": "002_00052/0023:094",
+  "ok": true,
+  "kind": "technical conference slide deck / presentation handout"
+ },
+ {
+  "key": "000_00085/0046:440",
+  "ok": true,
+  "kind": "peer-reviewed numerical mathematics research article"
+ },
+ {
+  "key": "003_00032/0116:962",
+  "ok": true,
+  "kind": "educational explainer article on EV charging technology"
+ },
+ {
+  "key": "000_00095/0315:432",
+  "ok": true,
+  "kind": "preprint of a peer-reviewed software engineering journal article deposited in an open archive"
+ },
+ {
+  "key": "003_00029/0355:020",
+  "ok": true,
+  "kind": "vendor product documentation chapter (network security feature guide)"
+ },
+ {
+  "key": "003_00043/0257:093",
+  "ok": true,
+  "kind": "scraped SEO keyword-aggregation page for a product ordering guide"
+ },
+ {
+  "key": "001_00096/0116:804",
+  "ok": true,
+  "kind": "high-school mathematics review worksheet (problem set)"
+ },
+ {
+  "key": "000_00003/0232:491",
+  "ok": true,
+  "kind": "software user guide topic page (test tool configuration manual)"
+ },
+ {
+  "key": "000_00060/0364:590",
+  "ok": true,
+  "kind": "academic conference presentation slides (education research)"
+ },
+ {
+  "key": "001_00019/0028:629",
+  "ok": true,
+  "kind": "contractor technical briefing / capability white paper slides"
+ },
+ {
+  "key": "002_00094/0328:243",
+  "ok": true,
+  "kind": "scholarly book review / invited essay in science-and-religion philosophy"
+ },
+ {
+  "key": "001_00070/0341:948",
+  "ok": true,
+  "kind": "conference research paper (speech synthesis)"
+ },
+ {
+  "key": "002_00037/0179:224",
+  "ok": true,
+  "kind": "software product datasheet / marketing leaflet"
+ },
+ {
+  "key": "004_00008/0094:824",
+  "ok": true,
+  "kind": "peer-reviewed journal research article (applied physics)"
+ },
+ {
+  "key": "004_00098/0150:070",
+  "ok": true,
+  "kind": "master's thesis project advertisement"
+ },
+ {
+  "key": "003_00089/0420:436",
+  "ok": true,
+  "kind": "conference symposium abstract / extended abstract"
+ },
+ {
+  "key": "000_00070/0288:920",
+  "ok": true,
+  "kind": "journal/conference research article (mineralogy / crystallography)"
+ },
+ {
+  "key": "002_00061/0230:693",
+  "ok": true,
+  "kind": "conference proceedings paper (accelerator physics)"
+ },
+ {
+  "key": "004_00059/0187:546",
+  "ok": true,
+  "kind": "scientific meeting abstract (planetary science conference)"
+ },
+ {
+  "key": "000_00013/0105:838",
+  "ok": true,
+  "kind": "university problem set / homework assignment sheet"
+ },
+ {
+  "key": "004_00008/0094:024",
+  "ok": true,
+  "kind": "licensed product fact sheet / trademark product card"
+ },
+ {
+  "key": "003_00066/0140:514",
+  "ok": true,
+  "kind": "corporate technology capability brochure / fact sheet"
+ },
+ {
+  "key": "002_00090/0207:724",
+  "ok": true,
+  "kind": "research talk slide notes / technical summary"
+ },
+ {
+  "key": "000_00000/0118:692",
+  "ok": true,
+  "kind": "defence research report (DSIS)"
+ },
+ {
+  "key": "002_00019/0166:848",
+  "ok": true,
+  "kind": "peer-reviewed NLP conference paper"
+ },
+ {
+  "key": "002_00032/0396:821",
+  "ok": true,
+  "kind": "statistics textbook chapter (bioassay methodology)"
+ },
+ {
+  "key": "003_00088/0336:390",
+  "ok": true,
+  "kind": "peer-reviewed open-access review/survey article"
+ },
+ {
+  "key": "001_00002/0310:051",
+  "ok": true,
+  "kind": "peer-reviewed computer science conference paper"
+ },
+ {
+  "key": "000_00098/0268:681",
+  "ok": true,
+  "kind": "meteorological research internal report (software documentation)"
+ },
+ {
+  "key": "000_00088/0186:544",
+  "ok": true,
+  "kind": "automotive/motorsport magazine feature article"
+ },
+ {
+  "key": "003_00089/0420:350",
+  "ok": true,
+  "kind": "peer-reviewed mathematics journal article"
+ },
+ {
+  "key": "000_00047/0100:908",
+  "ok": true,
+  "kind": "peer-reviewed engineering conference paper (instrumentation)"
+ },
+ {
+  "key": "002_00036/0247:008",
+  "ok": true,
+  "kind": "doctoral thesis"
+ },
+ {
+  "key": "002_00096/0124:150",
+  "ok": true,
+  "kind": "peer-reviewed open-access mathematics journal article"
+ },
+ {
+  "key": "001_00087/0259:327",
+  "ok": true,
+  "kind": "peer-reviewed optics journal research article"
+ }
+]

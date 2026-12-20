@@ -1,0 +1,21 @@
+[
+ {
+  "key": "003_00028/0222:613",
+  "place": {
+   "end": 341,
+   "quote": "Hartsfield-Jackson Atlanta International Airport Atlanta, GA",
+   "reason": "",
+   "start": 281,
+   "status": "found",
+   "value": "Atlanta, GA"
+  },
+  "issuer": {
+   "end": 494,
+   "quote": "DEPARTMENT OF HEALTH AND HUMAN SERVICES Centers for Disease Control and Prevention National Institute for Occupational Safety and Health",
+   "reason": "",
+   "start": 358,
+   "status": "found",
+   "value": "National Institute for Occupational Safety and Health (NIOSH)"
+  }
+ }
+]
